@@ -4,6 +4,9 @@
 	"lead_size": "2.0",
 	"text": "PACIFIC ARC H-1309",
 	"colour_component": "body",
+	"colour_map": {
+		"silver": "#b4b8b9"
+	},
 	"front": [
 		{ "type": "circle", "dimensions": "2.0", "fill":  "black" }
 	],
