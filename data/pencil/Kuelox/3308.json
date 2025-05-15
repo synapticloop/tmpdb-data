@@ -5,19 +5,20 @@
 	"text": "Küelox 3308 2.0",
 	"colour_component": "body",
 	"colour_map": {
-		"silver": "#b4b8b9"
+		"silver": "#b4b8b9",
+		"brass": "#e1c16e"
 	},
 	"front": [
 		{
 			"type": "cylinder", "dimensions":
-			[
-				2.0,
-				10.0
-			],
+		[
+			2.0,
+			10.0
+		],
 			"fill":  "black" }
 	],
 	"back":[
-		{ "type": "circle", "dimensions": [
+		{ "type": "cylinder", "dimensions": [
 			2.0,
 			10.0
 		] , "fill":  "black" }
@@ -27,6 +28,12 @@
 			"type": "jaws",
 			"parts": [
 				{ "type": "cone", "dimensions": "2.25x3.25x4.0" }
+			],
+			"end_internal": [
+				{ "type": "cylinder", "dimensions": "16.26x4.0x4.0", "colours": [ "silver" ] },
+				{ "type": "cylinder", "dimensions": "26.25x4.0x4.0", "colours": [ "brass" ], "finish": "spring" },
+				{ "type": "cylinder", "dimensions": "0.75x5.5x5.5", "colours": [ "brass" ] },
+				{ "type": "cylinder", "dimensions": "93.5x4.0x4.0", "colours": [ "brass" ] }
 			],
 			"material": "metal",
 			"colours": [ "silver" ]
@@ -51,6 +58,9 @@
 			"type": "body",
 			"parts": [
 				{ "type": "hexagonal", "dimensions": "67.5x8.0" }
+			],
+			"internal": [
+				{ "type": "cylinder", "dimensions": "5.75x6.5", "finish": "threaded" }
 			],
 			"material": "metal",
 			"colours": [ "silver" ]
@@ -107,6 +117,10 @@
 				{ "type": "cylinder", "dimensions": "1.5.5x5.5" },
 				{ "type": "cylinder", "dimensions": "0.75x5.0" },
 				{ "type": "cylinder", "dimensions": "1.75x5.5" }
+			],
+			"internal": [
+				{ "type": "cylinder", "dimensions": "14.5x5.5", "colours": [ "black" ]  },
+				{ "type": "cylinder", "dimensions": "5.75x5.5"  }
 			],
 			"material": "plastic",
 			"colours": [ "silver" ]
