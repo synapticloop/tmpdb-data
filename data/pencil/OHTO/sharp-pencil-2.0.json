@@ -51,8 +51,9 @@
 				{
 					"type": "hexagonal",
 					"dimensions": "98.0x11.0",
-					"start_join_offset": 5.0,
-					"end_join_offset": 5.0
+					"taper_start": {
+						"offset": -2.5
+					}
 				}
 			],
 			"material": "wood",
