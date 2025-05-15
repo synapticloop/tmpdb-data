@@ -48,23 +48,29 @@ export class SVGPencilRenderer extends SVGRenderer {
 		let startX: number = SVGPencilRenderer.SVG_WIDTH/2 - (this.pencil.totalLength*5/2);
 		let midY: number = SVGPencilRenderer.SVG_HEIGHT/2;
 
-		let colour = "white";
+		let colour:string = "white";
 
 		for (let component of this.pencil.components) {
-			let colourComponent:string = component.colours[colourIndex];
-			if (colourComponent) {
-				if(this.pencil.colourMap[colourComponent]) {
-					colour = this.pencil.colourMap[colourComponent];
-				} else {
-					colour = colourComponent;
-				}
-			}
+			colour = this.getMappedColour(component, colour, colourIndex);
 
 			for(let part of component.parts) {
 				svgString += super.renderPart(startX, midY, component, part, colourIndex, colour);
 				startX += part.length * 5;
 			}
 		}
+
+		// reset to draw the taper lines last
+		startX = SVGPencilRenderer.SVG_WIDTH/2 - (this.pencil.totalLength*5/2);
+
+		for (let component of this.pencil.components) {
+			colour = this.getMappedColour(component, colour, colourIndex);
+
+			for(let part of component.parts) {
+				svgString += super.renderTaper(startX, midY, component, part, colourIndex, colour);
+				startX += part.length * 5;
+			}
+		}
+
 		return(svgString);
 	}
 }
