@@ -11,19 +11,19 @@
 		"blue": "#AEDCDE"
 	},
 	"front": [
-		{ "type": "cylinder", "dimensions": [ 2.0, 10.0 ], "fill":  "black" }
+		{ "shape":"cylinder", "dimensions": [ 2.0, 10.0 ], "fill":  "black" }
 	],
 	"back":[
-		{ "type": "cylinder", "dimensions": [ 2.0, 10.0 ] , "fill":  "black" }
+		{ "shape":"cylinder", "dimensions": [ 2.0, 10.0 ] , "fill":  "black" }
 	],
 	"components": [
 		{
 			"type": "tip",
 			"parts": [
-				{ "type": "cylinder", "dimensions": [ 2.5, 3.75 ] },
-				{ "type": "cone", "dimensions": [ 8.25, 4.0, 7.5 ] },
-				{ "type": "cylinder", "dimensions": [3.0 , 7.5 ] },
-				{ "type": "cylinder", "dimensions": [ 6.0, 8.25] }
+				{ "shape": "cylinder", "dimensions": [ 2.5, 3.75 ] },
+				{ "shape": "cone", "dimensions": [ 8.25, 4.0, 7.5 ] },
+				{ "shape": "cylinder", "dimensions": [3.0 , 7.5 ] },
+				{ "shape": "cylinder", "dimensions": [ 6.0, 8.25] }
 			],
 			"material": "plastic",
 			"colours": [ "silver", "silver", "silver" ]
@@ -31,16 +31,12 @@
 		{
 			"type": "body",
 			"parts": [
-				{
-					"type": "hexagonal",
-					"dimensions": [ 99.75, 8.0 ],
-					"taper_start": {
-						"offset": [ 1.0, 0.25 ]
-					}
+				{ "shape": "hexagonal", "dimensions": [ 99.75, 8.0 ],
+					"taper_start": { "offset": [ 1.0, 0.25 ] }
 				}
 			],
 			"internal_start": [
-				{ "type": "cylinder", "dimensions": [ 4.0, 6.5 ], "finish": "threaded" }
+				{ "shape": "cylinder", "dimensions": [ 4.0, 6.5 ], "finish": "threaded" }
 			],
 			"material": "plastic",
 			"colours": [ "pink" ,"black", "blue" ]
@@ -48,17 +44,20 @@
 		{
 			"type": "clip",
 			"parts": [
-				{ "type": "cylinder", "dimensions":  [ 4.75, 9.25 ] },
-				{ "type": "extra",
-					"offset": [ -39, 4.325 ],
+				{ "shape": "cylinder", "dimensions":  [ 4.75, 9.25 ] }
+			],
+			"extra": [
+				{
+					"offset": [ -35.75, 4.325 ],
 					"dimensions": [ 40.5, 2.0, 4.0 ],
 					"parts": [
-						{ "line": [ 0.0, -2.0, 3.0, -2.0] },
-						{ "line": [ 3.0, -2.0, 7.0, -0.25] },
-						{ "line": [ 7.0, -0.25, 11.0, -2.0] },
-						{ "line": [ 11.0, -2.0, 39.0, -2.0] },
-						{ "curve": [ 39.0, -2.0, 39.0, 0.0, 43.0, -1.0]  }
-					]}
+						{ "shape": "line", "points": [ 0.0, -2.0, 3.0, -2.0] },
+						{ "shape": "line", "points": [ 3.0, -2.0, 7.0, -0.25] },
+						{ "shape": "line", "points": [ 7.0, -0.25, 11.0, -2.0] },
+						{ "shape": "line", "points": [ 11.0, -2.0, 39.0, -2.0] },
+						{ "shape": "curve", "points": [ 39.0, -2.0, 39.0, 0.0, 43.0, -1.0] }
+					]
+				}
 			],
 			"material": "plastic",
 			"colours": [ "silver", "silver", "silver" ]
@@ -66,8 +65,8 @@
 		{
 			"type": "tail",
 			"parts": [
-				{ "type": "cone", "dimensions": [ 1.75, 8.0, 7.75 ] },
-				{ "type": "cylinder", "dimensions": [ 1.75, 7.75 ] }
+				{ "shape": "cone", "dimensions": [ 1.75, 8.0, 7.75 ] },
+				{ "shape": "cylinder", "dimensions": [ 1.75, 7.75 ] }
 			],
 			"material": "plastic",
 			"colours": [ "pink", "black", "blue" ]
@@ -75,13 +74,13 @@
 		{
 			"type": "cap",
 			"parts": [
-				{ "type": "cylinder", "dimensions": [ 4.25, 6.0 ] },
-				{ "type": "octagonal", "dimensions": [ 9.25, 8.0 ] },
-				{ "type": "cylinder", "dimensions": [ 1.25, 8.5 ]},
-				{ "type": "convex", "dimensions":  [ 0.75, 8.5 ], "offset": [ 1.5, 4.25 ] }
+				{ "shape": "cylinder", "dimensions": [ 4.25, 6.0 ] },
+				{ "shape": "octagonal", "dimensions": [ 9.25, 8.0 ] },
+				{ "shape": "cylinder", "dimensions": [ 1.25, 8.5 ]},
+				{ "shape": "convex", "dimensions":  [ 0.75, 8.5 ], "offset": [ 1.5, 4.25 ] }
 			],
 			"internal_start": [
-				{ "type": "cylinder", "dimensions": [ 6.75, 6.0 ] }
+				{ "shape": "cylinder", "dimensions": [ 6.75, 6.0 ] }
 			],
 			"material": "plastic",
 			"colours": [ "pink", "black", "blue" ]
