@@ -15,10 +15,17 @@
 		{
 			"type": "jaws",
 			"parts": [
-				{ "shape":"cylinder", "dimensions": [ 1.0, 3.25 ] }
+				{ "shape":"cone", "dimensions": [ 1.0, 2.75, 4.25 ] }
 			],
 			"material": "metal",
-			"colours": [ "silver" ]
+			"colours": [ "silver" ],
+			"internal_end": [
+				{ "shape": "cone", "dimensions": [ 5.25, 4.25, 3.5 ] },
+				{ "shape": "cylinder", "dimensions": [ 11.5, 3.25 ], "finish":  "spring"},
+				{ "shape": "cylinder", "dimensions": [ 3.25, 4.0 ] },
+				{ "shape": "cylinder", "dimensions": [ 7.0, 6.0 ], "colours": [ "black"]  },
+				{ "shape": "cylinder", "dimensions": [ 104.75, 5.0 ], "colours": [ "black"]  }
+			]
 		},
 		{
 			"type": "tip",
