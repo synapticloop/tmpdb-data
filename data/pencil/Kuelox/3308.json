@@ -1,18 +1,21 @@
 {
 	"brand": "Küelox",
-	"model": "3308",
+	"model_name": "3308",
+	"model_number": "3308",
 	"lead_size": "2.0",
 	"text": "Küelox 3308 2.0",
 	"colour_component": "body",
+	"mechanism": "clutch",
+	"colours": [ "silver" ],
 	"colour_map": {
 		"silver": "#b4b8b9",
 		"brass": "#e1c16e"
 	},
 	"front": [
-		{ "shape": "cylinder", "dimensions": [ 2.0, 10.0 ], "fill":  "black" }
+		{ "shape": "cylinder", "dimensions": [ 2.0, 10.0 ], "fill":  [ "black" ] }
 	],
 	"back":[
-		{ "shape": "cylinder", "dimensions": [ 2.0, 10.0 ] , "fill":  "black" }
+		{ "shape": "cylinder", "dimensions": [ 2.0, 10.0 ] , "fill":  [ "black" ] }
 	],
 	"components": [
 		{
@@ -26,24 +29,21 @@
 				{ "shape": "cylinder", "dimensions": [ 0.75, 5.5, 5.5 ], "colours": [ "brass" ] },
 				{ "shape": "cylinder", "dimensions": [ 93.5, 4.0, 4.0 ], "colours": [ "brass" ] }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "tip",
 			"parts": [
 				{ "shape": "cone", "dimensions": [ 13.75, 5.25, 8.25 ] }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "grip",
 			"parts": [
 				{ "shape": "cylinder", "dimensions": [ 29.5, 8.25 ], "finish":  "knurled" }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "body",
@@ -53,8 +53,7 @@
 			"internal_start": [
 				{ "shape": "cylinder", "dimensions": [ 5.75, 6.5 ], "finish": "threaded" }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "clip",
@@ -72,24 +71,21 @@
 					]
 				}
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "tail",
 			"parts": [
 				{ "shape": "cylinder", "dimensions": [ 4.0, 8.0 ] }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "indicator",
 			"parts": [
 				{ "shape": "cylinder", "dimensions": [ 9.5, 8.25 ], "finish": "knurled,indicator" }
 			],
-			"material": "plastic",
-			"colours": [ "silver" ]
+			"material": "plastic"
 		},
 		{
 			"type": "foot",
@@ -98,8 +94,7 @@
 				{ "shape": "cylinder", "dimensions": [ 1.25, 8.0 ], "material": "rubber", "colours": [ "red"] },
 				{ "shape": "cylinder", "dimensions": [ 1.25, 8.0 ] }
 			],
-			"material": "metal",
-			"colours": [ "silver" ]
+			"material": "metal"
 		},
 		{
 			"type": "cap",
@@ -116,8 +111,7 @@
 				{ "shape": "cylinder", "dimensions": [ 14.5, 5.5 ], "colours": [ "black" ]  },
 				{ "shape": "cylinder", "dimensions": [ 5.75, 5.5 ]  }
 			],
-			"material": "plastic",
-			"colours": [ "silver" ]
+			"material": "plastic"
 		}
 	]
 }
