@@ -5,6 +5,9 @@
 	"text": "",
 	"colour_component": "body",
 	"colours": [ "black"],
+	"colour_map": {
+		"brass": "#e1c16e"
+	},
 	"mechanism": "click",
 	"lead_size": 2.0,
 	"front": [
@@ -19,6 +22,24 @@
 				{ "shape": "cylinder", "dimensions": [ 4.75, 7.5 ] }
 			],
 			"material": "metal"
+		},
+		{
+			"type": "shaft",
+			"parts": [
+			],
+			"internal_start": [
+				{ "shape": "cylinder", "dimensions": [ 4.25, 4.75 ], "material": "metal", "finish": "threaded" }
+			],
+			"internal_end": [
+				{ "shape": "cylinder", "dimensions": [ 1.25, 4.75 ], "material": "metal", "finish": "threaded" },
+				{ "shape": "cylinder", "dimensions": [ 1.75, 5.0 ] },
+				{ "shape": "hexagonal", "dimensions": [ 3.0, 4.75 ], "material": "metal" },
+				{ "shape": "cylinder", "dimensions": [ 5.5, 2.75 ], "finish": "spring" },
+				{ "shape": "cylinder", "dimensions": [ 3.75, 2.75 ] },
+				{ "shape": "cylinder", "dimensions": [ 107.0, 4.0 ], "material": "plastic", "colours":  [ "white%50" ], "internal_offset": -3.75  }
+			],
+			"material": "plastic",
+			"colours": [ "brass" ]
 		},
 		{
 			"type": "head",
