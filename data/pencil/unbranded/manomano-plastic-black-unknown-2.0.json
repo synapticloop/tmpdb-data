@@ -29,7 +29,7 @@
 			"type": "jaws",
 			"parts": [
 				{ "shape": "cone", "dimensions": [ 1.0, 4.25, 5.25 ] },
-				{ "shape": "cylinder", "dimensions": [ 1.75, 5.25 ] }
+				{ "shape": "cylinder", "dimensions": [ 2.0, 5.25, 4.25 ] }
 			],
 			"material": "metal",
 			"colours": [ "silver" ]
@@ -37,7 +37,7 @@
 		{
 			"type": "tip",
 			"parts": [
-				{ "shape": "cone", "dimensions": [ 12.25, 5.25, 7.25 ] }
+				{ "shape": "cone", "dimensions": [ 12.0, 5.25, 7.25 ] }
 			],
 			"material": "metal",
 			"colours": [ "silver" ]
@@ -45,7 +45,7 @@
 		{
 			"type": "grip",
 			"parts": [
-				{ "shape": "cylinder", "dimensions": [ 25.75, 8.25 ], "finish":  "knurled" }
+				{ "shape": "cylinder", "dimensions": [ 26.25, 8.25 ], "finish":  "knurled" }
 			],
 			"material": "metal",
 			"colours": [ "silver" ]
@@ -53,14 +53,14 @@
 		{
 			"type": "body",
 			"parts": [
-				{ "shape": "hexagonal", "dimensions": [ 66.0, 8.25 ] }
+				{ "shape": "hexagonal", "dimensions": [ 66.25, 8.25 ] }
 			],
 			"material": "plastic"
 		},
 		{
 			"type": "clip",
 			"parts": [
-				{ "shape": "cylinder", "dimensions": [ 6.0, 9.5 ] }
+				{ "shape": "cylinder", "dimensions": [ 6.5, 9.5 ] }
 			],
 			"extras": [
 				{ "dimensions": [ 41.5, 4.0, 4.0 ],
@@ -95,7 +95,7 @@
 		{
 			"type": "foot",
 			"parts": [
-				{ "shape": "cylinder", "dimensions": [ 2.5, 8.25 ] }
+				{ "shape": "cylinder", "dimensions": [ 2.25, 7.75 ] }
 			],
 			"material": "plastic",
 			"colours": [ "silver" ]
@@ -104,7 +104,7 @@
 			"type": "cap",
 			"parts": [
 				{ "shape": "cylinder", "dimensions": [ 10.5, 5.5 ] },
-				{ "shape": "convex", "dimensions": [ 1.25, 5.5 ], "offset": [ 2.25, 2.75 ] }
+				{ "shape": "convex", "dimensions": [ 1.75, 5.5 ], "offset": [ 2.25, 2.75 ] }
 			],
 			"internal_start": [
 				{ "shape": "cylinder", "dimensions": [ 4.0, 5.5 ], "colours":  [ "black" ]  },
