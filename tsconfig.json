@@ -13,5 +13,6 @@
 		"composite": true
 	},
 	"lib": ["2022"],
-	"include": ["**/*"]
+	"include": ["**/*"],
+	"exclude": ["editor"]
 }

@@ -124,6 +124,9 @@ _`[Rendered with MDReadmeRenderer]`_
 - `/documentation/` - for documentation output, or written
 - `/meta/` - directory for meta information about the generation of pencils
 - `/scripts/` - scripts for running the various generators
+- `/editor/` - a local web editor for the pencil data in `/data/pencil/`, see 
+  the [editor readme](./editor/README.md) - run it with `npm run editor` from 
+  the root of the project
 
 
 - `/output/` - For generated files, the subdirectories are named for the output 

@@ -28,7 +28,10 @@
     "generate-output": "tsx ./scripts/output-generator.ts",
     "generate-all": "tsx ./scripts/all-generator.ts",
     "generate-documentation": "tsx ./scripts/documentation-generator.ts",
-    "generate-example": "tsx ./scripts/example-generator.ts"
+    "generate-example": "tsx ./scripts/example-generator.ts",
+    "editor": "npm --prefix ./editor run dev",
+    "editor:build": "npm --prefix ./editor run build",
+    "editor:server": "npm --prefix ./editor run server"
   },
   "dependencies": {
     "@types/node": "22.15.17",

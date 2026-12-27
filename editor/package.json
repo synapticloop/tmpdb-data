@@ -1,0 +1,28 @@
+{
+  "name": "tmpdb-pencil-editor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Editor for the Mechanical Pencil Database JSON data files",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "tsx watch --tsconfig ../tsconfig.json server/index.ts",
+    "dev:web": "vite",
+    "server": "tsx --tsconfig ../tsconfig.json server/index.ts",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "concurrently": "^10.1.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  }
+}
