@@ -19,12 +19,12 @@ export class SVGBrandExampleRenderer extends SVGRenderer {
 
 	pencils: Pencil[];
 
-	constructor(pencil: Pencil) {
-		super(pencil, 1400, 600, "SVGBrandExampleRenderer");
+	constructor(pencil: Pencil, pencilDir: string) {
+		super(pencil, 1400, 600, "SVGBrandExampleRenderer", pencilDir);
 	}
 
-	static constructWithPencils(pencils: Pencil[]):SVGBrandExampleRenderer {
-		const svgBrandExampleRenderer = new SVGBrandExampleRenderer(pencils[0]);
+	static constructWithPencils(pencils: Pencil[], pencilDir: string):SVGBrandExampleRenderer {
+		const svgBrandExampleRenderer = new SVGBrandExampleRenderer(pencils[0], pencilDir);
 		svgBrandExampleRenderer.pencils = pencils;
 		return(svgBrandExampleRenderer);
 	}

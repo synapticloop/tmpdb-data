@@ -69,7 +69,7 @@ async function generatePencilInformation(): Promise<void> {
 				console.log(`        MD: [${fileNumber}] (individual) ${mdIndividualDirectory + pencilFileName + ".md"}`);
 				fileNumber++;
 
-				fileNumber = await renderSVGAndPNG(new SVGTechnicalGroupedRenderer(pencil), -1, "", pencilDirectory, pencilFileName + "-grouped", fileNumber);
+				fileNumber = await renderSVGAndPNG(new SVGTechnicalGroupedRenderer(pencil, pencilDirectory), -1, "", pencilDirectory, pencilFileName + "-grouped", fileNumber);
 
 				numPencils++;
 			}
@@ -86,7 +86,7 @@ async function generatePencilInformation(): Promise<void> {
 
 				const mdBrandGroupedDirectory: string = path.join("./documentation/pencil/", pencilKey);
 				fs.mkdirSync(mdBrandGroupedDirectory, {"recursive": true});
-				const svgString:string = SVGBrandExampleRenderer.constructWithPencils(brandPencilMap.get(pencilKey)).render(-1);
+				const svgString:string = SVGBrandExampleRenderer.constructWithPencils(brandPencilMap.get(pencilKey), pencilKey).render(-1);
 				const svgBrandOutputFile: string = mdBrandGroupedDirectory + "/" + pencilKey + "-brand-grouped.svg";
 				fs.writeFileSync(svgBrandOutputFile, svgString);
 				await renderPNG(svgBrandOutputFile, "", pencilKey, pencilKey + "-brand-grouped", -1);

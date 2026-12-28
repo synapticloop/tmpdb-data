@@ -21,6 +21,20 @@
 </pattern><pattern id="spring" patternUnits="userSpaceOnUse" width="8" height="60">
 <path stroke="dimgray" stroke-linecap="round" stroke-width="2" d="M 1,1 L 8,60"/>
 <path stroke="white" stroke-linecap="round" stroke-width="1" d="M 1,1 L 8,60"/>
+</pattern><pattern id="tk12-grip-1" x="0" y="0" patternUnits="objectBoundingBox" width="1" height="1">
+<path d="M 0 5 C 0 15 28 15 28 5 L 28 46 L 0 46 L 0 5" stroke-width="0.5" stroke="black" fill="none" />
+<path d="M 56 5 C 56 15 84 15 84 5 L 84 46 L 56 46 L 56 5" stroke-width="0.5" stroke="black" fill="none" />
+<path d="M 112 5 C 112 15 140 15 140 5 L 140 46 L 112 46 L 112 5" stroke-width="0.5" stroke="black" fill="none" />
+<path d="M 28 41 C 28 31 56 31 56 41 L 56 0 L 28 0 L 28 41" stroke-width="0.5" stroke="black" fill="none" />
+<path d="M 84 41 C 84 31 112 31 112 41 L 112 0 L 84 0 L 84 41" stroke-width="0.5" stroke="black" fill="none" />
+<path d="M 140 41 C 140 31 168 31 168 41 L 168 0 L 140 0 L 140 41" stroke-width="0.5" stroke="black" fill="none" />
+</pattern><pattern id="tk12-grip" x="0" y="0" patternUnits="objectBoundingBox" width="1" height="1">
+<path d="M 0 5 C 0 15 28 15 28 5 L 28 46 L 0 46 L 0 5" stroke-width="1" stroke="black" fill="#656f74" />
+<path d="M 56 5 C 56 15 84 15 84 5 L 84 46 L 56 46 L 56 5" stroke-width="1" stroke="black" fill="#656f74" />
+<path d="M 112 5 C 112 15 140 15 140 5 L 140 46 L 112 46 L 112 5" stroke-width="1" stroke="black" fill="#656f74" />
+<path d="M 28 41 C 28 31 56 31 56 41 L 56 0 L 28 0 L 28 41" stroke-width="1" stroke="black" fill="#656f74" />
+<path d="M 84 41 C 84 31 112 31 112 41 L 112 0 L 84 0 L 84 41" stroke-width="1" stroke="black" fill="#656f74" />
+<path d="M 140 41 C 140 31 168 31 168 41 L 168 0 L 140 0 L 140 41" stroke-width="1" stroke="black" fill="#656f74" />
 </pattern><rect x="0" y="0" width="1000" height="1860" fill="white" stroke="black" stroke-width="4" />
 <rect x="2" y="2" width="996" height="1856" fill="white" stroke="dimgray" stroke-width="1" />
 <g transform="rotate(0 0 0)">
@@ -95,6 +109,7 @@
 <path d="M247.45 276.875 L416.3 276.875 M416.3 323.125 L247.45 323.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 276.875 L416.3 323.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 276.875 L247.45 323.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip-1 --><path d="M247.5 276.875 L416.25 276.875 L416.25 323.125 L247.5 323.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip-1)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -140,7 +155,6 @@
 <!-- !right !both --><path d="M773.8 276.875 L773.8 323.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 276.875 L749.95 323.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <path d="M547.5 270 Q582.5 285 607.5 265.5 Z" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
-<rect x="547.5" y="270" width="60" height="-14.5" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <path d="M547.5 268.75 Q666.25 256 771.25 268.75" stroke-width="5" stroke="white" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="270" width="20.25" height="8.75" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 
@@ -277,6 +291,7 @@
 <path d="M247.45 616.875 L416.3 616.875 M416.3 663.125 L247.45 663.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffffff" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 616.875 L416.3 663.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffffff" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 616.875 L247.45 663.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffffff" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 616.875 L416.25 616.875 L416.25 663.125 L247.5 663.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -322,7 +337,6 @@
 <!-- !right !both --><path d="M773.8 616.875 L773.8 663.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 616.875 L749.95 663.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 610 Q582.5 625 607.5 605.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="610" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 608.75 Q666.25 596 771.25 608.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="610" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -405,6 +419,7 @@
 <path d="M247.45 736.875 L416.3 736.875 M416.3 783.125 L247.45 783.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 736.875 L416.3 783.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 736.875 L247.45 783.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 736.875 L416.25 736.875 L416.25 783.125 L247.5 783.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -450,7 +465,6 @@
 <!-- !right !both --><path d="M773.8 736.875 L773.8 783.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 736.875 L749.95 783.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 730 Q582.5 745 607.5 725.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="730" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 728.75 Q666.25 716 771.25 728.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="730" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -533,6 +547,7 @@
 <path d="M247.45 856.875 L416.3 856.875 M416.3 903.125 L247.45 903.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ff0000" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 856.875 L416.3 903.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ff0000" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 856.875 L247.45 903.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ff0000" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 856.875 L416.25 856.875 L416.25 903.125 L247.5 903.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -578,7 +593,6 @@
 <!-- !right !both --><path d="M773.8 856.875 L773.8 903.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 856.875 L749.95 903.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 850 Q582.5 865 607.5 845.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="850" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 848.75 Q666.25 836 771.25 848.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="850" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -661,6 +675,7 @@
 <path d="M247.45 976.875 L416.3 976.875 M416.3 1023.125 L247.45 1023.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0041fe" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 976.875 L416.3 1023.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0041fe" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 976.875 L247.45 1023.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0041fe" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 976.875 L416.25 976.875 L416.25 1023.125 L247.5 1023.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -706,7 +721,6 @@
 <!-- !right !both --><path d="M773.8 976.875 L773.8 1023.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 976.875 L749.95 1023.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 970 Q582.5 985 607.5 965.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="970" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 968.75 Q666.25 956 771.25 968.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="970" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -789,6 +803,7 @@
 <path d="M247.45 1096.875 L416.3 1096.875 M416.3 1143.125 L247.45 1143.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#d6676e" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1096.875 L416.3 1143.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#d6676e" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1096.875 L247.45 1143.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#d6676e" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1096.875 L416.25 1096.875 L416.25 1143.125 L247.5 1143.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -834,7 +849,6 @@
 <!-- !right !both --><path d="M773.8 1096.875 L773.8 1143.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1096.875 L749.95 1143.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1090 Q582.5 1105 607.5 1085.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1090" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1088.75 Q666.25 1076 771.25 1088.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1090" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -917,6 +931,7 @@
 <path d="M247.45 1216.875 L416.3 1216.875 M416.3 1263.125 L247.45 1263.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#5ca4a0" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1216.875 L416.3 1263.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#5ca4a0" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1216.875 L247.45 1263.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#5ca4a0" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1216.875 L416.25 1216.875 L416.25 1263.125 L247.5 1263.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -962,7 +977,6 @@
 <!-- !right !both --><path d="M773.8 1216.875 L773.8 1263.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1216.875 L749.95 1263.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1210 Q582.5 1225 607.5 1205.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1210" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1208.75 Q666.25 1196 771.25 1208.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1210" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -1045,6 +1059,7 @@
 <path d="M247.45 1336.875 L416.3 1336.875 M416.3 1383.125 L247.45 1383.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b19cbb" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1336.875 L416.3 1383.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b19cbb" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1336.875 L247.45 1383.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b19cbb" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1336.875 L416.25 1336.875 L416.25 1383.125 L247.5 1383.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -1090,7 +1105,6 @@
 <!-- !right !both --><path d="M773.8 1336.875 L773.8 1383.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1336.875 L749.95 1383.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1330 Q582.5 1345 607.5 1325.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1330" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1328.75 Q666.25 1316 771.25 1328.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1330" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -1173,6 +1187,7 @@
 <path d="M247.45 1456.875 L416.3 1456.875 M416.3 1503.125 L247.45 1503.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#cc4e88" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1456.875 L416.3 1503.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#cc4e88" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1456.875 L247.45 1503.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#cc4e88" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1456.875 L416.25 1456.875 L416.25 1503.125 L247.5 1503.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -1218,7 +1233,6 @@
 <!-- !right !both --><path d="M773.8 1456.875 L773.8 1503.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1456.875 L749.95 1503.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1450 Q582.5 1465 607.5 1445.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1450" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1448.75 Q666.25 1436 771.25 1448.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1450" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -1301,6 +1315,7 @@
 <path d="M247.45 1576.875 L416.3 1576.875 M416.3 1623.125 L247.45 1623.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#6681af" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1576.875 L416.3 1623.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#6681af" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1576.875 L247.45 1623.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#6681af" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1576.875 L416.25 1576.875 L416.25 1623.125 L247.5 1623.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -1346,7 +1361,6 @@
 <!-- !right !both --><path d="M773.8 1576.875 L773.8 1623.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1576.875 L749.95 1623.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1570 Q582.5 1585 607.5 1565.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1570" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1568.75 Q666.25 1556 771.25 1568.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1570" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
@@ -1429,6 +1443,7 @@
 <path d="M247.45 1696.875 L416.3 1696.875 M416.3 1743.125 L247.45 1743.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffa101" fill-opacity="1"/>
 <!-- !right !both --><path d="M416.3 1696.875 L416.3 1743.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffa101" fill-opacity="1"/>
 <!-- !left !both --><path d="M247.45 1696.875 L247.45 1743.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#ffa101" fill-opacity="1"/>
+<!-- CUSTOM FINISH: tk12-grip --><path d="M247.5 1696.875 L416.25 1696.875 L416.25 1743.125 L247.5 1743.125 Z" stroke-width="0.5" stroke="black" fill="url(#tk12-grip)"/>
 
 
 <!-- renderPart: cylinder -->
@@ -1474,7 +1489,6 @@
 <!-- !right !both --><path d="M773.8 1696.875 L773.8 1743.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M749.95 1696.875 L749.95 1743.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <path d="M547.5 1690 Q582.5 1705 607.5 1685.5 Z" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
-<rect x="547.5" y="1690" width="60" height="-14.5" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <path d="M547.5 1688.75 Q666.25 1676 771.25 1688.75" stroke-width="5" stroke="silver" fill="none" stroke-linecap="round" />
 <rect x="751.75" y="1690" width="20.25" height="8.75" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 
