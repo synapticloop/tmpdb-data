@@ -126,5 +126,6 @@ export const RENDERERS: { id: string; label: string }[] = [
 	{ id: "technical", label: "Technical" },
 	{ id: "technical-grouped", label: "Technical - grouped" },
 	{ id: "technical-components", label: "Technical - components" },
-	{ id: "technical-exploded", label: "Technical - exploded" }
+	{ id: "technical-exploded", label: "Technical - exploded" },
+	{ id: "3d", label: "3D" }
 ];

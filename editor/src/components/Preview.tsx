@@ -1,9 +1,10 @@
 import {useMemo} from "react";
 
-import type {Meta} from "../types.ts";
+import type {Meta, RenderResult} from "../types.ts";
+import {ThreePreview} from "./ThreePreview.tsx";
 
-export function Preview({svg, meta, renderer, onRendererChange, colours, colourIndex, onColourChange, error}: {
-	svg: string | null;
+export function Preview({render, meta, renderer, onRendererChange, colours, colourIndex, onColourChange, error}: {
+	render: RenderResult | null;
 	meta: Meta | null;
 	renderer: string;
 	onRendererChange: (renderer: string) => void;
@@ -15,11 +16,11 @@ export function Preview({svg, meta, renderer, onRendererChange, colours, colourI
 	// the SVG is loaded through an image so that nothing in it can ever run -
 	// an image is a safe, inert context for SVG
 	const source = useMemo(() => {
-		if(!svg) {
+		if(!render?.svg) {
 			return(null);
 		}
-		return(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`);
-	}, [svg]);
+		return(`data:image/svg+xml;charset=utf-8,${encodeURIComponent(render.svg)}`);
+	}, [render]);
 
 	return(
 		<div className="preview">
@@ -58,6 +59,8 @@ export function Preview({svg, meta, renderer, onRendererChange, colours, colourI
 						<strong>Preview unavailable</strong>
 						<pre>{error}</pre>
 					</div>
+				) : render?.scene ? (
+					<ThreePreview scene={render.scene} />
 				) : source ? (
 					<img className="preview-image" src={source} alt="pencil preview" />
 				) : (

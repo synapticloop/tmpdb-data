@@ -8,6 +8,7 @@ import {SVGTechnicalRenderer} from "../../scripts/renderer/svg/technical/SVGTech
 import {SVGTechnicalGroupedRenderer} from "../../scripts/renderer/svg/technical/SVGTechnicalGroupedRenderer.ts";
 import {SVGTechnicalComponentRenderer} from "../../scripts/renderer/svg/technical/SVGTechnicalComponentRenderer.ts";
 import {SVGTechnicalExplodedRenderer} from "../../scripts/renderer/svg/technical/SVGTechnicalExplodedRenderer.ts";
+import {ThreePencilRenderer} from "../../scripts/renderer/three/ThreePencilRenderer.ts";
 
 /**
  * The renderers write their finish loading chatter to the console on every
@@ -54,31 +55,64 @@ export function buildPencil(json: any): Pencil {
 export function renderPencil(brand: string, json: any, rendererId: string, colourIndex: number): RenderResult {
 	const pencil: Pencil = buildPencil(json);
 
-	const svg: string = withSilencedConsole(() => {
+	const result: RenderResult = withSilencedConsole(() => {
 		switch(rendererId) {
 			case "pencil":
-				return(new SVGPencilRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGPencilRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "pencil-45":
-				return(new SVGPencil45Renderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGPencil45Renderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "pencil-all":
-				return(new SVGPencilAllRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGPencilAllRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "technical":
-				return(new SVGTechnicalRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGTechnicalRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "technical-grouped":
-				return(new SVGTechnicalGroupedRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGTechnicalGroupedRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "technical-components":
-				return(new SVGTechnicalComponentRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGTechnicalComponentRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 			case "technical-exploded":
-				return(new SVGTechnicalExplodedRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGTechnicalExplodedRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
+			case "3d": {
+				const three = new ThreePencilRenderer(pencil, brand).render(colourIndex);
+				return({
+					svg: null,
+					colours: pencil.getColours(),
+					scene: {
+						scene: three.scene,
+						records: three.records,
+						finishes: three.finishes
+					}
+				});
+			}
 			default:
-				return(new SVGPencilRenderer(pencil, brand).render(colourIndex));
+				return({
+					svg: new SVGPencilRenderer(pencil, brand).render(colourIndex),
+					colours: pencil.getColours()
+				});
 		}
 	});
 
-	return({
-		svg,
-		colours: pencil.getColours()
-	});
+	return(result);
 }
 
 /**

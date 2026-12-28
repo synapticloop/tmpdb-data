@@ -230,3 +230,8 @@ dist
 .svelte-kit
 
 # End of https://www.toptal.com/developers/gitignore/api/intellij+all,node
+
+# The 3D renderer output is generated - see scripts/three-generator.ts
+/output/three/
+
+.DS_Store

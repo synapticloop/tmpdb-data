@@ -8,7 +8,13 @@
 - `/data/` - for mechanical pencil data
 - `/documentation/` - for documentation output, or written
 - `/meta/` - directory for meta information about the generation of pencils
+- `/meta/finish/` - the finish definitions that come with the project, see the 
+  [finish readme](./meta/finish/README.md) - a finish of your own goes in 
+  `/data/pencil/<brand>/finish/`
 - `/scripts/` - scripts for running the various generators
+- `/editor/` - a local web editor for the pencil data in `/data/pencil/`, see 
+  the [editor readme](./editor/README.md) - run it with `npm run editor` from 
+  the root of the project
 
 
 - `/output/` - For generated files, the subdirectories are named for the output 
@@ -21,6 +27,42 @@
   - `/output/png/` - Generated PNG files 
   - `/output/svg/` - Generated vector (SVG) files 
   - `/output/pdf/` - Generated document (PDF) files 
+  - `/output/three/` - Generated 3D (three.js) scenes and the viewer page 
+
+
+## The 3D renderer
+
+The SVG renderer draws the pencil as a cross section, which is what makes it 
+good at showing the internal parts, but it is not what the pencil looks like.  
+The 3D renderer (`/scripts/renderer/three/`) builds the same pencil as a 
+[three.js](https://threejs.org/) scene instead - an outside view of the pencil 
+as it really looks.
+
+Generate it with
+
+```bash
+npm run generate-3d
+```
+
+which writes to `/output/three/`:
+
+ - `manifest.json` - the list of the pencils and the finishes that they use
+ - `scene-<brand>-<name>.json` - the three.js scene of a single pencil
+ - `index.html` - a page that lists every pencil and lets you look at it
+
+The scenes are plain three.js JSON, so anything that speaks three.js can read 
+them, not only the page that comes with them.  The colours are kept out of the 
+geometry, so a single scene can be re-coloured in the browser without building 
+it again.
+
+The same renderer is in the [editor](./editor/README.md) - pick **3D** in the 
+preview panel to see a pencil in 3D while you edit it.
+
+**NOTE:** the 3D render is an illustration, not a CAD drawing.  It is an outside 
+view only, so the internal parts of the pencil - the lead, the mechanism and 
+the plug - are not drawn at all.  Hexagonal and octagonal parts are flat 
+shaded, so that the flats show, and a finish is wrapped onto the barrel 
+rather than projected onto it, so it comes out slightly compressed.
 
 
 ## Examples

@@ -1,7 +1,7 @@
 import {useCallback, useEffect, useMemo, useRef, useState} from "react";
 
 import {api} from "./api.ts";
-import type {Meta, Selection, Tree, ValidationResult} from "./types.ts";
+import type {Meta, RenderResult, Selection, Tree, ValidationResult} from "./types.ts";
 import {Sidebar} from "./components/Sidebar.tsx";
 import {Preview} from "./components/Preview.tsx";
 import {FinishEditor} from "./components/FinishEditor.tsx";
@@ -24,7 +24,7 @@ export function App() {
 	const [tab, setTab] = useState("details");
 	const [dirty, setDirty] = useState(false);
 	const [validation, setValidation] = useState<ValidationResult | null>(null);
-	const [svg, setSvg] = useState<string | null>(null);
+	const [render, setRender] = useState<RenderResult | null>(null);
 	const [previewError, setPreviewError] = useState<string | null>(null);
 	const [renderer, setRenderer] = useState("pencil");
 	const [colourIndex, setColourIndex] = useState(-1);
@@ -51,7 +51,7 @@ export function App() {
 		if(!selection) {
 			setDoc(null);
 			setValidation(null);
-			setSvg(null);
+			setRender(null);
 			return;
 		}
 
@@ -109,12 +109,12 @@ export function App() {
 			try {
 				const result = await api.render(selection.brand, doc, renderer, colourIndex);
 				if(!cancelled) {
-					setSvg(result.svg);
+					setRender(result);
 					setPreviewError(null);
 				}
 			} catch(error) {
 				if(!cancelled) {
-					setSvg(null);
+					setRender(null);
 					setPreviewError((error as Error).message);
 				}
 			}
@@ -374,7 +374,7 @@ export function App() {
 				<aside className="insights">
 					{selection?.kind === "pencil" ? (
 						<Preview
-							svg={svg}
+							render={render}
 							meta={meta}
 							renderer={renderer}
 							onRendererChange={setRenderer}

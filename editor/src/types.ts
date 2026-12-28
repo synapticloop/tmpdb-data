@@ -63,6 +63,13 @@ export interface Selection {
 }
 
 export interface RenderResult {
-	svg: string;
+	/** the drawing, for the renderers that draw in two dimensions */
+	svg: string | null;
 	colours: string[];
+	/** the scene, for the renderer that draws in three dimensions */
+	scene?: {
+		scene: unknown;
+		records: unknown[];
+		finishes: unknown;
+	};
 }

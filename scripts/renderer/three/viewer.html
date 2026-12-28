@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mechanical Pencil Database - 3D</title>
+<style>
+	:root {
+		--bg: #12141a;
+		--panel: rgba(20, 23, 31, 0.86);
+		--border: rgba(255, 255, 255, 0.12);
+		--text: #e8eaed;
+		--muted: #9aa0a6;
+	}
+	* { box-sizing: border-box; }
+	html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+		font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; overflow: hidden; }
+	canvas { display: block; width: 100%; height: 100%; }
+	#panel {
+		position: absolute; top: 16px; left: 16px; width: 268px; padding: 14px;
+		background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+	}
+	#panel h1 { font-size: 13px; font-weight: 600; margin: 0 0 2px; }
+	#panel .sub { color: var(--muted); font-size: 11px; margin-bottom: 12px; }
+	label { display: block; margin-bottom: 10px; }
+	label > span { display: block; color: var(--muted); font-size: 11px; margin-bottom: 3px; }
+	select, button {
+		width: 100%; padding: 6px 8px; font: inherit; font-size: 12px; color: var(--text);
+		background: rgba(255,255,255,0.06); border: 1px solid var(--border); border-radius: 6px;
+	}
+	button { cursor: pointer; }
+	button:hover { background: rgba(255,255,255,0.12); }
+	.row { display: flex; gap: 6px; }
+	.row button { flex: 1; }
+	.checks { margin: 4px 0 10px; }
+	.checks label { display: flex; align-items: center; gap: 7px; margin-bottom: 5px; }
+	.checks input { width: auto; margin: 0; }
+	#stats { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; }
+	#stats b { color: var(--text); font-weight: 500; }
+	#legend { position: absolute; left: 16px; bottom: 16px; color: var(--muted); font-size: 11px;
+		background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 8px 11px; }
+</style>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js" } }
+</script>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+
+<div id="panel">
+	<h1>Mechanical Pencil Database</h1>
+	<div class="sub">3D view, built from the pencil data</div>
+
+	<label>
+		<span>pencil</span>
+		<select id="pencil"></select>
+	</label>
+
+	<label>
+		<span>colour variant</span>
+		<select id="colour"></select>
+	</label>
+
+	<label>
+		<span>view</span>
+		<div class="row">
+			<button data-view="side">side</button>
+			<button data-view="three-quarter">3/4</button>
+			<button data-view="front">front</button>
+			<button data-view="tail">tail</button>
+		</div>
+	</label>
+
+	<div class="checks">
+		<label><input type="checkbox" id="edges"> part edges</label>
+		<label><input type="checkbox" id="grid" checked> reference grid</label>
+	</div>
+
+	<div id="stats"></div>
+</div>
+
+<div id="legend">drag to orbit &middot; scroll to zoom &middot; right drag to pan</div>
+
+<script type="module">
+import {ThreeViewer} from "./three-viewer.js";
+
+const manifest = await (await fetch("./manifest.json")).json();
+
+const canvas = document.getElementById("canvas");
+const viewer = new ThreeViewer(canvas, {finishes: manifest.finishes});
+
+const pencilSelect = document.getElementById("pencil");
+const colourSelect = document.getElementById("colour");
+
+for(const pencil of manifest.pencils) {
+	const option = document.createElement("option");
+	option.value = pencil.id;
+	option.textContent = pencil.title;
+	pencilSelect.appendChild(option);
+}
+
+async function loadPencil(id) {
+	const entry = manifest.pencils.find(pencil => pencil.id === id);
+	if(!entry) {
+		return;
+	}
+
+	const scene = await (await fetch("./scene-" + entry.id + ".json")).json();
+
+	colourSelect.innerHTML = "";
+	const noVariant = document.createElement("option");
+	noVariant.value = "-1";
+	noVariant.textContent = "No variant";
+	colourSelect.appendChild(noVariant);
+	for(const [index, colour] of entry.colours.entries()) {
+		const option = document.createElement("option");
+		option.value = String(index);
+		option.textContent = colour;
+		colourSelect.appendChild(option);
+	}
+
+	await viewer.loadPencil({
+		scene,
+		records: entry.records,
+		colours: entry.colours
+	});
+	viewer.setView("three-quarter");
+
+	document.getElementById("stats").innerHTML =
+		`length <b>${entry.totalLength.toFixed(2)} mm</b> &middot; ` +
+		`parts <b>${entry.partCount}</b> &middot; ` +
+		`variants <b>${entry.colours.length}</b><br>` +
+		`lead <b>${entry.leadSize} mm</b> &middot; accuracy <b>${entry.accuracy}</b>`;
+}
+
+pencilSelect.addEventListener("change", () => loadPencil(pencilSelect.value));
+colourSelect.addEventListener("change", () => viewer.setColour(Number(colourSelect.value)));
+document.getElementById("edges").addEventListener("change", event => viewer.setEdges(event.target.checked));
+document.getElementById("grid").addEventListener("change", event => viewer.setGrid(event.target.checked));
+
+for(const button of document.querySelectorAll("button[data-view]")) {
+	button.addEventListener("click", () => viewer.setView(button.dataset.view));
+}
+
+await loadPencil(manifest.pencils[0].id);
+</script>
+</body>
+</html>

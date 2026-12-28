@@ -7,6 +7,11 @@ export default defineConfig({
 	plugins: [react()],
 	server: {
 		port: Number(process.env.EDITOR_WEB_PORT ?? 5173),
+		// the 3D renderer lives with the other renderers, outside of the
+		// editor, so vite has to be allowed to read it
+		fs: {
+			allow: [".."]
+		},
 		proxy: {
 			"/api": {
 				target: `http://localhost:${API_PORT}`,

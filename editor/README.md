@@ -4,8 +4,11 @@ A local web editor for the mechanical pencil data in `data/pencil/<brand>/`.
 
 The editor reads and writes the real JSON files in this repository, validates
 them against the data model in `scripts/model`, and previews them with the
-project's own SVG renderers - so what you see in the preview is exactly what
+project's own renderers - so what you see in the preview is exactly what
 `npm run generate-output` will produce.
+
+The 3D renderer (`scripts/renderer/three/`) is in the editor too, so a pencil
+can be looked at from the outside while its data is being edited.
 
 ## Running it
 
@@ -68,6 +71,12 @@ technical drawings. Pick a colour variant to see that variant rendered.
 The preview is loaded as an image rather than injected into the page, so
 nothing in a data file can ever execute in the browser.
 
+The **3D** renderer is the exception. It draws the pencil as a three.js scene
+in a canvas, which is the only way to show the pencil as it looks from the
+outside rather than as a cross section. It is the same renderer that
+`npm run generate-3d` uses, and the colour variants are switched by
+re-colouring the scene rather than by building it again.
+
 ### Validation
 
 The validation panel shows what is wrong with the current document:
@@ -105,7 +114,7 @@ The server is a small JSON API.
 | `POST` | `/api/brand` | create a brand folder |
 | `DELETE` | `/api/brand?brand=` | delete a brand folder |
 | `POST` | `/api/validate` | validate a document |
-| `POST` | `/api/render` | render a document to SVG |
+| `POST` | `/api/render` | render a document to SVG or to a 3D scene |
 | `POST` | `/api/generate` | run the output generator for a brand |
 
 Brand and file names are validated on the server, so a request cannot reach
