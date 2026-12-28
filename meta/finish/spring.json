@@ -8,5 +8,69 @@
 		"<path stroke=\"dimgray\" stroke-linecap=\"round\" stroke-width=\"2\" d=\"M 1,1 L 8,60\"/>",
 		"<path stroke=\"white\" stroke-linecap=\"round\" stroke-width=\"1\" d=\"M 1,1 L 8,60\"/>",
 		"</pattern>"
+	],
+	"decoration": [
+		{
+			"type": "rect",
+			"x": "5",
+			"y": "-{endHeight}/2 - 5",
+			"width": "{length}-10",
+			"height": "{startHeight} + 10",
+			"stroke-width": "0",
+			"stroke": "black",
+			"fill": "url(#spring)"
+		},
+		{
+			"type": "repeat",
+			"count": 4,
+			"each": [
+				{
+					"type": "line",
+					"x1": "{index}*2 + 0.5",
+					"y1": "-{endHeight}/2 - 5",
+					"x2": "{index}*2 + 0.5",
+					"y2": "{endHeight}/2 + 5",
+					"stroke": "dimgray",
+					"stroke-linecap": "round",
+					"stroke-width": "2"
+				},
+				{
+					"type": "line",
+					"x1": "{index}*2 + 0.5",
+					"y1": "-{endHeight}/2 - 5",
+					"x2": "{index}*2 + 0.5",
+					"y2": "{endHeight}/2 + 5",
+					"stroke": "white",
+					"stroke-linecap": "round",
+					"stroke-width": "1"
+				}
+			]
+		},
+		{
+			"type": "repeat",
+			"count": 4,
+			"each": [
+				{
+					"type": "line",
+					"x1": "{length} - {index}*2 - 0.5",
+					"y1": "-{endHeight}/2 - 5",
+					"x2": "{length} - {index}*2 - 0.5",
+					"y2": "{endHeight}/2 + 5",
+					"stroke": "dimgray",
+					"stroke-linecap": "round",
+					"stroke-width": "2"
+				},
+				{
+					"type": "line",
+					"x1": "{length} - {index}*2 - 0.5",
+					"y1": "-{endHeight}/2 - 5",
+					"x2": "{length} - {index}*2 - 0.5",
+					"y2": "{endHeight}/2 + 5",
+					"stroke": "white",
+					"stroke-linecap": "round",
+					"stroke-width": "1"
+				}
+			]
+		}
 	]
 }

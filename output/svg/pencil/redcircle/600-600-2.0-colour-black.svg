@@ -102,8 +102,11 @@
 <!-- !right !both --><path d="M787.55 80 L787.55 120" stroke-width="0.5" stroke="dimgray" stroke-linejoin="round" fill="black" fill-opacity="1"/>
 <!-- !left !both --><path d="M739.95 80 L739.95 120" stroke-width="0.5" stroke="dimgray" stroke-linejoin="round" fill="black" fill-opacity="1"/>
 <!-- DEFAULT FINISH: knurled-small --><path d="M740 80 L787.5 80 L787.5 120 L740 120 Z" stroke-width="0.5" stroke="black" fill="url(#knurled-small)"/>
-<rect x="750" y="90" width="27.5" height="20" rx="3" ry="3" stroke-width="1" stroke="black" fill="black"/>
-<text x="763.75" y="100" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(740, 100)">
+<rect x="10" y="-10" width="27.5" height="20" rx="3" ry="3" fill="black" stroke="black" stroke-width="1"/>
+<text x="23.75" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: foot -->
 

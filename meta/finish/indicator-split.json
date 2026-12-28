@@ -2,7 +2,56 @@
 	"name": "indicator-split",
 	"description": "Lead grade indicator, with a rotational component that allows the shown grade to be changed.",
 	"ignored": true,
-	"in_built": true,
-	"pattern": [
+	"in_built": false,
+	"pattern": [],
+	"decoration": [
+		{
+			"type": "rect",
+			"x": "0",
+			"y": "-4",
+			"width": "{length}",
+			"height": "8",
+			"rx": "0",
+			"ry": "0",
+			"stroke-width": "1",
+			"stroke": "black",
+			"fill": "{background}"
+		},
+		{
+			"type": "rect",
+			"x": "6",
+			"y": "-{endHeight}/4",
+			"width": "{length}-12",
+			"height": "{startHeight}/2",
+			"rx": "3",
+			"ry": "3",
+			"stroke-width": "1",
+			"stroke": "black",
+			"fill": "{background}"
+		},
+		{
+			"type": "rect",
+			"x": "0.25",
+			"y": "-3.75",
+			"width": "{length}-0.5",
+			"height": "7.5",
+			"rx": "0",
+			"ry": "0",
+			"stroke-width": "1",
+			"stroke": "none",
+			"fill": "{background}"
+		},
+		{
+			"type": "text",
+			"x": "{length}/2",
+			"y": "0",
+			"text-anchor": "middle",
+			"dominant-baseline": "central",
+			"font-family": "sans-serif",
+			"fill": "black",
+			"stroke": "dimgray",
+			"stroke-width": "0.5",
+			"text": "HB"
+		}
 	]
 }

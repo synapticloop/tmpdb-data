@@ -176,10 +176,10 @@
 
 
 <!-- renderPart: hexagonal -->
-<path d="M240.575 220 L739.425 220 L739.425 260 L240.575 260 L240.575 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M240.575 220 L739.425 220 M739.425 260 L240.575 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M739.425 220 L739.425 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M240.575 220 L240.575 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M240.575 220 L739.425 220 L739.425 260 L240.575 260 L240.575 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M240.575 220 L739.425 220 M739.425 260 L240.575 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M739.425 220 L739.425 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M240.575 220 L240.575 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 <line x1="245.625" y1="240" x2="744.375" y2="240" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
 <line x1="245.625" y1="240" x2="744.375" y2="240" stroke-width="0.5" stroke="black" fill="none" stroke-opacity="0.5"/>
 
@@ -208,34 +208,34 @@
 
 
 <!-- renderPart: cone -->
-<path d="M763.075 220 L771.925 220.625 L771.925 259.375 L763.075 260 L763.075 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M763.075 220 L771.925 220.625 M771.925 259.375 L763.075 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M771.925 220.625 L771.925 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M763.075 220 L763.075 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M763.075 220 L771.925 220.625 L771.925 259.375 L763.075 260 L763.075 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M763.075 220 L771.925 220.625 M771.925 259.375 L763.075 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M771.925 220.625 L771.925 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M763.075 220 L763.075 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M771.825 220.625 L780.675 220.625 L780.675 259.375 L771.825 259.375 L771.825 220.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M771.825 220.625 L780.675 220.625 M780.675 259.375 L771.825 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M780.675 220.625 L780.675 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M771.825 220.625 L771.825 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M771.825 220.625 L780.675 220.625 L780.675 259.375 L771.825 259.375 L771.825 220.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M771.825 220.625 L780.675 220.625 M780.675 259.375 L771.825 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M780.675 220.625 L780.675 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M771.825 220.625 L771.825 259.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 
 
 <!-- renderSideComponent: cap -->
 
 
 <!-- renderPart: cylinder -->
-<path d="M780.575 225 L801.925 225 L801.925 255 L780.575 255 L780.575 225" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M780.575 225 L801.925 225 M801.925 255 L780.575 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M801.925 225 L801.925 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M780.575 225 L780.575 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M780.575 225 L801.925 225 L801.925 255 L780.575 255 L780.575 225" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M780.575 225 L801.925 225 M801.925 255 L780.575 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M801.925 225 L801.925 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M780.575 225 L780.575 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 
 
 <!-- renderPart: octagonal -->
-<path d="M801.825 220 L848.175 220 L848.175 260 L801.825 260 L801.825 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M801.825 220 L848.175 220 M848.175 260 L801.825 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M848.175 220 L848.175 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M801.825 220 L801.825 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M801.825 220 L848.175 220 L848.175 260 L801.825 260 L801.825 220" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M801.825 220 L848.175 220 M848.175 260 L801.825 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M848.175 220 L848.175 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M801.825 220 L801.825 260" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 <line x1="801.875" y1="228.57142857142858" x2="848.125" y2="228.57142857142858" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
 <line x1="801.875" y1="228.57142857142858" x2="848.125" y2="228.57142857142858" stroke-width="0.5" stroke="black" fill="none" stroke-opacity="0.5"/>
 <line x1="801.875" y1="251.42857142857142" x2="848.125" y2="251.42857142857142" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
@@ -243,17 +243,17 @@
 
 
 <!-- renderPart: cylinder -->
-<path d="M848.075 218.75 L854.425 218.75 L854.425 261.25 L848.075 261.25 L848.075 218.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<path d="M848.075 218.75 L854.425 218.75 M854.425 261.25 L848.075 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !right !both --><path d="M854.425 218.75 L854.425 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
-<!-- !left !both --><path d="M848.075 218.75 L848.075 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M848.075 218.75 L854.425 218.75 L854.425 261.25 L848.075 261.25 L848.075 218.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<path d="M848.075 218.75 L854.425 218.75 M854.425 261.25 L848.075 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !right !both --><path d="M854.425 218.75 L854.425 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
+<!-- !left !both --><path d="M848.075 218.75 L848.075 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 
 
 <!-- renderPart: convex -->
-<path d="M854.375 218.75 Q861.875 240 854.375 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill=" #171e2a" fill-opacity="1"/>
+<path d="M854.375 218.75 Q861.875 240 854.375 261.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#171e2a" fill-opacity="1"/>
 
 <!-- TAPER START: hexagonal -->
-<path d="M 240.525 220.25 L 245.625 220.25 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.75 L 240.525 259.75 Z" stroke-width="0" stroke="0" stroke-linecap="round" fill-opacity="1" fill=" #171e2a" /><path d="M 245.625 220.5 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.45" stroke-width="1.5" stroke="gray" stroke-linecap="round" fill-opacity="0" fill="none" /><path d="M 245.625 220.5 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.5" stroke-width="0.5" stroke="black" stroke-opacity="0.5" stroke-linecap="round" fill-opacity="0" fill="none" /></g><text x="50%" y="320" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Copyright (c) // Synapticloop // The Mechanical Pencil Database (tmpdb)</text>
+<path d="M 240.525 220.25 L 245.625 220.25 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.75 L 240.525 259.75 Z" stroke-width="0" stroke="0" stroke-linecap="round" fill-opacity="1" fill="#171e2a" /><path d="M 245.625 220.5 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.45" stroke-width="1.5" stroke="gray" stroke-linecap="round" fill-opacity="0" fill="none" /><path d="M 245.625 220.5 C 239.375 225, 239.375 235, 245.625 240 C 239.375 245, 239.375 255, 245.625 259.5" stroke-width="0.5" stroke="black" stroke-opacity="0.5" stroke-linecap="round" fill-opacity="0" fill="none" /></g><text x="50%" y="320" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Copyright (c) // Synapticloop // The Mechanical Pencil Database (tmpdb)</text>
 <text x="50%" y="340" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</text>
 <text x="990" y="350" font-size="0.5em" font-weight="bold" text-anchor="end" dominant-baseline="middle">SVGPencilAllRenderer</text>
 </svg>

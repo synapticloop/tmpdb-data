@@ -1,0 +1,21 @@
+{
+	"name": "indicator-etched",
+	"description": "The lead grade etched into the barrel.",
+	"ignored": true,
+	"in_built": false,
+	"pattern": [],
+	"decoration": [
+		{
+			"type": "text",
+			"x": "{length}/2",
+			"y": "0",
+			"text-anchor": "middle",
+			"dominant-baseline": "central",
+			"font-family": "sans-serif",
+			"fill": "black",
+			"stroke": "dimgray",
+			"stroke-width": "0.5",
+			"text": "HB"
+		}
+	]
+}

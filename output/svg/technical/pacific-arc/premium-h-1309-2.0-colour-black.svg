@@ -264,7 +264,6 @@
 <!-- !right !both --><path d="M971.3 477.5 L971.3 522.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !left !both --><path d="M943.7 477.5 L943.7 522.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <path d="M788.5 465.875 Q811.25 488.375 821.25 465.875 Z" stroke-width="3" stroke="#000000" fill="#000000" stroke-linecap="round" />
-<rect x="788.5" y="465.875" width="35" height="-12.5" stroke-width="3" stroke="#000000" fill="#000000" stroke-linecap="round" />
 <line x1="786.25" y1="464.375" x2="968.75" y2="464.375" stroke-width="3" stroke="#000000" fill="#000000" stroke-linecap="round" />
 <path d="M968.75 464.375 Q988.75 471.875 968.75 479.375" stroke-width="3" stroke="#000000" fill="none" stroke-linecap="round" />
 
@@ -288,8 +287,11 @@
 <!-- !right !both --><path d="M1038.8 479.375 L1038.8 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !left !both --><path d="M991.2 479.375 L991.2 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- DEFAULT FINISH: knurled --><path d="M991.25 479.375 L1038.75 479.375 L1038.75 520.625 L991.25 520.625 Z" stroke-width="0.5" stroke="black" fill="url(#knurled)"/>
-<rect x="1001.25" y="489.6875" width="27.5" height="20.625" rx="3" ry="3" stroke-width="1" stroke="black" fill="#000000"/>
-<text x="1015" y="500" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(991.25, 500)">
+<rect x="10" y="-10.3125" width="27.5" height="20.625" rx="3" ry="3" fill="#000000" stroke="black" stroke-width="1"/>
+<text x="23.75" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: foot -->
 

@@ -201,9 +201,19 @@
 <path d="M593.7 480 L1010.05 480 M1010.05 520 L593.7 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#24549C" fill-opacity="1"/>
 <!-- !right !both --><path d="M1010.05 480 L1010.05 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#24549C" fill-opacity="1"/>
 <!-- !left !both --><path d="M593.7 480 L593.7 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#24549C" fill-opacity="1"/>
-
-<!-- shine -->
-<line x1="593.75" y1="497" x2="1010" y2="497" stroke-width="4" stroke-opacity="0.2" stroke="white" /><line x1="593.75" y1="498" x2="1010" y2="498" stroke-width="1" stroke-opacity="0.2" stroke="white" /><line x1="593.75" y1="494" x2="1010" y2="494" stroke-width="1" stroke-opacity="0.1" stroke="white" /><line x1="593.75" y1="481" x2="1010" y2="481" stroke-width="2" stroke-opacity="0.3" stroke="black" /><line x1="593.75" y1="482" x2="1010" y2="484" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="593.75" y1="503" x2="1010" y2="503" stroke-width="4" stroke-opacity="0.2" stroke="white" /><line x1="593.75" y1="502" x2="1010" y2="502" stroke-width="1" stroke-opacity="0.2" stroke="white" /><line x1="593.75" y1="506" x2="1010" y2="506" stroke-width="1" stroke-opacity="0.1" stroke="white" /><line x1="593.75" y1="516" x2="1010" y2="516" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="593.75" y1="519" x2="1010" y2="519" stroke-width="2" stroke-opacity="0.3" stroke="black" /><line x1="593.75" y1="518" x2="1010" y2="516" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="596.25" y1="500" x2="1012.5" y2="500" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
+<!-- DECORATION: shine --><g transform="translate(593.75, 500)">
+<line x1="0" y1="-3" x2="416.25" y2="-3" stroke="white" stroke-width="4" stroke-opacity="0.2"/>
+<line x1="0" y1="-2" x2="416.25" y2="-2" stroke="white" stroke-width="1" stroke-opacity="0.2"/>
+<line x1="0" y1="-6" x2="416.25" y2="-6" stroke="white" stroke-width="1" stroke-opacity="0.1"/>
+<line x1="0" y1="-19" x2="416.25" y2="-19" stroke="black" stroke-width="2" stroke-opacity="0.3"/>
+<line x1="0" y1="-18" x2="416.25" y2="-16" stroke="black" stroke-width="2" stroke-opacity="0.1"/>
+<line x1="0" y1="17" x2="416.25" y2="17" stroke="white" stroke-width="4" stroke-opacity="0.2"/>
+<line x1="0" y1="18" x2="416.25" y2="18" stroke="white" stroke-width="1" stroke-opacity="0.2"/>
+<line x1="0" y1="14" x2="416.25" y2="14" stroke="white" stroke-width="1" stroke-opacity="0.1"/>
+<line x1="0" y1="19" x2="416.25" y2="19" stroke="black" stroke-width="2" stroke-opacity="0.3"/>
+<line x1="0" y1="18" x2="416.25" y2="16" stroke="black" stroke-width="2" stroke-opacity="0.1"/>
+</g>
+<line x1="596.25" y1="500" x2="1012.5" y2="500" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
 <line x1="596.25" y1="500" x2="1012.5" y2="500" stroke-width="0.5" stroke="black" fill="none" stroke-opacity="0.5"/>
 
 
@@ -222,8 +232,11 @@
 <path d="M1022.45 480 L1068.8 480 M1068.8 520 L1022.45 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !right !both --><path d="M1068.8 480 L1068.8 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M1022.45 480 L1022.45 520" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
-<rect x="1032.5" y="490" width="26.25" height="20" rx="3" ry="3" stroke-width="1" stroke="black" fill="silver"/>
-<text x="1045.625" y="500" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(1022.5, 500)">
+<rect x="10" y="-10" width="26.25" height="20" rx="3" ry="3" fill="silver" stroke="black" stroke-width="1"/>
+<text x="23.125" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: tail -->
 

@@ -73,17 +73,20 @@
 <path d="M711.2 94.375 L781.3 94.375 M781.3 145.625 L711.2 145.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 94.375 L781.3 145.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 94.375 L711.2 145.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="95.375" x2="719.3269230769231" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="95.375" x2="724.7115384615385" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="95.375" x2="730.0961538461538" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="95.375" x2="735.4807692307693" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="95.375" x2="740.8653846153846" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="95.375" x2="751.6346153846154" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="95.375" x2="757.0192307692307" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="95.375" x2="762.4038461538462" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="95.375" x2="767.7884615384615" y2="144.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="95.375" x2="773.1730769230769" y2="144.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="107.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 120)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->
@@ -161,17 +164,20 @@
 <path d="M711.2 214.375 L781.3 214.375 M781.3 265.625 L711.2 265.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 214.375 L781.3 265.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 214.375 L711.2 265.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="215.375" x2="719.3269230769231" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="215.375" x2="724.7115384615385" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="215.375" x2="730.0961538461538" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="215.375" x2="735.4807692307693" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="215.375" x2="740.8653846153846" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="215.375" x2="751.6346153846154" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="215.375" x2="757.0192307692307" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="215.375" x2="762.4038461538462" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="215.375" x2="767.7884615384615" y2="264.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="215.375" x2="773.1730769230769" y2="264.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="227.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 240)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->
@@ -249,17 +255,20 @@
 <path d="M711.2 334.375 L781.3 334.375 M781.3 385.625 L711.2 385.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 334.375 L781.3 385.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 334.375 L711.2 385.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="335.375" x2="719.3269230769231" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="335.375" x2="724.7115384615385" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="335.375" x2="730.0961538461538" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="335.375" x2="735.4807692307693" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="335.375" x2="740.8653846153846" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="335.375" x2="751.6346153846154" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="335.375" x2="757.0192307692307" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="335.375" x2="762.4038461538462" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="335.375" x2="767.7884615384615" y2="384.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="335.375" x2="773.1730769230769" y2="384.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="347.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 360)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->
@@ -337,17 +346,20 @@
 <path d="M711.2 454.375 L781.3 454.375 M781.3 505.625 L711.2 505.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 454.375 L781.3 505.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 454.375 L711.2 505.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="455.375" x2="719.3269230769231" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="455.375" x2="724.7115384615385" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="455.375" x2="730.0961538461538" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="455.375" x2="735.4807692307693" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="455.375" x2="740.8653846153846" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="455.375" x2="751.6346153846154" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="455.375" x2="757.0192307692307" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="455.375" x2="762.4038461538462" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="455.375" x2="767.7884615384615" y2="504.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="455.375" x2="773.1730769230769" y2="504.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="467.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 480)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->
@@ -425,17 +437,20 @@
 <path d="M711.2 574.375 L781.3 574.375 M781.3 625.625 L711.2 625.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 574.375 L781.3 625.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 574.375 L711.2 625.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="575.375" x2="719.3269230769231" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="575.375" x2="724.7115384615385" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="575.375" x2="730.0961538461538" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="575.375" x2="735.4807692307693" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="575.375" x2="740.8653846153846" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="575.375" x2="751.6346153846154" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="575.375" x2="757.0192307692307" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="575.375" x2="762.4038461538462" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="575.375" x2="767.7884615384615" y2="624.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="575.375" x2="773.1730769230769" y2="624.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="587.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 600)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->
@@ -513,17 +528,20 @@
 <path d="M711.2 694.375 L781.3 694.375 M781.3 745.625 L711.2 745.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !right !both --><path d="M781.3 694.375 L781.3 745.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
 <!-- !left !both --><path d="M711.2 694.375 L711.2 745.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#E1C16E" fill-opacity="1"/>
-<line x1="719.3269230769231" y1="695.375" x2="719.3269230769231" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="724.7115384615385" y1="695.375" x2="724.7115384615385" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="730.0961538461538" y1="695.375" x2="730.0961538461538" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="735.4807692307693" y1="695.375" x2="735.4807692307693" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="740.8653846153846" y1="695.375" x2="740.8653846153846" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="751.6346153846154" y1="695.375" x2="751.6346153846154" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="757.0192307692307" y1="695.375" x2="757.0192307692307" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="762.4038461538462" y1="695.375" x2="762.4038461538462" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="767.7884615384615" y1="695.375" x2="767.7884615384615" y2="744.625" stroke-width="1" stroke="gray" />
-<line x1="773.1730769230769" y1="695.375" x2="773.1730769230769" y2="744.625" stroke-width="1" stroke="gray" />
-<circle r="4" cx="726.25" cy="707.1875" stroke="black" stroke-width="0.5" fill="dimgray" fill-opacity="1"/>
+<!-- DECORATION: ferrule --><g transform="translate(711.25, 720)">
+<line x1="8.076923076923077" y1="-24.625" x2="8.076923076923077" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="13.461538461538463" y1="-24.625" x2="13.461538461538463" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="18.846153846153847" y1="-24.625" x2="18.846153846153847" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="24.230769230769234" y1="-24.625" x2="24.230769230769234" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="29.615384615384617" y1="-24.625" x2="29.615384615384617" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="40.38461538461539" y1="-24.625" x2="40.38461538461539" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="45.769230769230774" y1="-24.625" x2="45.769230769230774" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="51.15384615384615" y1="-24.625" x2="51.15384615384615" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="56.53846153846154" y1="-24.625" x2="56.53846153846154" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="61.92307692307693" y1="-24.625" x2="61.92307692307693" y2="24.625" stroke="gray" stroke-width="1"/>
+<line x1="67.3076923076923" y1="-24.625" x2="67.3076923076923" y2="24.625" stroke="gray" stroke-width="1"/>
+<circle cx="15" cy="-12.8125" r="4" fill="dimgray" fill-opacity="1" stroke="black" stroke-width="0.5"/>
+</g>
 
 
 <!-- renderSideComponent: cap -->

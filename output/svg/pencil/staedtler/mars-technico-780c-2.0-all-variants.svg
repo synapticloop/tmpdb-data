@@ -88,7 +88,10 @@
 <path d="M750.575 98.125 L780.675 98.125 M780.675 141.875 L750.575 141.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !right !both --><path d="M780.675 98.125 L780.675 141.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M750.575 98.125 L750.575 141.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
-<text x="765.625" y="120" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 12}" > HB</tspan></text><path d="M583.125 94.125 Q575.625 91.625 583.125 86.625" stroke-width="3" stroke="silver" fill="none" stroke-linecap="round" />
+<!-- DECORATION: indicator-etched --><g transform="translate(750.625, 120)">
+<text x="15" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+<path d="M583.125 94.125 Q575.625 91.625 583.125 86.625" stroke-width="3" stroke="silver" fill="none" stroke-linecap="round" />
 <line x1="583.125" y1="86.625" x2="743.125" y2="86.625" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <line x1="598.125" y1="99.125" x2="583.125" y2="94.125" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <line x1="614.375" y1="94.125" x2="598.125" y2="99.125" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
@@ -180,7 +183,10 @@
 <path d="M750.575 218.125 L780.675 218.125 M780.675 261.875 L750.575 261.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !right !both --><path d="M780.675 218.125 L780.675 261.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M750.575 218.125 L750.575 261.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
-<text x="765.625" y="240" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 12}" > HB</tspan></text><path d="M583.125 214.125 Q575.625 211.625 583.125 206.625" stroke-width="3" stroke="silver" fill="none" stroke-linecap="round" />
+<!-- DECORATION: indicator-etched --><g transform="translate(750.625, 240)">
+<text x="15" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+<path d="M583.125 214.125 Q575.625 211.625 583.125 206.625" stroke-width="3" stroke="silver" fill="none" stroke-linecap="round" />
 <line x1="583.125" y1="206.625" x2="743.125" y2="206.625" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <line x1="598.125" y1="219.125" x2="583.125" y2="214.125" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />
 <line x1="614.375" y1="214.125" x2="598.125" y2="219.125" stroke-width="3" stroke="silver" fill="silver" stroke-linecap="round" />

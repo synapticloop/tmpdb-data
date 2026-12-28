@@ -61,12 +61,16 @@
 <path d="M336.825 225 L354.425 225 M354.425 255 L336.825 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M354.425 225 L354.425 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M336.825 225 L336.825 255" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<line x1="336.875" y1="225" x2="341.875" y2="255" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="336.875" y1="225" x2="341.875" y2="255" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="341.875" y1="225" x2="346.875" y2="255" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="341.875" y1="225" x2="346.875" y2="255" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="346.875" y1="225" x2="351.875" y2="255" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="346.875" y1="225" x2="351.875" y2="255" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: threaded --><g transform="translate(336.875, 240)">
+<line x1="0" y1="-15" x2="5" y2="15" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0" y1="-15" x2="5" y2="15" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="5" y1="-15" x2="10" y2="15" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="5" y1="-15" x2="10" y2="15" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="-15" x2="15" y2="15" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="-15" x2="15" y2="15" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="15" y1="-15" x2="20" y2="15" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="15" y1="-15" x2="20" y2="15" stroke="white" stroke-width="1" stroke-linecap="round"/>
+</g>
 <line x1="354.375" y1="240" x2="281.875" y2="240" stroke-linecap="round" stroke="green"  stroke-width="2" />
 <line x1="281.875" y1="240" x2="281.875" y2="180" stroke="green" stroke-linecap="round"  stroke-width="2" />
 
@@ -93,7 +97,6 @@
 <!-- !right !both --><path d="M901.925 212.5 L901.925 267.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M865.575 212.5 L865.575 267.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <path d="M709.375 202.5 Q724.375 222.5 740.625 202.5 Z" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
-<rect x="709.375" y="202.5" width="32.5" height="-10" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <line x1="708.125" y1="201.25" x2="846.875" y2="201.25" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <line x1="846.875" y1="201.25" x2="865.625" y2="213.5" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 

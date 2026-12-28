@@ -270,7 +270,6 @@
 <!-- !right !both --><path d="M961.925 476.25 L961.925 523.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M929.325 476.25 L929.325 523.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <path d="M771.5 466.5 Q794.375 488.75 804.375 464.25 Z" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
-<rect x="771.5" y="466.5" width="35" height="-14.5" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <line x1="769.375" y1="464.75" x2="936.875" y2="459.75" stroke-width="4" stroke="white" fill="white" stroke-linecap="round" />
 <line x1="936.875" y1="461" x2="959.375" y2="464.75" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <path d="M959.375 464.75 Q991.875 469.75 959.375 477.25" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
@@ -302,8 +301,11 @@
 <!-- !right !both --><path d="M1035.675 479.375 L1035.675 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M988.075 479.375 L988.075 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- DEFAULT FINISH: knurled --><path d="M988.125 479.375 L1035.625 479.375 L1035.625 520.625 L988.125 520.625 Z" stroke-width="0.5" stroke="black" fill="url(#knurled)"/>
-<rect x="998.125" y="489.6875" width="27.5" height="20.625" rx="3" ry="3" stroke-width="1" stroke="black" fill="white"/>
-<text x="1011.875" y="500" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(988.125, 500)">
+<rect x="10" y="-10.3125" width="27.5" height="20.625" rx="3" ry="3" fill="white" stroke="black" stroke-width="1"/>
+<text x="23.75" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: foot -->
 

@@ -248,10 +248,13 @@
 <path d="M629.325 476.25 L669.425 476.25 M669.425 523.75 L629.325 523.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="grey" fill-opacity="1"/>
 <!-- !right !both --><path d="M669.425 476.25 L669.425 523.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="grey" fill-opacity="1"/>
 <!-- !left !both --><path d="M629.325 476.25 L629.325 523.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="grey" fill-opacity="1"/>
-<rect x="629.375" y="496" width="40" height="8" rx="0" ry="0" stroke-width="1" stroke="black" fill="grey"/>
-<rect x="635.375" y="488.125" width="28" height="23.75" rx="3" ry="3" stroke-width="1" stroke="black" fill="grey"/>
-<rect x="629.625" y="496.25" width="39.5" height="7.5" rx="0" ry="0" stroke-width="1" stroke="none" fill="grey"/>
-<text x="649.375" y="500" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 14}" > HB</tspan></text>
+<!-- DECORATION: indicator-split --><g transform="translate(629.375, 500)">
+<rect x="0" y="-4" width="40" height="8" rx="0" ry="0" fill="grey" stroke="black" stroke-width="1"/>
+<rect x="6" y="-11.875" width="28" height="23.75" rx="3" ry="3" fill="grey" stroke="black" stroke-width="1"/>
+<rect x="0.25" y="-3.75" width="39.5" height="7.5" rx="0" ry="0" fill="grey" stroke="none" stroke-width="1"/>
+<text x="20" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: body -->
 
@@ -275,7 +278,6 @@
 <!-- !right !both --><path d="M1011.925 476.875 L1011.925 523.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !left !both --><path d="M988.075 476.875 L988.075 523.125" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <path d="M832.875 465.875 Q855.625 488.375 865.625 465.875 Z" stroke-width="3" stroke="#b4b8b9" fill="#b4b8b9" stroke-linecap="round" />
-<rect x="832.875" y="465.875" width="35" height="-12.5" stroke-width="3" stroke="#b4b8b9" fill="#b4b8b9" stroke-linecap="round" />
 <line x1="830.625" y1="464.375" x2="1013.125" y2="464.375" stroke-width="3" stroke="#b4b8b9" fill="#b4b8b9" stroke-linecap="round" />
 <path d="M1013.125 464.375 Q1033.125 471.875 1013.125 478.125" stroke-width="3" stroke="#b4b8b9" fill="none" stroke-linecap="round" />
 
@@ -305,10 +307,12 @@
 <path d="M1046.825 479.375 L1101.925 479.375 M1101.925 520.625 L1046.825 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0174bd" fill-opacity="1"/>
 <!-- !right !both --><path d="M1101.925 479.375 L1101.925 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0174bd" fill-opacity="1"/>
 <!-- !left !both --><path d="M1046.825 479.375 L1046.825 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#0174bd" fill-opacity="1"/>
+<!-- DECORATION: sharpener-exposed --><g transform="translate(1046.875, 500)">
+<rect x="10" y="-10.3125" width="35" height="20.625" fill="#0174bd" stroke="black" stroke-width="1"/>
+<polygon points="11 -9.3125 44 -9.3125 44 -4.3125 11 0.6875" fill="gray" stroke="gray" stroke-width="1"/>
+<line x1="10.5" y1="0.6875" x2="44.5" y2="-4.3125" stroke="silver" stroke-width="1"/>
+</g>
 
-<!-- sharpener-exposed --><rect x="1056.875" y="489.6875" width="35" height="20.625" stroke-width="1" stroke="black" fill="#0174bd"/>
-<path d="M1057.875 490.6875 L 1090.875 490.6875 L 1090.875 495.6875 L 1057.875 500.6875 Z" stroke-width="1" stroke="gray" fill="gray" />
-<line x1="1057.375" y1="500.6875" x2="1091.375" y2="495.6875" stroke="silver" stroke-width="1" />
 
 <!-- renderPart: cylinder -->
 <path d="M1101.825 480 L1104.425 480 L1104.425 520 L1101.825 520 L1101.825 480" stroke-width="0" stroke="none" stroke-linejoin="round" fill="#0174bd" fill-opacity="1"/>

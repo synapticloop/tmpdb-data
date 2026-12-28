@@ -52,14 +52,18 @@
 <path d="M303.7 103.75 L327.55 103.75 M327.55 136.25 L303.7 136.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !right !both --><path d="M327.55 103.75 L327.55 136.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !left !both --><path d="M303.7 103.75 L303.7 136.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
-<line x1="303.75" y1="103.75" x2="308.75" y2="136.25" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="303.75" y1="103.75" x2="308.75" y2="136.25" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="308.75" y1="103.75" x2="313.75" y2="136.25" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="308.75" y1="103.75" x2="313.75" y2="136.25" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="313.75" y1="103.75" x2="318.75" y2="136.25" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="313.75" y1="103.75" x2="318.75" y2="136.25" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="318.75" y1="103.75" x2="323.75" y2="136.25" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="318.75" y1="103.75" x2="323.75" y2="136.25" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: threaded --><g transform="translate(303.75, 120)">
+<line x1="0" y1="-16.25" x2="5" y2="16.25" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0" y1="-16.25" x2="5" y2="16.25" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="5" y1="-16.25" x2="10" y2="16.25" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="5" y1="-16.25" x2="10" y2="16.25" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="-16.25" x2="15" y2="16.25" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="-16.25" x2="15" y2="16.25" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="15" y1="-16.25" x2="20" y2="16.25" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="15" y1="-16.25" x2="20" y2="16.25" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="20" y1="-16.25" x2="25" y2="16.25" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="20" y1="-16.25" x2="25" y2="16.25" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+</g>
 <line x1="303.75" y1="120" x2="367.5" y2="120" stroke-linecap="round" stroke="blue"  stroke-width="2" />
 <line x1="367.5" y1="120" x2="367.5" y2="180" stroke="blue" stroke-linecap="round"  stroke-width="2" />
 <line x1="263.75" y1="240" x2="303.75" y2="240" stroke-linecap="round" stroke="red"  stroke-width="2" />
@@ -119,16 +123,18 @@
 <path d="M427.45 461.25 L453.8 461.25 M453.8 498.75 L427.45 498.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !right !both --><path d="M453.8 461.25 L453.8 498.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !left !both --><path d="M427.45 461.25 L427.45 498.75" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
-<line x1="427.5" y1="461.25" x2="432.5" y2="498.75" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="427.5" y1="461.25" x2="432.5" y2="498.75" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="432.5" y1="461.25" x2="437.5" y2="498.75" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="432.5" y1="461.25" x2="437.5" y2="498.75" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="437.5" y1="461.25" x2="442.5" y2="498.75" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="437.5" y1="461.25" x2="442.5" y2="498.75" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="442.5" y1="461.25" x2="447.5" y2="498.75" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="442.5" y1="461.25" x2="447.5" y2="498.75" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="447.5" y1="461.25" x2="452.5" y2="498.75" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="447.5" y1="461.25" x2="452.5" y2="498.75" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: threaded --><g transform="translate(427.5, 480)">
+<line x1="0" y1="-18.75" x2="5" y2="18.75" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0" y1="-18.75" x2="5" y2="18.75" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="5" y1="-18.75" x2="10" y2="18.75" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="5" y1="-18.75" x2="10" y2="18.75" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="-18.75" x2="15" y2="18.75" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="-18.75" x2="15" y2="18.75" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="15" y1="-18.75" x2="20" y2="18.75" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="15" y1="-18.75" x2="20" y2="18.75" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+<line x1="20" y1="-18.75" x2="25" y2="18.75" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="20" y1="-18.75" x2="25" y2="18.75" stroke="#b4b8b9" stroke-width="1" stroke-linecap="round"/>
+</g>
 <line x1="453.75" y1="480" x2="387.5" y2="480" stroke-linecap="round" stroke="green"  stroke-width="2" />
 <line x1="387.5" y1="480" x2="387.5" y2="420" stroke="green" stroke-linecap="round"  stroke-width="2" />
 
@@ -180,8 +186,11 @@
 <!-- !right !both --><path d="M887.55 460 L887.55 500" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- !left !both --><path d="M839.95 460 L839.95 500" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#b4b8b9" fill-opacity="1"/>
 <!-- DEFAULT FINISH: knurled-small --><path d="M840 460 L887.5 460 L887.5 500 L840 500 Z" stroke-width="0.5" stroke="black" fill="url(#knurled-small)"/>
-<rect x="850" y="470" width="27.5" height="20" rx="3" ry="3" stroke-width="1" stroke="black" fill="#b4b8b9"/>
-<text x="863.75" y="480" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(840, 480)">
+<rect x="10" y="-10" width="27.5" height="20" rx="3" ry="3" fill="#b4b8b9" stroke="black" stroke-width="1"/>
+<text x="23.75" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: foot -->
 

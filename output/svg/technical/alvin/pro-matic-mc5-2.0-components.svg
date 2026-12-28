@@ -117,9 +117,19 @@
 <path d="M443.7 280 L860.05 280 M860.05 320 L443.7 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M860.05 280 L860.05 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M443.7 280 L443.7 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-
-<!-- shine -->
-<line x1="443.75" y1="297" x2="860" y2="297" stroke-width="4" stroke-opacity="0.2" stroke="white" /><line x1="443.75" y1="298" x2="860" y2="298" stroke-width="1" stroke-opacity="0.2" stroke="white" /><line x1="443.75" y1="294" x2="860" y2="294" stroke-width="1" stroke-opacity="0.1" stroke="white" /><line x1="443.75" y1="281" x2="860" y2="281" stroke-width="2" stroke-opacity="0.3" stroke="black" /><line x1="443.75" y1="282" x2="860" y2="284" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="443.75" y1="303" x2="860" y2="303" stroke-width="4" stroke-opacity="0.2" stroke="white" /><line x1="443.75" y1="302" x2="860" y2="302" stroke-width="1" stroke-opacity="0.2" stroke="white" /><line x1="443.75" y1="306" x2="860" y2="306" stroke-width="1" stroke-opacity="0.1" stroke="white" /><line x1="443.75" y1="316" x2="860" y2="316" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="443.75" y1="319" x2="860" y2="319" stroke-width="2" stroke-opacity="0.3" stroke="black" /><line x1="443.75" y1="318" x2="860" y2="316" stroke-width="2" stroke-opacity="0.1" stroke="black" /><line x1="446.25" y1="300" x2="862.5" y2="300" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
+<!-- DECORATION: shine --><g transform="translate(443.75, 300)">
+<line x1="0" y1="-3" x2="416.25" y2="-3" stroke="white" stroke-width="4" stroke-opacity="0.2"/>
+<line x1="0" y1="-2" x2="416.25" y2="-2" stroke="white" stroke-width="1" stroke-opacity="0.2"/>
+<line x1="0" y1="-6" x2="416.25" y2="-6" stroke="white" stroke-width="1" stroke-opacity="0.1"/>
+<line x1="0" y1="-19" x2="416.25" y2="-19" stroke="black" stroke-width="2" stroke-opacity="0.3"/>
+<line x1="0" y1="-18" x2="416.25" y2="-16" stroke="black" stroke-width="2" stroke-opacity="0.1"/>
+<line x1="0" y1="17" x2="416.25" y2="17" stroke="white" stroke-width="4" stroke-opacity="0.2"/>
+<line x1="0" y1="18" x2="416.25" y2="18" stroke="white" stroke-width="1" stroke-opacity="0.2"/>
+<line x1="0" y1="14" x2="416.25" y2="14" stroke="white" stroke-width="1" stroke-opacity="0.1"/>
+<line x1="0" y1="19" x2="416.25" y2="19" stroke="black" stroke-width="2" stroke-opacity="0.3"/>
+<line x1="0" y1="18" x2="416.25" y2="16" stroke="black" stroke-width="2" stroke-opacity="0.1"/>
+</g>
+<line x1="446.25" y1="300" x2="862.5" y2="300" stroke-width="1.5" stroke="gray" fill="gray" stroke-opacity="1.0"/>
 <line x1="446.25" y1="300" x2="862.5" y2="300" stroke-width="0.5" stroke="black" fill="none" stroke-opacity="0.5"/>
 
 
@@ -138,8 +148,11 @@
 <path d="M872.45 280 L918.8 280 M918.8 320 L872.45 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M918.8 280 L918.8 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M872.45 280 L872.45 320" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<rect x="882.5" y="290" width="26.25" height="20" rx="3" ry="3" stroke-width="1" stroke="black" fill="white"/>
-<text x="895.625" y="300" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(872.5, 300)">
+<rect x="10" y="-10" width="26.25" height="20" rx="3" ry="3" fill="white" stroke="black" stroke-width="1"/>
+<text x="23.125" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: tail -->
 

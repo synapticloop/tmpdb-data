@@ -269,7 +269,6 @@
 <!-- !right !both --><path d="M972.55 477.5 L972.55 522.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M944.95 477.5 L944.95 522.5" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <path d="M789.75 465.875 Q812.5 488.375 822.5 465.875 Z" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
-<rect x="789.75" y="465.875" width="35" height="-12.5" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <line x1="787.5" y1="464.375" x2="970" y2="464.375" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
 <path d="M970 464.375 Q990 471.875 970 478.125" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
 
@@ -293,8 +292,11 @@
 <!-- !right !both --><path d="M1040.05 479.375 L1040.05 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M992.45 479.375 L992.45 520.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- DEFAULT FINISH: knurled --><path d="M992.5 479.375 L1040 479.375 L1040 520.625 L992.5 520.625 Z" stroke-width="0.5" stroke="black" fill="url(#knurled)"/>
-<rect x="1002.5" y="489.6875" width="27.5" height="20.625" rx="3" ry="3" stroke-width="1" stroke="black" fill="white"/>
-<text x="1016.25" y="500" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(992.5, 500)">
+<rect x="10" y="-10.3125" width="27.5" height="20.625" rx="3" ry="3" fill="white" stroke="black" stroke-width="1"/>
+<text x="23.75" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: foot -->
 

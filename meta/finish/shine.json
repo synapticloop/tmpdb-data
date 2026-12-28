@@ -2,7 +2,108 @@
 	"name": "shine",
 	"description": "A shine to the surface that reflects light.",
 	"ignored": true,
-	"in_built": true,
-	"pattern": [
+	"in_built": false,
+	"pattern": [],
+	"decoration": [
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "-3",
+			"x2": "{length}",
+			"y2": "-3",
+			"stroke": "white",
+			"stroke-width": "4",
+			"stroke-opacity": "0.2"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "-2",
+			"x2": "{length}",
+			"y2": "-2",
+			"stroke": "white",
+			"stroke-width": "1",
+			"stroke-opacity": "0.2"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "-6",
+			"x2": "{length}",
+			"y2": "-6",
+			"stroke": "white",
+			"stroke-width": "1",
+			"stroke-opacity": "0.1"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "-{startHeight}/2 + 1",
+			"x2": "{length}",
+			"y2": "-{endHeight}/2 + 1",
+			"stroke": "black",
+			"stroke-width": "2",
+			"stroke-opacity": "0.3"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "-{startHeight}/2 + 2",
+			"x2": "{length}",
+			"y2": "-{endHeight}/2 + 4",
+			"stroke": "black",
+			"stroke-width": "2",
+			"stroke-opacity": "0.1"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "{startHeight}/2 - 3",
+			"x2": "{length}",
+			"y2": "{endHeight}/2 - 3",
+			"stroke": "white",
+			"stroke-width": "4",
+			"stroke-opacity": "0.2"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "{startHeight}/2 - 2",
+			"x2": "{length}",
+			"y2": "{endHeight}/2 - 2",
+			"stroke": "white",
+			"stroke-width": "1",
+			"stroke-opacity": "0.2"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "{startHeight}/2 - 6",
+			"x2": "{length}",
+			"y2": "{endHeight}/2 - 6",
+			"stroke": "white",
+			"stroke-width": "1",
+			"stroke-opacity": "0.1"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "{startHeight}/2 - 1",
+			"x2": "{length}",
+			"y2": "{endHeight}/2 - 1",
+			"stroke": "black",
+			"stroke-width": "2",
+			"stroke-opacity": "0.3"
+		},
+		{
+			"type": "line",
+			"x1": "0",
+			"y1": "{startHeight}/2 - 2",
+			"x2": "{length}",
+			"y2": "{endHeight}/2 - 4",
+			"stroke": "black",
+			"stroke-width": "2",
+			"stroke-opacity": "0.1"
+		}
 	]
 }

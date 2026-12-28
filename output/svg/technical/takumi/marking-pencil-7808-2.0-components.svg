@@ -279,14 +279,16 @@
 <path d="M902.45 483.125 L922.55 483.125 M922.55 516.875 L902.45 516.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M922.55 483.125 L922.55 516.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M902.45 483.125 L902.45 516.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<line x1="902.5" y1="483.125" x2="907.5" y2="516.875" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="902.5" y1="483.125" x2="907.5" y2="516.875" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="907.5" y1="483.125" x2="912.5" y2="516.875" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="907.5" y1="483.125" x2="912.5" y2="516.875" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="912.5" y1="483.125" x2="917.5" y2="516.875" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="912.5" y1="483.125" x2="917.5" y2="516.875" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="917.5" y1="483.125" x2="922.5" y2="516.875" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="917.5" y1="483.125" x2="922.5" y2="516.875" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: threaded --><g transform="translate(902.5, 500)">
+<line x1="0" y1="-16.875" x2="5" y2="16.875" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0" y1="-16.875" x2="5" y2="16.875" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="5" y1="-16.875" x2="10" y2="16.875" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="5" y1="-16.875" x2="10" y2="16.875" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="-16.875" x2="15" y2="16.875" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="-16.875" x2="15" y2="16.875" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="15" y1="-16.875" x2="20" y2="16.875" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="15" y1="-16.875" x2="20" y2="16.875" stroke="white" stroke-width="1" stroke-linecap="round"/>
+</g>
 
 
 <!-- renderPart: cylinder -->

@@ -61,7 +61,7 @@
 		{
 			"type": "indicator",
 			"parts": [
-				{ "shape": "cylinder", "dimensions": [ 8.0, 9.5 ], "finish":  "indicator-split,squared", "background_colours": [ "black", "blue"] }
+				{ "shape": "cylinder", "dimensions": [ 8.0, 9.5 ], "finish":  "indicator-split", "background_colours": [ "black", "blue"] }
 			],
 			"material": "plastic",
 			"colours": [ "grey" ]

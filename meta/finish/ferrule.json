@@ -1,0 +1,38 @@
+{
+	"name": "ferrule",
+	"description": "The ribbed metal band at the end of a wooden pencil.",
+	"ignored": true,
+	"in_built": false,
+	"pattern": [],
+	"decoration": [
+		{
+			"type": "repeat",
+			"count": 13,
+			"skip": [
+				0,
+				6
+			],
+			"each": [
+				{
+					"type": "line",
+					"x1": "{index}*{length}/13 + {length}/26",
+					"y1": "-{startHeight}/2 + 1",
+					"x2": "{index}*{length}/13 + {length}/26",
+					"y2": "{startHeight}/2 - 1",
+					"stroke-width": "1",
+					"stroke": "gray"
+				}
+			]
+		},
+		{
+			"type": "circle",
+			"cx": "15",
+			"cy": "-{startHeight}/4",
+			"r": "4",
+			"fill": "dimgray",
+			"fill-opacity": "1",
+			"stroke": "black",
+			"stroke-width": "0.5"
+		}
+	]
+}

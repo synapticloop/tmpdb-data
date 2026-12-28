@@ -26,7 +26,8 @@ import {Component} from "../../model/Component.ts";
 import {Pencil} from "../../model/Pencil.ts";
 import {OpaqueColour} from "../../model/meta/OpaqueColour.ts";
 import {Extra} from "../../model/Extra.ts";
-import {Finish} from "../../model/meta/Finish.ts";
+import {Finish, decorationValues} from "../../model/meta/Finish.ts";
+import {decorationToSvg} from "../../utils/finish-decoration.ts";
 import {listFiles} from "../../utils/filesystem.ts";
 import fs from "fs";
 import {ObjectMapper} from "json-object-mapper";
@@ -54,10 +55,7 @@ export abstract class SVGRenderer {
 			const finish: Finish = ObjectMapper.deserialize(Finish, JSON.parse(fs.readFileSync("./meta/finish/" + listFile, "utf8")));
 			console.log(`Statically loaded finish from file: ${listFile} (${finish.name} - ${finish.description}) ${finish.inBuilt ? "In built into the system as code." : ""}`);
 
-			if(!finish.inBuilt) {
-				this.defaultFinishMap.set(finishName, finish);
-			}
-
+			this.defaultFinishMap.set(finishName, finish);
 			this.allFinishMap.set(finishName, finish);
 		}
 		this.defaultFinishLoaded = true;
@@ -79,6 +77,16 @@ export abstract class SVGRenderer {
 
 			this.finishMap.set(finishName, finish);
 		}
+	}
+
+	/**
+	 * Find the definition of a finish.
+	 *
+	 * A finish that a brand has added itself wins over one of the ones that
+	 * come with the project.
+	 */
+	private findFinish(name: string): Finish {
+		return(this.finishMap.get(name) ?? SVGRenderer.defaultFinishMap.get(name) ?? null);
 	}
 
 	protected constructor(pencil:Pencil, width: number, height: number, rendererName:string = "",pencilDir: string=null) {
@@ -1043,9 +1051,9 @@ export abstract class SVGRenderer {
 				break;
 		}
 
-		// now for the finish - although this only really works for cylinder types
-		// the question becomes whether there will be other finishes on different
-		// objects
+		// now for the finish - the surface pattern and the marking that is
+		// drawn on the part both come from the finish definition, so a finish
+		// can be added without changing any code
 		for(let finish of part.finish.split(",")) {
 			let xStart: number = x + (part.internalOffset)* 5;
 			let xEnd: number = x + part.length * 5 + part.internalOffset * 5;
@@ -1056,176 +1064,31 @@ export abstract class SVGRenderer {
 			let yEndTop: number = y - (part.endHeight / 2 * 5);
 			let yEndBottom: number = y + (part.endHeight / 2 * 5);
 
-			let foundOutlineFinish: boolean = true;
 			if(colourIndex == -1) {
 				if(this.finishMap.has(finish + "-1")) {
 					finish = finish + "-1";
 				}
 			}
 
-			// TODO - do specific lookup for the pattern
-			if(this.finishMap.has(finish)) {
-				svgString += `<!-- CUSTOM FINISH: ${finish} --><path d="M${xStart} ${yStartTop} ` +
-					`L${xEnd} ${yEndTop} ` +
-					`L${xEnd} ${yEndBottom} ` +
-					`L${xStart} ${yStartBottom} Z" stroke-width="0.5" stroke="black" fill="url(#${finish})"/>\n`;
-			} else if(SVGRenderer.defaultFinishMap.has(finish)) {
-				svgString += `<!-- DEFAULT FINISH: ${finish} --><path d="M${xStart} ${yStartTop} ` +
+			const definition: Finish = this.findFinish(finish);
+			if(!definition) {
+				continue;
+			}
+
+			// the pattern that covers the surface of the part
+			if(definition.pattern && definition.pattern.length > 0) {
+				svgString += `<!-- ${this.finishMap.has(finish) ? "CUSTOM" : "DEFAULT"} FINISH: ${finish} --><path d="M${xStart} ${yStartTop} ` +
 					`L${xEnd} ${yEndTop} ` +
 					`L${xEnd} ${yEndBottom} ` +
 					`L${xStart} ${yStartBottom} Z" stroke-width="0.5" stroke="black" fill="url(#${finish})"/>\n`;
 			}
 
-			let backgoundColour: OpaqueColour = part.getBackgroundOpacityColour(colourIndex);
+			// the marking that is drawn on the part
+			if(definition.decoration && definition.decoration.length > 0) {
+				const values = decorationValues(part, colourIndex);
+				const markup = decorationToSvg(definition.decoration, values);
 
-			switch (finish) {
-				case "ferrule":
-					let offset = ((part.length / 13) * 5) / 2;
-
-					for (let i = 0; i < 13; i++) {
-						if (i !== 0 && i !== 6 && i < 12) {
-							svgString += `<line x1="${x + part.internalOffset * 5 + offset}" ` +
-								`y1="${y + 1.0 - part.startHeight / 2 * 5}" ` +
-								`x2="${x + part.internalOffset * 5 + offset}" ` +
-								`y2="${y - 1.0 + part.startHeight / 2 * 5}" ` +
-								`stroke-width="1" stroke="gray" />\n`
-						}
-						offset += (part.length / 13) * 5;
-					}
-
-					svgString += drawOutlineCircle(4, x + part.internalOffset * 5 + 15, y - part.startHeight / 4 * 5, new OpaqueColour(null, "dimgray"));
-
-					break;
-				case "sharpener-exposed":
-					let minHeight: number = part.endHeight < part.startHeight ? part.endHeight : part.startHeight;
-
-					svgString += `\n<!-- sharpener-exposed --><rect x="${x + part.internalOffset * 5 + 10}" ` +
-						`y="${y - (minHeight / 4 * 5)}" ` +
-						`width="${part.length * 5 - 20}" ` +
-						`height="${minHeight / 2 * 5}" ` +
-						`stroke-width="1" stroke="black" fill="${backgoundColour.colour}"/>\n`;
-
-					// now draw the exposed sharpener
-					svgString += `<path d="M${x + part.internalOffset * 5 + 11} ${y - (minHeight / 4 * 5) + 1} ` + // move
-						`L ${x + part.internalOffset * 5 + part.length * 5 - 11} ${y - (minHeight / 4 * 5) + 1} ` + // top line
-						`L ${x + part.internalOffset * 5 + part.length * 5 - 11} ${y - (minHeight / 4 * 5) + 6} ` + // right line
-						`L ${x + part.internalOffset * 5 + 11} ${y - (minHeight / 4 * 5) + 11} Z" ` + // bottom line
-						`stroke-width="1" stroke="gray" fill="gray" />\n`;
-
-					svgString += `<line x1="${x + part.internalOffset * 5 + 10.5}" ` +
-						`y1="${y - (minHeight / 4 * 5) + 11}" ` +
-						`x2="${x + part.internalOffset * 5 + part.length * 5 - 10.5}" ` +
-						`y2="${y - (minHeight / 4 * 5) + 6}" ` +
-						`stroke="silver" stroke-width="1" />`;
-
-					break;
-				case "spring":
-
-					svgString += `<!-- feature: spring --><rect x="${x + part.internalOffset * 5 + 5}" ` +
-						`y="${y - (part.endHeight / 2 * 5) - 5}" ` +
-						`width="${part.length * 5 - 10}" ` +
-						`height="${part.startHeight * 5 + 10}" ` +
-						`stroke-width="0.0" stroke="black" fill="url(#spring)"/>\n`
-					for (let i:number = 0; i < 4; i++) {
-						svgString += `<line x1="${x + part.internalOffset * 5 + i * 2 + 0.5}" y1="${y - (part.endHeight / 2 * 5) - 5}" ` +
-							`x2="${x + part.internalOffset * 5 + i * 2 + 0.5}" y2="${y + (part.endHeight / 2 * 5) + 5}" stroke="dimgray" stroke-linecap="round" stroke-width="2" />\n`;
-						svgString += `<line x1="${x + part.internalOffset * 5 + i * 2 + 0.5}" y1="${y - (part.endHeight / 2 * 5) - 5}" ` +
-							`x2="${x + part.internalOffset * 5 + i * 2 + 0.5}" y2="${y + (part.endHeight / 2 * 5) + 5}" stroke="white" stroke-linecap="round" stroke-width="1" />\n`;
-
-						svgString += `<line x1="${x + part.internalOffset * 5 + part.length * 5 - i * 2 - 0.5}" y1="${y - (part.endHeight / 2 * 5) - 5}" ` +
-							`x2="${x + part.internalOffset * 5 + part.length * 5 - i * 2 -0.5}" y2="${y + (part.endHeight / 2 * 5) + 5}" stroke="dimgray" stroke-linecap="round" stroke-width="2" />\n`;
-						svgString += `<line x1="${x + part.internalOffset * 5 + part.length * 5 - i * 2 -0.5}" y1="${y - (part.endHeight / 2 * 5) - 5}" ` +
-							`x2="${x + part.internalOffset * 5 + part.length * 5 - i * 2 -0.5}" y2="${y + (part.endHeight / 2 * 5) + 5}" stroke="white" stroke-linecap="round" stroke-width="1" />\n`;
-
-					}
-					break;
-				case "threaded":
-					for (let i:number = 0; i < part.length; i++) {
-						if((i + 1) > part.length) {
-							// TODO - half a line
-							break;
-						}
-						svgString += `<line x1="${x + part.internalOffset * 5 + i*5}" y1="${y - (part.endHeight / 2 * 5)}" ` +
-							`x2="${x + part.internalOffset * 5 + (i + 1) * 5}" y2="${y + (part.endHeight / 2 * 5)}" stroke="dimgray" stroke-linecap="round" stroke-width="2" />\n`;
-						svgString += `<line x1="${x + part.internalOffset * 5 + i*5}" y1="${y - (part.endHeight / 2 * 5)}" ` +
-							`x2="${x + part.internalOffset * 5 + (i + 1) * 5}" y2="${y + (part.endHeight / 2 * 5)}" stroke="${opaqueColour}" stroke-linecap="round" stroke-width="1" />\n`;
-					}
-					break;
-				case "indicator":
-
-					// now draw the indicator
-					svgString += `<rect x="${x + part.internalOffset * 5 + 10}" ` +
-						`y="${y - (part.endHeight / 4 * 5)}" ` +
-						`width="${part.length * 5 - 20}" ` +
-						`height="${part.startHeight / 2 * 5}" ` +
-						`rx="3" ry="3" stroke-width="1" stroke="black" fill="${backgoundColour.colour}"/>\n`;
-					svgString += `<text x="${x + part.internalOffset * 5 + (part.length * 5) / 2}" ` +
-						`y="${y}" ` +
-						`text-anchor="middle" dominant-baseline="central">` +
-						`<tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > ` +
-						`HB` +
-						`</tspan>` +
-						`</text>`;
-					break;
-				case "indicator-split":
-					// now draw the indicator
-
-					// TODO - this should be at the top of the method
-					let backgroundColour: OpaqueColour = part.getBackgroundOpacityColour(colourIndex);
-
-					// horizontal
-					svgString += `<rect x="${x + part.internalOffset * 5}" ` +
-						`y="${y - 4}" ` +
-						`width="${part.length * 5}" ` +
-						`height="${8}" ` +
-						`rx="0" ry="0" stroke-width="1" stroke="black" fill="${backgroundColour.colour}"/>\n`;
-					svgString += `<rect x="${x + part.internalOffset * 5 + 6}" ` +
-						`y="${y - (part.endHeight / 4 * 5)}" ` +
-						`width="${part.length * 5 - 12}" ` +
-						`height="${part.startHeight / 2 * 5}" ` +
-						`rx="3" ry="3" stroke-width="1" stroke="black" fill="${backgroundColour.colour}"/>\n`;
-					svgString += `<rect x="${x + part.internalOffset * 5 + 0.25}" ` +
-						`y="${y - 3.75}" ` +
-						`width="${part.length * 5 - 0.5}" ` +
-						`height="${7.5}" ` +
-						`rx="0" ry="0" stroke-width="1" stroke="none" fill="${backgroundColour.colour}"/>\n`;
-					svgString += `<text x="${x + part.internalOffset * 5 + (part.length * 5) / 2}" ` +
-						`y="${y}" ` +
-						`text-anchor="middle" dominant-baseline="central">` +
-						`<tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 14}" > ` +
-						`HB` +
-						`</tspan>` +
-						`</text>`;
-					break;
-				case "indicator-etched":
-					svgString += `<text x="${x + part.internalOffset * 5 + (part.length * 5) / 2}" ` +
-						`y="${y}" ` +
-						`text-anchor="middle" dominant-baseline="central">` +
-						`<tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 12}" > ` +
-						`HB` +
-						`</tspan>` +
-						`</text>`;
-					break;
-				case "shine":
-					svgString += "\n<!-- shine -->\n";
-					switch(part.shape) {
-						case "hexagonal":
-							svgString += `<line x1="${xStart}" y1="${yStartTop + part.startHeight/2 * 5 - 3}" x2="${xEnd}" y2="${yEndTop + part.endHeight/2 * 5 - 3}" stroke-width="4" stroke-opacity="0.2" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartTop + part.startHeight/2 * 5 - 2}" x2="${xEnd}" y2="${yEndTop + part.endHeight/2 * 5 - 2}" stroke-width="1" stroke-opacity="0.2" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartTop + part.startHeight/2 * 5 - 6}" x2="${xEnd}" y2="${yEndTop + part.endHeight/2 * 5 - 6}" stroke-width="1" stroke-opacity="0.1" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartTop + 1}" x2="${xEnd}" y2="${yEndTop + 1}" stroke-width="2" stroke-opacity="0.3" stroke="black" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartTop + 2}" x2="${xEnd}" y2="${yEndTop + 4}" stroke-width="2" stroke-opacity="0.1" stroke="black" />`;
-
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - part.startHeight/2 * 5 + 3}" x2="${xEnd}" y2="${yEndBottom - part.endHeight/2 * 5 + 3}" stroke-width="4" stroke-opacity="0.2" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - part.startHeight/2 * 5 + 2}" x2="${xEnd}" y2="${yEndBottom - part.endHeight/2 * 5 + 2}" stroke-width="1" stroke-opacity="0.2" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - part.startHeight/2 * 5 + 6}" x2="${xEnd}" y2="${yEndBottom - part.endHeight/2 * 5 + 6}" stroke-width="1" stroke-opacity="0.1" stroke="white" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - 4}" x2="${xEnd}" y2="${yEndBottom - 4}" stroke-width="2" stroke-opacity="0.1" stroke="black" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - 1}" x2="${xEnd}" y2="${yEndBottom - 1}" stroke-width="2" stroke-opacity="0.3" stroke="black" />`;
-							svgString += `<line x1="${xStart}" y1="${yStartBottom - 2}" x2="${xEnd}" y2="${yEndBottom - 4}" stroke-width="2" stroke-opacity="0.1" stroke="black" />`;
-
-							break;
-					}
-					break;
+				svgString += `<!-- DECORATION: ${finish} --><g transform="translate(${x + part.internalOffset * 5}, ${y})">\n${markup}</g>\n`;
 			}
 		}
 

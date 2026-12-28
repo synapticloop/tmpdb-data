@@ -167,18 +167,20 @@
 <path d="M366.825 589.375 L396.925 589.375 M396.925 610.625 L366.825 610.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !right !both --><path d="M396.925 589.375 L396.925 610.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
 <!-- !left !both --><path d="M366.825 589.375 L366.825 610.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="silver" fill-opacity="1"/>
-<line x1="366.875" y1="589.375" x2="371.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="366.875" y1="589.375" x2="371.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="371.875" y1="589.375" x2="376.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="371.875" y1="589.375" x2="376.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="376.875" y1="589.375" x2="381.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="376.875" y1="589.375" x2="381.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="381.875" y1="589.375" x2="386.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="381.875" y1="589.375" x2="386.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="386.875" y1="589.375" x2="391.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="386.875" y1="589.375" x2="391.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
-<line x1="391.875" y1="589.375" x2="396.875" y2="610.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="391.875" y1="589.375" x2="396.875" y2="610.625" stroke="[object Object]" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: threaded --><g transform="translate(366.875, 600)">
+<line x1="0" y1="-10.625" x2="5" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0" y1="-10.625" x2="5" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+<line x1="5" y1="-10.625" x2="10" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="5" y1="-10.625" x2="10" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+<line x1="10" y1="-10.625" x2="15" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="-10.625" x2="15" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+<line x1="15" y1="-10.625" x2="20" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="15" y1="-10.625" x2="20" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+<line x1="20" y1="-10.625" x2="25" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="20" y1="-10.625" x2="25" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+<line x1="25" y1="-10.625" x2="30" y2="10.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="25" y1="-10.625" x2="30" y2="10.625" stroke="silver" stroke-width="1" stroke-linecap="round"/>
+</g>
 
 
 <!-- renderPart: cylinder -->
@@ -194,23 +196,25 @@
 <!-- !right !both --><path d="M925.675 589.375 L925.675 610.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#1d2e28" fill-opacity="1"/>
 <!-- !left !both --><path d="M768.075 589.375 L768.075 610.625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#1d2e28" fill-opacity="1"/>
 <!-- DEFAULT FINISH: spring --><path d="M768.125 589.375 L925.625 589.375 L925.625 610.625 L768.125 610.625 Z" stroke-width="0.5" stroke="black" fill="url(#spring)"/>
-<!-- feature: spring --><rect x="773.125" y="584.375" width="147.5" height="31.25" stroke-width="0.0" stroke="black" fill="url(#spring)"/>
-<line x1="768.625" y1="584.375" x2="768.625" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="768.625" y1="584.375" x2="768.625" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="925.125" y1="584.375" x2="925.125" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="925.125" y1="584.375" x2="925.125" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="770.625" y1="584.375" x2="770.625" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="770.625" y1="584.375" x2="770.625" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="923.125" y1="584.375" x2="923.125" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="923.125" y1="584.375" x2="923.125" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="772.625" y1="584.375" x2="772.625" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="772.625" y1="584.375" x2="772.625" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="921.125" y1="584.375" x2="921.125" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="921.125" y1="584.375" x2="921.125" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="774.625" y1="584.375" x2="774.625" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="774.625" y1="584.375" x2="774.625" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
-<line x1="919.125" y1="584.375" x2="919.125" y2="615.625" stroke="dimgray" stroke-linecap="round" stroke-width="2" />
-<line x1="919.125" y1="584.375" x2="919.125" y2="615.625" stroke="white" stroke-linecap="round" stroke-width="1" />
+<!-- DECORATION: spring --><g transform="translate(768.125, 600)">
+<rect x="5" y="-15.625" width="147.5" height="31.25" fill="url(#spring)" stroke="black" stroke-width="0"/>
+<line x1="0.5" y1="-15.625" x2="0.5" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="0.5" y1="-15.625" x2="0.5" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="2.5" y1="-15.625" x2="2.5" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="2.5" y1="-15.625" x2="2.5" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="4.5" y1="-15.625" x2="4.5" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="4.5" y1="-15.625" x2="4.5" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="6.5" y1="-15.625" x2="6.5" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="6.5" y1="-15.625" x2="6.5" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="157" y1="-15.625" x2="157" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="157" y1="-15.625" x2="157" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="155" y1="-15.625" x2="155" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="155" y1="-15.625" x2="155" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="153" y1="-15.625" x2="153" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="153" y1="-15.625" x2="153" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+<line x1="151" y1="-15.625" x2="151" y2="15.625" stroke="dimgray" stroke-width="2" stroke-linecap="round"/>
+<line x1="151" y1="-15.625" x2="151" y2="15.625" stroke="white" stroke-width="1" stroke-linecap="round"/>
+</g>
 
 
 <!-- renderPart: cylinder -->

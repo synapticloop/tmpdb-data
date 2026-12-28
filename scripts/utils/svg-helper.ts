@@ -178,6 +178,7 @@ export function drawExtraForeground(offsetX: number, offsetY: number, extraParts
 					`Q${offsetX + (points[4] * 5)} ${offsetY + (points[5] * 5)} ` +
 					`${offsetX + (points[2] * 5)} ${offsetY + (points[3] * 5)} Z" ` +
 					`stroke-width="${extraPart.width}" stroke="${fillColour}" fill="${fillColour}" stroke-linecap="round" />\n`
+				break;
 			case "rectangle-fill":
 				svgString += `<rect x="${offsetX + (points[0] * 5)}" y="${offsetY + (points[1] * 5)}" width="${points[2] * 5}" height="${points[3] * 5}" ` +
 					`stroke-width="${extraPart.width}" stroke="${fillColour}" fill="${fillColour}" stroke-linecap="round" />\n`
