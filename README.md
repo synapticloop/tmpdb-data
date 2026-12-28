@@ -165,6 +165,9 @@ which writes to `/output/three/`:
  - `scene-<brand>-<name>.json` - the three.js scene of a single pencil
  - `index.html` - a page that lists every pencil and lets you look at it
 
+`npm run generate-all` writes this as well as the SVG and the PNG files, so 
+that one command brings the whole output up to date.
+
 The scenes are plain three.js JSON, so anything that speaks three.js can read 
 them, not only the page that comes with them.  The colours are kept out of the 
 geometry, so a single scene can be re-coloured in the browser without building 
