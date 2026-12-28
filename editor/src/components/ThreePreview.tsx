@@ -9,9 +9,13 @@ import {ThreeViewer} from "../../../scripts/renderer/three/three-viewer.js";
  * changes, so that the camera keeps its position while the pencil is being
  * edited.
  */
-export function ThreePreview({scene}: {scene: {scene: unknown, records: unknown[], finishes: unknown}}) {
+export function ThreePreview({scene, colourIndex}: {
+	scene: {scene: unknown, records: unknown[], finishes: unknown};
+	colourIndex: number;
+}) {
 	const canvasRef = useRef<HTMLCanvasElement>(null);
 	const viewerRef = useRef<ThreeViewer | null>(null);
+	const loadRef = useRef<Promise<unknown>>(Promise.resolve());
 	const [ready, setReady] = useState(false);
 
 	useEffect(() => {
@@ -31,11 +35,26 @@ export function ThreePreview({scene}: {scene: {scene: unknown, records: unknown[
 	}, []);
 
 	useEffect(() => {
-		if(ready && viewerRef.current) {
-			viewerRef.current.loadPencil(scene as never);
-			viewerRef.current.setView("three-quarter");
+		const viewer = viewerRef.current;
+		if(!ready || !viewer) {
+			return;
 		}
+
+		loadRef.current = viewer.loadPencil(scene as never).then(() => {
+			viewer.setView("three-quarter");
+		});
 	}, [ready, scene]);
+
+	useEffect(() => {
+		const viewer = viewerRef.current;
+		if(!ready || !viewer) {
+			return;
+		}
+
+		// the colour is applied once the pencil has been loaded, so that the
+		// two do not draw over each other
+		loadRef.current.then(() => viewer.setColour(colourIndex));
+	}, [ready, colourIndex]);
 
 	return(<canvas ref={canvasRef} className="preview-canvas-3d" />);
 }

@@ -7,7 +7,7 @@ import {Part} from "../../model/Part.ts";
 import {Extra} from "../../model/Extra.ts";
 import {ExtraPart} from "../../model/ExtraPart.ts";
 import {Finish, decorationValues} from "../../model/meta/Finish.ts";
-import {decorationToSvg, parsePatternAttributes} from "../../utils/finish-decoration.ts";
+import {decorationToSvg, parsePatternAttributes, COLOUR_PLACEHOLDERS} from "../../utils/finish-decoration.ts";
 import {listFiles} from "../../utils/filesystem.ts";
 import fs from "fs";
 import {ObjectMapper} from "json-object-mapper";
@@ -385,6 +385,24 @@ export class ThreePencilRenderer {
 		return(colours);
 	}
 
+	/**
+	 * The colours that the marking of a finish uses, for each colour variant.
+	 *
+	 * The marking is drawn with the colour of the part, and the colour of the
+	 * part changes with the colour variant, so the viewer needs to be able to
+	 * draw the marking again for the variant that is being shown.
+	 */
+	private decorationColoursFor(part: Part): {background: string, colour: string}[] {
+		const colours: {background: string, colour: string}[] = [];
+
+		for(let index = 0; index < this.variantCount; index++) {
+			const values = decorationValues(part, index);
+			colours.push({background: String(values.background), colour: String(values.colour)});
+		}
+
+		return(colours);
+	}
+
 	private uniqueName(base: string): string {
 		let name = base;
 		let suffix = 2;
@@ -484,15 +502,20 @@ export class ThreePencilRenderer {
 		}
 		swapUV(geometry);
 
-		// the marking that the finish draws on the part, worked out for this
-		// part and handed over to the viewer as SVG
+		// The marking that the finish draws on the part, worked out for this
+		// part and handed over to the viewer as SVG.
+		//
+		// The colours are left in the markup - the colour of a part changes
+		// with the colour variant, so the viewer fills them in and draws the
+		// marking again when the variant changes. The colours that each
+		// variant uses go with it.
 		let decoration = "";
 		for(const finishName of finishes) {
 			const definition = this.findFinish(finishName);
 			if(!definition || !definition.decoration || definition.decoration.length === 0) {
 				continue;
 			}
-			decoration += decorationToSvg(definition.decoration, decorationValues(part, 0));
+			decoration += decorationToSvg(definition.decoration, decorationValues(part, 0), COLOUR_PLACEHOLDERS);
 		}
 
 		const material = new THREE.MeshStandardMaterial({
@@ -512,6 +535,7 @@ export class ThreePencilRenderer {
 			material: component.materials[0],
 			finish: finishes.join(","),
 			decoration,
+			decorationColours: this.decorationColoursFor(part),
 			finishPart: {
 				length: part.length,
 				height: Math.max(part.startHeight, part.endHeight)

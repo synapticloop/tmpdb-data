@@ -122,6 +122,10 @@ An attribute that works out to a number can be an expression, so `y` can be
 written as `-{startHeight}/4`. An attribute that works out to a colour is used
 as it is.
 
+The colour of a part changes with the colour variant, so the two colour
+placeholders are worked out for the variant that is being drawn - the 3D
+renderer draws the marking again when the variant changes.
+
 There are **five SVG units to the millimetre**, so a part that is 30mm long is
 150 units long.
 

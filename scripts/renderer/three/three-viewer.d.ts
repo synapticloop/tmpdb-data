@@ -52,7 +52,7 @@ export declare class ThreeViewer {
 	readonly renderer: THREE.WebGLRenderer;
 
 	loadPencil(payload: ThreePencilPayload): Promise<void>;
-	setColour(index: number): void;
+	setColour(index: number): Promise<void>;
 	setView(view: string): void;
 	setEdges(on: boolean): void;
 	setGrid(on: boolean): void;

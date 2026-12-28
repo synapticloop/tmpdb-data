@@ -166,8 +166,12 @@ export function evaluateExpression(expression: string, values: DecorationValues)
  * A value that holds a placeholder for a colour or for the data of a path is
  * used as it is once the placeholders are filled in, and anything else is
  * treated as an expression.
+ *
+ * A placeholder that is listed in `keep` is left in the text as it is, which
+ * is how a colour is left for the 3D renderer to fill in when the colour
+ * variant changes.
  */
-function resolveAttribute(raw: unknown, values: DecorationValues): string {
+function resolveAttribute(raw: unknown, values: DecorationValues, keep?: string[]): string {
 	if(raw === undefined || raw === null) {
 		return(null);
 	}
@@ -178,6 +182,10 @@ function resolveAttribute(raw: unknown, values: DecorationValues): string {
 	}
 
 	const substituted = text.replace(/\{([a-zA-Z]+)\}/g, (match, name) => {
+		if(keep && keep.includes(name)) {
+			return(match);
+		}
+
 		const value = values[name];
 		if(value === undefined) {
 			throw(new Error(`Unknown placeholder '${name}' in '${text}'`));
@@ -212,7 +220,7 @@ const ATTRIBUTES: {[type: string]: string[]} = {
  * Each point is a pair of coordinates separated by a comma, and each of them
  * can be an expression.
  */
-function resolvePoints(raw: unknown, values: DecorationValues): string {
+function resolvePoints(raw: unknown, values: DecorationValues, keep?: string[]): string {
 	const points: string[] = [];
 
 	for(const point of String(raw).split(",")) {
@@ -223,12 +231,12 @@ function resolvePoints(raw: unknown, values: DecorationValues): string {
 
 		const separator = trimmed.indexOf(",") >= 0 ? trimmed.indexOf(",") : -1;
 		if(separator < 0) {
-			points.push(resolveAttribute(trimmed, values));
+			points.push(resolveAttribute(trimmed, values, keep));
 			continue;
 		}
 
-		const x = resolveAttribute(trimmed.slice(0, separator), values);
-		const y = resolveAttribute(trimmed.slice(separator + 1), values);
+		const x = resolveAttribute(trimmed.slice(0, separator), values, keep);
+		const y = resolveAttribute(trimmed.slice(separator + 1), values, keep);
 		points.push(`${x},${y}`);
 	}
 
@@ -238,11 +246,11 @@ function resolvePoints(raw: unknown, values: DecorationValues): string {
 /**
  * Write out the attributes of a primitive.
  */
-function writeAttributes(primitive: DecorationPrimitive, values: DecorationValues): string {
+function writeAttributes(primitive: DecorationPrimitive, values: DecorationValues, keep?: string[]): string {
 	let attributes = "";
 
 	for(const name of ATTRIBUTES[primitive.type] ?? []) {
-		const value = resolveAttribute(primitive[name], values);
+		const value = resolveAttribute(primitive[name], values, keep);
 		if(value === null) {
 			continue;
 		}
@@ -253,12 +261,26 @@ function writeAttributes(primitive: DecorationPrimitive, values: DecorationValue
 }
 
 /**
+ * The placeholders that hold a colour rather than a number.
+ *
+ * These are left in the markup when the decoration is written out for the 3D
+ * renderer, because the colour of a part changes with the colour variant and
+ * the marking has to be drawn again for the variant that is being shown.
+ */
+export const COLOUR_PLACEHOLDERS = ["background", "colour"];
+
+/**
  * Turn a decoration into SVG.
  *
  * The coordinates are relative to the part - zero is the start of the part
  * along its length and zero is the axis of the pencil.
+ *
+ * @param primitives the decoration to write out
+ * @param values the values that the placeholders are worked out with
+ * @param keep the placeholders that are left in the markup rather than being
+ *               worked out - the colours, for the 3D renderer
  */
-export function decorationToSvg(primitives: DecorationPrimitive[], values: DecorationValues): string {
+export function decorationToSvg(primitives: DecorationPrimitive[], values: DecorationValues, keep?: string[]): string {
 	let svg = "";
 
 	for(const primitive of primitives ?? []) {
@@ -267,7 +289,7 @@ export function decorationToSvg(primitives: DecorationPrimitive[], values: Decor
 		}
 
 		if(primitive.type === "repeat") {
-			const count = Math.round(Number(resolveAttribute(primitive.count, values)));
+			const count = Math.round(Number(resolveAttribute(primitive.count, values, keep)));
 			const skip = (primitive.skip as number[]) ?? [];
 			const each = (primitive.each as DecorationPrimitive[]) ?? [];
 
@@ -275,14 +297,14 @@ export function decorationToSvg(primitives: DecorationPrimitive[], values: Decor
 				if(skip.includes(index)) {
 					continue;
 				}
-				svg += decorationToSvg(each, {...values, index});
+				svg += decorationToSvg(each, {...values, index}, keep);
 			}
 			continue;
 		}
 
 		if(primitive.type === "text") {
 			const content = primitive.text ?? "";
-			svg += `<text${writeAttributes(primitive, values)}>${content}</text>\n`;
+			svg += `<text${writeAttributes(primitive, values, keep)}>${content}</text>\n`;
 			continue;
 		}
 
@@ -290,8 +312,8 @@ export function decorationToSvg(primitives: DecorationPrimitive[], values: Decor
 			let attributes = "";
 			for(const name of ATTRIBUTES.polygon) {
 				const value = name === "points"
-					? resolvePoints(primitive.points, values)
-					: resolveAttribute(primitive[name], values);
+					? resolvePoints(primitive.points, values, keep)
+					: resolveAttribute(primitive[name], values, keep);
 				if(value === null) {
 					continue;
 				}
@@ -301,7 +323,7 @@ export function decorationToSvg(primitives: DecorationPrimitive[], values: Decor
 			continue;
 		}
 
-		svg += `<${primitive.type}${writeAttributes(primitive, values)}/>\n`;
+		svg += `<${primitive.type}${writeAttributes(primitive, values, keep)}/>\n`;
 	}
 
 	return(svg);

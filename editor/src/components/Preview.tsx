@@ -60,7 +60,7 @@ export function Preview({render, meta, renderer, onRendererChange, colours, colo
 						<pre>{error}</pre>
 					</div>
 				) : render?.scene ? (
-					<ThreePreview scene={render.scene} />
+					<ThreePreview scene={render.scene} colourIndex={colourIndex} />
 				) : source ? (
 					<img className="preview-image" src={source} alt="pencil preview" />
 				) : (

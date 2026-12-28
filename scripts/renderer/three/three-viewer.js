@@ -186,8 +186,41 @@ export class ThreeViewer {
 
 		// the finishes - the pattern is rasterised into a canvas, so this has to
 		// be waited for before the pencil is drawn
-		const finishWork = [];
+		await this.applyFinishes(false);
+
+		// the edges of the parts
 		group.traverse(object => {
+			if(!object.isMesh) {
+				return;
+			}
+			if(object.userData.shape === "finish-shell") {
+				return;
+			}
+
+			// a mesh can be inside a group - the clip is, in a group that
+			// carries the offset of the component that it belongs to - and
+			// that offset is not in the position of the mesh itself. The edges
+			// are added to the scene rather than to the pencil, so the world
+			// position is the one that has to be used.
+			const edges = new THREE.LineSegments(new THREE.EdgesGeometry(object.geometry, 25), this.edgeMaterial);
+			edges.position.copy(object.getWorldPosition(new THREE.Vector3()));
+			edges.quaternion.copy(object.getWorldQuaternion(new THREE.Quaternion()));
+			edges.renderOrder = 20;
+			this.edgeGroup.add(edges);
+		});
+
+		this.centreGrid();
+		this.recolourMeshes(this.variant);
+	}
+
+	/**
+	 * The finish shells of the pencil, with the pattern and the marking of
+	 * each of them.
+	 */
+	finishShells() {
+		const shells = [];
+
+		this.pencilGroup.traverse(object => {
 			if(!object.isMesh) {
 				return;
 			}
@@ -215,33 +248,81 @@ export class ThreeViewer {
 				return;
 			}
 
-			finishWork.push(this.applyFinish(object, pattern, object.userData.finishPart, decoration));
-		});
-		await Promise.all(finishWork);
-
-		// the edges of the parts
-		group.traverse(object => {
-			if(!object.isMesh) {
-				return;
-			}
-			if(object.userData.shape === "finish-shell") {
-				return;
-			}
-
-			// a mesh can be inside a group - the clip is, in a group that
-			// carries the offset of the component that it belongs to - and
-			// that offset is not in the position of the mesh itself. The edges
-			// are added to the scene rather than to the pencil, so the world
-			// position is the one that has to be used.
-			const edges = new THREE.LineSegments(new THREE.EdgesGeometry(object.geometry, 25), this.edgeMaterial);
-			edges.position.copy(object.getWorldPosition(new THREE.Vector3()));
-			edges.quaternion.copy(object.getWorldQuaternion(new THREE.Quaternion()));
-			edges.renderOrder = 20;
-			this.edgeGroup.add(edges);
+			shells.push({object, pattern, decoration});
 		});
 
-		this.centreGrid();
-		this.setColour(this.variant);
+		return(shells);
+	}
+
+	/**
+	 * Draw the finishes of the pencil.
+	 *
+	 * @param {boolean} onlyColoured only draw the finishes whose marking uses
+	 *                          the colour of the part - the others do not
+	 *                          change with the colour variant
+	 */
+	async applyFinishes(onlyColoured) {
+		const work = [];
+
+		for(const shell of this.finishShells()) {
+			if(onlyColoured && !this.hasColouredMarking(shell.decoration)) {
+				continue;
+			}
+
+			work.push(this.applyFinish(shell.object, shell.pattern, shell.object.userData.finishPart, shell.decoration));
+		}
+
+		await Promise.all(work);
+	}
+
+	/**
+	 * Does the marking use the colour of the part?
+	 *
+	 * The marking is written out with the placeholders for the colours left in
+	 * it, so it has to be drawn again when the colour variant changes.
+	 */
+	hasColouredMarking(decoration) {
+		if(!decoration) {
+			return(false);
+		}
+
+		return(decoration.includes("{background}") || decoration.includes("{colour}"));
+	}
+
+	/**
+	 * The colours that the marking of a finish uses, for the colour variant
+	 * that is being shown.
+	 *
+	 * @param {Object} userData the user data of the finish shell
+	 * @param {number} index the variant, or -1 for no variant
+	 * @returns {{background: string, colour: string}|null} null when the
+	 *          marking does not use the colour of the part at all
+	 */
+	decorationColours(userData, index) {
+		const colours = userData.decorationColours ?? [];
+		if(colours.length === 0) {
+			return(null);
+		}
+
+		if(index < 0 || index >= colours.length) {
+			// no variant, or one that is not there - the parts are white
+			return({background: "#ffffff", colour: "#ffffff"});
+		}
+
+		return(colours[index]);
+	}
+
+	/**
+	 * Put the colours of the marking into the markup.
+	 */
+	fillInColours(decoration, colours) {
+		if(!colours) {
+			return(decoration);
+		}
+
+		return(decoration
+			.replace(/\{background\}/g, colours.background)
+			.replace(/\{colour\}/g, colours.colour));
 	}
 
 	/**
@@ -249,13 +330,7 @@ export class ThreeViewer {
 	 *
 	 * @param {number} index the variant, or -1 for no variant
 	 */
-	setColour(index) {
-		this.variant = index;
-
-		if(!this.pencilGroup) {
-			return;
-		}
-
+	recolourMeshes(index) {
 		const byMesh = new Map();
 		for(const record of this.records) {
 			for(const meshName of record.meshNames ?? []) {
@@ -286,6 +361,25 @@ export class ThreeViewer {
 				object.material.color.set(colour);
 			}
 		});
+	}
+
+	/**
+	 * Show a colour variant.
+	 *
+	 * The marking of a finish is drawn with the colour of the part, so it has
+	 * to be drawn again for the variant that is being shown.
+	 *
+	 * @param {number} index the variant, or -1 for no variant
+	 */
+	async setColour(index) {
+		this.variant = index;
+
+		if(!this.pencilGroup) {
+			return;
+		}
+
+		this.recolourMeshes(index);
+		await this.applyFinishes(true);
 	}
 
 	/**
@@ -462,7 +556,11 @@ export class ThreeViewer {
 		}
 
 		if(decoration) {
-			await this.drawDecoration(context, decoration, part, lengthPx, circumferencePx);
+			// the marking is drawn with the colour of the part, so the colours
+			// have to be filled in for the variant that is being shown
+			const colours = this.decorationColours(mesh.userData, this.variant);
+			const markup = this.fillInColours(decoration, colours);
+			await this.drawDecoration(context, markup, part, lengthPx, circumferencePx);
 		}
 
 		const texture = new THREE.CanvasTexture(canvas);
@@ -475,6 +573,15 @@ export class ThreeViewer {
 		normal.colorSpace = THREE.NoColorSpace;
 		normal.wrapS = texture.wrapS;
 		normal.wrapT = texture.wrapT;
+
+		// the texture that was there before is thrown away, or the textures of
+		// the colour variants pile up
+		if(mesh.material.map) {
+			mesh.material.map.dispose();
+		}
+		if(mesh.material.normalMap) {
+			mesh.material.normalMap.dispose();
+		}
 
 		// the texture carries the colours of the pattern and of the marking, so
 		// the material itself is left white
