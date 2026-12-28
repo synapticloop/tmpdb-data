@@ -241,6 +241,11 @@ export abstract class SVGRenderer {
 	protected renderMaterialList(): string {
 		let svgString:string = "";
 
+		// if the pencil has no materials, then there is nothing to list
+		if(this.pencil.materials.length === 0) {
+			return(svgString);
+		}
+
 		let offset:number = 136;
 		svgString += `<text ` +
 			`x="30" ` +

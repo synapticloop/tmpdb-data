@@ -142,6 +142,10 @@ var SVGRenderer = /** @class */ (function () {
     };
     SVGRenderer.prototype.renderMaterialList = function () {
         var svgString = "";
+        // if the pencil has no materials, then there is nothing to list
+        if (this.pencil.materials.length === 0) {
+            return (svgString);
+        }
         var offset = 136;
         svgString += "<text " +
             "x=\"30\" " +

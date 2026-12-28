@@ -136,7 +136,11 @@ var Component = function () {
                     internalStart.postConstruct(this.mergedColours, colourMap);
                     this.internalStartLength += internalStart.length;
                 }
-                this.materials.push(this.material);
+                // only record the material if the component actually has one - a
+                // component without a material is not made of "undefined"
+                if (this.material) {
+                    this.materials.push(this.material);
+                }
                 if (this.internalStart.length > 0) {
                     this.hasInternalStart = true;
                 }
