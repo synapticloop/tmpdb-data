@@ -143,6 +143,8 @@ _`[Rendered with MDReadmeRenderer]`_
   - `/output/svg/` - Generated vector (SVG) files 
   - `/output/pdf/` - Generated document (PDF) files 
   - `/output/three/` - Generated 3D (three.js) scenes and the viewer page 
+  - `/output/assembly/` - Generated 3D scenes that can be pulled apart and 
+    put back together, and the page that does it 
 
 
 ## The 3D renderer
@@ -181,6 +183,64 @@ view only, so the internal parts of the pencil - the lead, the mechanism and
 the plug - are not drawn at all.  Hexagonal and octagonal parts are flat 
 shaded, so that the flats show, and a finish is wrapped onto the barrel 
 rather than projected onto it, so it comes out slightly compressed.
+
+
+## The assembly renderer
+
+The assembly renderer (`/scripts/renderer/assembly/`) is a renderer of its own 
+that builds on the 3D renderer without changing it.  It takes the outside view 
+that the 3D renderer makes and adds to it everything that cannot be seen from 
+the outside - the parts inside each component, the components that have nothing 
+on the outside at all, the lead and the plug - and describes the pencil as a 
+list of pieces that can be pulled apart along its axis and put back together 
+one at a time.
+
+Generate it with
+
+```bash
+npm run generate-assembly
+```
+
+which writes to `/output/assembly/`:
+
+ - `manifest.json` - the list of the pencils, the pieces that each one is made 
+   of and the finishes that they use
+ - `scene-<brand>-<name>.json` - the three.js scene of a single pencil, with 
+   the pieces and how far each one moves written into it
+ - `index.html` - a page that puts any of the pencils together, or pulls it 
+   apart
+
+It is not part of `generate-all` - run it on its own.  The page fetches its 
+scenes, so it has to be served over HTTP rather than opened as a file:
+
+```bash
+python3 -m http.server --directory output/assembly
+```
+
+**assemble** puts the pencil together piece by piece, with the camera 
+following the pieces that are moving; **explode** pulls it apart; the slider 
+moves it to any point in between.  Pressing **assemble** on a pencil that is 
+already together pulls it apart first, and the other way around.
+
+**horizontal** lays the pencil along the page with the pieces staggered above 
+and below it, so that each one slides in to the centre line and then comes 
+along the pencil to its place; the lead and the plug stay in line with the 
+pencil and go into the two ends.  **upright** is the same thing with the 
+pencil standing on its tail and the pieces to either side of it.  **in line** 
+lays the pieces out in a line along the pencil, as the 3D renderer shows it.
+
+The pieces come from the data: each visible component with the parts inside it 
+is one piece, a run of components that have nothing on the outside is one 
+piece, and then the plug and the lead.  The parts inside a component are laid 
+out the way the exploded SVG renderer draws them.  When the pencil is put 
+together the inner parts are not drawn, so what is left is exactly the outside 
+view of the 3D renderer.
+
+**NOTE:** the lead and the plug are drawn as rods of the width that the data 
+gives them, pushed into the holes at the two ends, but the length that the data 
+gives them is a placeholder, so the length of the rod is not a measurement.  A 
+pencil whose data has no parts in it - the Flair Tri-o is one - has nothing to 
+pull apart, and the page turns the assembly controls off for it.
 
 
 ## Examples

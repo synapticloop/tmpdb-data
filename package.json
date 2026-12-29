@@ -33,7 +33,8 @@
     "editor:build": "npm --prefix ./editor run build",
     "editor:server": "npm --prefix ./editor run server",
     "validate:finishes": "tsx ./scripts/finish-validator.ts",
-    "generate-3d": "tsx ./scripts/three-generator.ts"
+    "generate-3d": "tsx ./scripts/three-generator.ts",
+    "generate-assembly": "tsx ./scripts/assembly-generator.ts"
   },
   "dependencies": {
     "@types/node": "22.15.17",

@@ -234,4 +234,7 @@ dist
 # The 3D renderer output is generated - see scripts/three-generator.ts
 /output/three/
 
+# The assembly renderer output is generated - see scripts/assembly-generator.ts
+/output/assembly/
+
 .DS_Store
