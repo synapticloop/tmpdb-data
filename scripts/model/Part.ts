@@ -28,6 +28,9 @@ export class Part extends Base {
 	@JsonProperty({ name: "shape_offset", required: false })
 	shapeOffest: number[] = []; // the shape offset
 
+	@JsonProperty({ name: "solidity", required: false })
+	solidity: string = ""; // whether the part is hollow - a tube with a wall - or solid
+
 	@JsonProperty({ name: "background_colours", required: false })
 	private backgroundColours: string[] = [];
 

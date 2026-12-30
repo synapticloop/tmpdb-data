@@ -210,8 +210,9 @@ which writes to `/output/assembly/`:
  - `index.html` - a page that puts any of the pencils together, or pulls it 
    apart
 
-It is not part of `generate-all` - run it on its own.  The page fetches its 
-scenes, so it has to be served over HTTP rather than opened as a file:
+`npm run generate-all` writes this as well, or `npm run generate-assembly` on 
+its own.  The page fetches its scenes, so it has to be served over HTTP rather 
+than opened as a file:
 
 ```bash
 python3 -m http.server --directory output/assembly
@@ -241,7 +242,10 @@ rather than as solid bars, on the outside of the pencil as well as inside it,
 so that the pieces look hollow when the pencil is pulled apart.  The wall is a 
 quarter of the radius of the part, so that even the thinnest parts have a bore 
 that can be seen into.  The lead and the cap are left solid, and so are the 
-cones and the octagonal parts.  The two ends of the pencil keep the holes that 
+cones and the octagonal parts.  A part can say which it is in the data, with 
+a `solidity` of "hollow" or "solid", and that is what decides it - a part of 
+the cap can be hollow, and a part that would be a tube can be solid.  The two 
+ends of the pencil keep the holes that 
 the lead and the plug come through: where the 3D renderer cuts a hole into the 
 end of the pencil, the tube has a wall as deep as that hole with the hole 
 through it, so that the pencil looks the same from its ends once it is put 

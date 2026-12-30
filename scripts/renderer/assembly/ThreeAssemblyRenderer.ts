@@ -112,7 +112,8 @@ const OUTER_RADIAL_SEGMENTS = 64;
  * rather than as the solid bars that the outside renderer builds.
  *
  * The cones are left solid because they are all tapered, and the two
- * octagonal caps are as well.
+ * octagonal caps are as well.  A part in the data can say which it is, with
+ * a `solidity` of "hollow" or "solid", and that is what decides it.
  */
 const HOLLOW_SHAPES = new Set(["cylinder", "hexagonal"]);
 
@@ -120,7 +121,8 @@ const HOLLOW_SHAPES = new Set(["cylinder", "hexagonal"]);
  * The components that are drawn solid whatever shape their parts are.
  *
  * The cap of a pencil is a closed end, so it is not hollowed out. The cap
- * that sits on the shaft inside the Mr Pen is one as well.
+ * that sits on the shaft inside the Mr Pen is one as well.  A part of one of
+ * these components can still be hollow, if the data says that it is.
  */
 const SOLID_COMPONENTS = new Set(["cap", "shaft cap"]);
 
@@ -307,7 +309,8 @@ function mergePieces(pieces: THREE.BufferGeometry[]): THREE.BufferGeometry {
  * The parts that are cylinders or hexagonal bars are drawn as tubes with a
  * wall rather than as the solid bars that the outside renderer builds, so
  * that the pieces look hollow when the pencil is pulled apart. The lead and
- * the cap are left solid.
+ * the cap are left solid.  A part can say which it is in the data, with a
+ * `solidity` of "hollow" or "solid", and that is what decides it.
  *
  * The `back` piece of the data is the hole that the plug of the pencil comes
  * through. The hole is left empty: nothing is drawn for the piece, so that
@@ -600,8 +603,21 @@ export class ThreeAssemblyRenderer extends ThreePencilRenderer {
 
 	/**
 	 * Whether a part is drawn as a tube rather than as a solid bar.
+	 *
+	 * The data can say which it is, with a `solidity` of "hollow" or "solid" -
+	 * which is the way to say that a part that would be a tube by the rule
+	 * below is solid after all, or that a part of a component that is solid
+	 * by that rule is hollow.  A part that says "hollow" but that cannot be
+	 * drawn as a tube is left solid, because there is no way to put a bore in
+	 * a cone or in an octagonal part.
 	 */
 	private isHollow(part: Part, component: Component): boolean {
+		if(part.solidity === "solid") {
+			return(false);
+		}
+		if(part.solidity === "hollow") {
+			return(HOLLOW_SHAPES.has(part.shape));
+		}
 		return(HOLLOW_SHAPES.has(part.shape) && !SOLID_COMPONENTS.has(component.type));
 	}
 
