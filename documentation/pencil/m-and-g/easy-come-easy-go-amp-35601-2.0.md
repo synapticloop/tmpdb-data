@@ -2,7 +2,7 @@
 
 ## Model #: amp-35601
 
-<img src="./easy-come-easy-go-amp-35601-2.0-grouped.png">
+<img src="./easy-come-easy-go-amp-35601-2.0-grouped.svg">
 
 ## Pencil Information
 

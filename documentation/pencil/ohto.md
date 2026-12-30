@@ -12,7 +12,7 @@ Available pencil definitions:
 
 
 
-<img src="./ohto/ohto-brand-grouped.png" />
+<img src="./ohto/ohto-brand-grouped.svg" />
 
 ## OHTO Sharp Pencil // Model #: APS-280E - (0.5mm) 
 
@@ -47,7 +47,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./ohto/sharp-pencil-aps-280e-0.5-grouped.png" />
+<img src="./ohto/sharp-pencil-aps-280e-0.5-grouped.svg" />
 
 
 
@@ -99,7 +99,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./ohto/sharp-pencil-aps-680e-2.0-grouped.png" />
+<img src="./ohto/sharp-pencil-aps-680e-2.0-grouped.svg" />
 
 
 
@@ -152,7 +152,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./ohto/wooden-natural-wn01-sp5-0.5-grouped.png" />
+<img src="./ohto/wooden-natural-wn01-sp5-0.5-grouped.svg" />
 
 
 
@@ -204,7 +204,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./ohto/wooden-natural-wn03-sp5-2.0-grouped.png" />
+<img src="./ohto/wooden-natural-wn03-sp5-2.0-grouped.svg" />
 
 
 

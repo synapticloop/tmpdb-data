@@ -2,7 +2,7 @@
 
 ## Model #: WSP
 
-<img src="./helvetica-wooden-sharp-pencil-wsp-grouped.png">
+<img src="./helvetica-wooden-sharp-pencil-wsp-grouped.svg">
 
 ## Pencil Information
 

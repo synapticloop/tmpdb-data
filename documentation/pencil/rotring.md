@@ -8,7 +8,7 @@ Available pencil definitions:
 
 
 
-<img src="./rotring/rotring-brand-grouped.png" />
+<img src="./rotring/rotring-brand-grouped.svg" />
 
 ## rOtring Tikky // Model #: TK12 - (0.5mm) 
 
@@ -45,7 +45,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./rotring/tikky-tk12-0.5-grouped.png" />
+<img src="./rotring/tikky-tk12-0.5-grouped.svg" />
 
 
 
@@ -104,7 +104,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./rotring/tikky-tk12-0.7-grouped.png" />
+<img src="./rotring/tikky-tk12-0.7-grouped.svg" />
 
 
 

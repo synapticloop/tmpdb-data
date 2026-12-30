@@ -2,7 +2,7 @@
 
 ## Model #: H-1309
 
-<img src="./premium-h-1309-2.0-grouped.png">
+<img src="./premium-h-1309-2.0-grouped.svg">
 
 ## Pencil Information
 

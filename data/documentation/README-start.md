@@ -12,9 +12,10 @@ formats, for example
  - The svg file is used to generate a png file.
  - The png file is then included in a pdf file.
 
-The renderings and output files and formats are included in this repository, 
-although they will probably disappear as the list of pencils becomes too large 
-and unwieldly.
+The SVG renderings are included in this repository.  The other output formats - 
+the PNG, the PDF and the 3D scenes - are generated from the SVG files but are 
+not committed, because they grow with the list of pencils and would make the 
+repository too large and unwieldly.
 
 Despite the rendered outputs, the primary goal os to capture the data that the 
 pencil comprises. 

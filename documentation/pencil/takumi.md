@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./takumi/takumi-brand-grouped.png" />
+<img src="./takumi/takumi-brand-grouped.svg" />
 
 ## Takumi Marking Pencil // Model #: 7808 - (2.0mm) 
 
@@ -43,7 +43,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./takumi/marking-pencil-7808-2.0-grouped.png" />
+<img src="./takumi/marking-pencil-7808-2.0-grouped.svg" />
 
 
 

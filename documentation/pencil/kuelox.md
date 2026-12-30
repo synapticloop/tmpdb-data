@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./kuelox/kuelox-brand-grouped.png" />
+<img src="./kuelox/kuelox-brand-grouped.svg" />
 
 ## Küelox 3308 // Model #: 3308 - (2.0mm) 
 
@@ -44,7 +44,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./kuelox/3308-3308-2.0-grouped.png" />
+<img src="./kuelox/3308-3308-2.0-grouped.svg" />
 
 
 

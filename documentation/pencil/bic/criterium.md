@@ -2,7 +2,7 @@
 
 ## Model #: LUXE
 
-<img src="./criterium-grouped.png">
+<img src="./criterium-grouped.svg">
 
 ## Pencil Information
 

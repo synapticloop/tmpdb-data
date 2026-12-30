@@ -2,7 +2,7 @@
 
 ## Model #: MH-500
 
-<img src="./uni-mh-500-2.0-grouped.png">
+<img src="./uni-mh-500-2.0-grouped.svg">
 
 ## Pencil Information
 

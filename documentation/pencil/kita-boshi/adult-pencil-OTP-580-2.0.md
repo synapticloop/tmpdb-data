@@ -2,7 +2,7 @@
 
 ## Model #: OTP-580
 
-<img src="./adult-pencil-OTP-580-2.0-grouped.png">
+<img src="./adult-pencil-OTP-580-2.0-grouped.svg">
 
 ## Pencil Information
 

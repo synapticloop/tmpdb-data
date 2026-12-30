@@ -2,7 +2,7 @@
 
 ## Model #: 7808
 
-<img src="./marking-pencil-7808-2.0-grouped.png">
+<img src="./marking-pencil-7808-2.0-grouped.svg">
 
 ## Pencil Information
 

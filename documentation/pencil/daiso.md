@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./daiso/daiso-brand-grouped.png" />
+<img src="./daiso/daiso-brand-grouped.svg" />
 
 ## Daiso 2mm Mechanical Pencil // Model #: unknown - (2.0mm) 
 
@@ -40,7 +40,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./daiso/mechanical-pencil-2.0-grouped.png" />
+<img src="./daiso/mechanical-pencil-2.0-grouped.svg" />
 
 
 

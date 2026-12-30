@@ -2,7 +2,7 @@
 
 ## Model #: SPG20
 
-<img src="./mechanical-pencil-hard-type-SPG20-2.0-grouped.png">
+<img src="./mechanical-pencil-hard-type-SPG20-2.0-grouped.svg">
 
 ## Pencil Information
 

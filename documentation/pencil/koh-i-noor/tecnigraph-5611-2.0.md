@@ -2,7 +2,7 @@
 
 ## Model #: 5611
 
-<img src="./tecnigraph-5611-2.0-grouped.png">
+<img src="./tecnigraph-5611-2.0-grouped.svg">
 
 ## Pencil Information
 

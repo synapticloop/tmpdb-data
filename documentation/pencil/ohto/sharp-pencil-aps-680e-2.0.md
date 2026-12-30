@@ -2,7 +2,7 @@
 
 ## Model #: APS-680E
 
-<img src="./sharp-pencil-aps-680e-2.0-grouped.png">
+<img src="./sharp-pencil-aps-680e-2.0-grouped.svg">
 
 ## Pencil Information
 

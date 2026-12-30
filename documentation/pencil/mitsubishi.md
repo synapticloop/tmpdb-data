@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./mitsubishi/mitsubishi-brand-grouped.png" />
+<img src="./mitsubishi/mitsubishi-brand-grouped.svg" />
 
 ## Mitsubishi uni // Model #: MH-500 - (2.0mm) 
 
@@ -41,7 +41,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./mitsubishi/uni-mh-500-2.0-grouped.png" />
+<img src="./mitsubishi/uni-mh-500-2.0-grouped.svg" />
 
 
 

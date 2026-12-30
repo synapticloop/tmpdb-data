@@ -2,7 +2,7 @@
 
 ## Model #: MC5
 
-<img src="./pro-matic-mc5-2.0-grouped.png">
+<img src="./pro-matic-mc5-2.0-grouped.svg">
 
 ## Pencil Information
 

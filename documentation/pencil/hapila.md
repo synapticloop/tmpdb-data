@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./hapila/hapila-brand-grouped.png" />
+<img src="./hapila/hapila-brand-grouped.svg" />
 
 ## Hapila 2mm mechanical pencil // Model #: SPSHHB - (2.0mm) 
 
@@ -43,7 +43,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./hapila/2mm-mechanical-pencil-SPSHHB-2.0-grouped.png" />
+<img src="./hapila/2mm-mechanical-pencil-SPSHHB-2.0-grouped.svg" />
 
 
 

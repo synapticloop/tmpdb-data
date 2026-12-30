@@ -2,7 +2,7 @@
 
 ## Model #: H-1305
 
-<img src="./tech-pro-h-1305-grouped.png">
+<img src="./tech-pro-h-1305-grouped.svg">
 
 ## Pencil Information
 

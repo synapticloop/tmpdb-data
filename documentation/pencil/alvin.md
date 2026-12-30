@@ -8,7 +8,7 @@ Available pencil definitions:
 
 
 
-<img src="./alvin/alvin-brand-grouped.png" />
+<img src="./alvin/alvin-brand-grouped.svg" />
 
 ## Alvin DA // Model #: TECH - (2.0mm) 
 
@@ -45,7 +45,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./alvin/da-tech-2.0-grouped.png" />
+<img src="./alvin/da-tech-2.0-grouped.svg" />
 
 
 
@@ -96,7 +96,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./alvin/pro-matic-mc5-2.0-grouped.png" />
+<img src="./alvin/pro-matic-mc5-2.0-grouped.svg" />
 
 
 

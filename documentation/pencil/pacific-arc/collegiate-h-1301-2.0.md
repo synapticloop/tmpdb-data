@@ -2,7 +2,7 @@
 
 ## Model #: H-1301
 
-<img src="./collegiate-h-1301-2.0-grouped.png">
+<img src="./collegiate-h-1301-2.0-grouped.svg">
 
 ## Pencil Information
 

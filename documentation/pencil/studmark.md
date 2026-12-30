@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./studmark/studmark-brand-grouped.png" />
+<img src="./studmark/studmark-brand-grouped.svg" />
 
 ## STUDMARK 3750 // Model #: 3750 - (2.0mm) 
 
@@ -44,7 +44,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./studmark/3750-3750-2.0-grouped.png" />
+<img src="./studmark/3750-3750-2.0-grouped.svg" />
 
 
 

@@ -2,7 +2,7 @@
 
 ## Model #: SP20
 
-<img src="./architectural-mechanical-pencil-SP20-2.0-grouped.png">
+<img src="./architectural-mechanical-pencil-SP20-2.0-grouped.svg">
 
 ## Pencil Information
 

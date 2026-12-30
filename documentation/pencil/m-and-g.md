@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./m-and-g/m-and-g-brand-grouped.png" />
+<img src="./m-and-g/m-and-g-brand-grouped.svg" />
 
 ## M &amp; G Easy Come Easy Go! // Model #: amp-35601 - (2.0mm) 
 
@@ -40,7 +40,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./m-and-g/easy-come-easy-go-amp-35601-2.0-grouped.png" />
+<img src="./m-and-g/easy-come-easy-go-amp-35601-2.0-grouped.svg" />
 
 
 

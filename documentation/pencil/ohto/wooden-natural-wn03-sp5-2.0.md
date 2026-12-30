@@ -2,7 +2,7 @@
 
 ## Model #: WN03-SP20
 
-<img src="./wooden-natural-wn03-sp5-2.0-grouped.png">
+<img src="./wooden-natural-wn03-sp5-2.0-grouped.svg">
 
 ## Pencil Information
 

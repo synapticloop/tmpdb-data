@@ -10,7 +10,7 @@ Available pencil definitions:
 
 
 
-<img src="./pacific-arc/pacific-arc-brand-grouped.png" />
+<img src="./pacific-arc/pacific-arc-brand-grouped.svg" />
 
 ## Pacific Arc COLLEGIATE // Model #: H-1301 - (2.0mm) 
 
@@ -47,7 +47,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./pacific-arc/collegiate-h-1301-2.0-grouped.png" />
+<img src="./pacific-arc/collegiate-h-1301-2.0-grouped.svg" />
 
 
 
@@ -98,7 +98,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./pacific-arc/premium-h-1309-2.0-grouped.png" />
+<img src="./pacific-arc/premium-h-1309-2.0-grouped.svg" />
 
 
 
@@ -149,7 +149,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./pacific-arc/tech-pro-h-1305-grouped.png" />
+<img src="./pacific-arc/tech-pro-h-1305-grouped.svg" />
 
 
 

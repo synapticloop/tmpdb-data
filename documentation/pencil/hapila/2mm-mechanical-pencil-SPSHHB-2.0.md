@@ -2,7 +2,7 @@
 
 ## Model #: SPSHHB
 
-<img src="./2mm-mechanical-pencil-SPSHHB-2.0-grouped.png">
+<img src="./2mm-mechanical-pencil-SPSHHB-2.0-grouped.svg">
 
 ## Pencil Information
 

@@ -2,7 +2,7 @@
 
 ## Model #: APS-280E
 
-<img src="./sharp-pencil-aps-280e-0.5-grouped.png">
+<img src="./sharp-pencil-aps-280e-0.5-grouped.svg">
 
 ## Pencil Information
 

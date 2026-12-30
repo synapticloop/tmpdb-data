@@ -2,7 +2,7 @@
 
 ## Model #: 35/25-20
 
-<img src="./lead-holder-925-35-2.0-grouped.png">
+<img src="./lead-holder-925-35-2.0-grouped.svg">
 
 ## Pencil Information
 

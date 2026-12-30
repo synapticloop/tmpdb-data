@@ -2,7 +2,7 @@
 
 ## Model #: unknown
 
-<img src="./mechanical-pencil-2.0-grouped.png">
+<img src="./mechanical-pencil-2.0-grouped.svg">
 
 ## Pencil Information
 

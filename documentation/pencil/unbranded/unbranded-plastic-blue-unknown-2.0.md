@@ -2,7 +2,7 @@
 
 ## Model #: unknown
 
-<img src="./unbranded-plastic-blue-unknown-2.0-grouped.png">
+<img src="./unbranded-plastic-blue-unknown-2.0-grouped.svg">
 
 ## Pencil Information
 

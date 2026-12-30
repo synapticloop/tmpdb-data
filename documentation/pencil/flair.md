@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./flair/flair-brand-grouped.png" />
+<img src="./flair/flair-brand-grouped.svg" />
 
 ## Flair Tri-o // Model #:  - (2.0mm) 
 
@@ -40,7 +40,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./flair/tri-o-2.0-grouped.png" />
+<img src="./flair/tri-o-2.0-grouped.svg" />
 
 
 

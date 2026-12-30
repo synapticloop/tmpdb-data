@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./redcircle/redcircle-brand-grouped.png" />
+<img src="./redcircle/redcircle-brand-grouped.svg" />
 
 ## Redcircle 600 // Model #: 600 - (2.0mm) 
 
@@ -44,7 +44,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./redcircle/600-600-2.0-grouped.png" />
+<img src="./redcircle/600-600-2.0-grouped.svg" />
 
 
 

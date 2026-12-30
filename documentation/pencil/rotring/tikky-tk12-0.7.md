@@ -2,7 +2,7 @@
 
 ## Model #: TK12
 
-<img src="./tikky-tk12-0.7-grouped.png">
+<img src="./tikky-tk12-0.7-grouped.svg">
 
 ## Pencil Information
 

@@ -15,7 +15,7 @@ export class MDIndividualRenderer {
 		mdString += `## Model #: ${this.pencil.modelNumber}\n\n`;
 
 		// image for the overview
-		mdString += `<img src="./${this.pencilFileName}-grouped.png">\n\n`
+		mdString += `<img src="./${this.pencilFileName}-grouped.svg">\n\n`
 
 		mdString += `## Pencil Information\n\n`;
 

@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./kita-boshi/kita-boshi-brand-grouped.png" />
+<img src="./kita-boshi/kita-boshi-brand-grouped.svg" />
 
 ## Kita Boshi Adult Pencil // Model #: OTP-580 - (2.0mm) 
 
@@ -39,7 +39,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./kita-boshi/adult-pencil-OTP-580-2.0-grouped.png" />
+<img src="./kita-boshi/adult-pencil-OTP-580-2.0-grouped.svg" />
 
 
 

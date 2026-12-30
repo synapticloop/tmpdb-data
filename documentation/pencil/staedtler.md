@@ -8,7 +8,7 @@ Available pencil definitions:
 
 
 
-<img src="./staedtler/staedtler-brand-grouped.png" />
+<img src="./staedtler/staedtler-brand-grouped.svg" />
 
 ## Staedtler 925 // Model #: 35/25-20 - (2.0mm) 
 
@@ -45,7 +45,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./staedtler/lead-holder-925-35-2.0-grouped.png" />
+<img src="./staedtler/lead-holder-925-35-2.0-grouped.svg" />
 
 
 
@@ -97,7 +97,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./staedtler/mars-technico-780c-2.0-grouped.png" />
+<img src="./staedtler/mars-technico-780c-2.0-grouped.svg" />
 
 
 

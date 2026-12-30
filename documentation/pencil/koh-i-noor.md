@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./koh-i-noor/koh-i-noor-brand-grouped.png" />
+<img src="./koh-i-noor/koh-i-noor-brand-grouped.svg" />
 
 ## Koh-i-Noor TECHNIGRAPH // Model #: 5611 - (2.0mm) 
 
@@ -42,7 +42,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./koh-i-noor/tecnigraph-5611-2.0-grouped.png" />
+<img src="./koh-i-noor/tecnigraph-5611-2.0-grouped.svg" />
 
 
 

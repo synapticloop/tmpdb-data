@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./ito-ya/ito-ya-brand-grouped.png" />
+<img src="./ito-ya/ito-ya-brand-grouped.svg" />
 
 ## ito-ya Wooden Sharp Pencil // Model #: WSP - (2.0mm) 
 
@@ -40,7 +40,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./ito-ya/helvetica-wooden-sharp-pencil-wsp-grouped.png" />
+<img src="./ito-ya/helvetica-wooden-sharp-pencil-wsp-grouped.svg" />
 
 
 

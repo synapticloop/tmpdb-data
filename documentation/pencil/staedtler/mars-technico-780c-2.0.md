@@ -2,7 +2,7 @@
 
 ## Model #: 780c
 
-<img src="./mars-technico-780c-2.0-grouped.png">
+<img src="./mars-technico-780c-2.0-grouped.svg">
 
 ## Pencil Information
 

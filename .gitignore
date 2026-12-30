@@ -231,6 +231,13 @@ dist
 
 # End of https://www.toptal.com/developers/gitignore/api/intellij+all,node
 
+# The PNG output is generated from the SVG output - see scripts/output-generator.ts
+# The SVG output is the committed source, the PNG is a local build artifact
+/output/png/
+
+# The PNG documentation images are generated from the SVG files next to them
+documentation/**/*.png
+
 # The 3D renderer output is generated - see scripts/three-generator.ts
 /output/three/
 

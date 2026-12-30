@@ -2,7 +2,7 @@
 
 ## Model #: TECH
 
-<img src="./da-tech-2.0-grouped.png">
+<img src="./da-tech-2.0-grouped.svg">
 
 ## Pencil Information
 

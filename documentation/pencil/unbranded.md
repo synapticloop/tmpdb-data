@@ -10,7 +10,7 @@ Available pencil definitions:
 
 
 
-<img src="./unbranded/unbranded-brand-grouped.png" />
+<img src="./unbranded/unbranded-brand-grouped.svg" />
 
 ## Unbranded Plastic Black (manomano.co.uk) // Model #: unknown - (2.0mm) 
 
@@ -48,7 +48,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./unbranded/manomano-plastic-black-unknown-2.0-grouped.png" />
+<img src="./unbranded/manomano-plastic-black-unknown-2.0-grouped.svg" />
 
 
 
@@ -98,7 +98,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./unbranded/unbranded-metal-black-unknown-2.0-grouped.png" />
+<img src="./unbranded/unbranded-metal-black-unknown-2.0-grouped.svg" />
 
 
 
@@ -149,7 +149,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./unbranded/unbranded-plastic-blue-unknown-2.0-grouped.png" />
+<img src="./unbranded/unbranded-plastic-blue-unknown-2.0-grouped.svg" />
 
 
 

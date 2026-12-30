@@ -2,7 +2,7 @@
 
 ## Model #: WN01-SP5
 
-<img src="./wooden-natural-wn01-sp5-0.5-grouped.png">
+<img src="./wooden-natural-wn01-sp5-0.5-grouped.svg">
 
 ## Pencil Information
 

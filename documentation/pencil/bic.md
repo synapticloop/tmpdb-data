@@ -6,7 +6,7 @@ Available pencil definitions:
 
 
 
-<img src="./bic/bic-brand-grouped.png" />
+<img src="./bic/bic-brand-grouped.svg" />
 
 ## BIC Criterium // Model #: LUXE - (2.0mm) 
 
@@ -44,7 +44,7 @@ _(Note: all offsets are from the start of the pencil)_
 
 
 
-<img src="./bic/criterium-grouped.png" />
+<img src="./bic/criterium-grouped.svg" />
 
 
 

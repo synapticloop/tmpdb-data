@@ -2,7 +2,7 @@
 
 ## Model #: 
 
-<img src="./tri-o-2.0-grouped.png">
+<img src="./tri-o-2.0-grouped.svg">
 
 ## Pencil Information
 

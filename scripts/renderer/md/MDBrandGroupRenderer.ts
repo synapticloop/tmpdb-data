@@ -24,7 +24,7 @@ export class MDBrandGroupRenderer {
 			mdString += ` - ${pencil.modelName} // Model #: ${pencil.modelNumber} - (${formatToOnePlace(pencil.leadSize)} mm) \n\n`
 		}
 
-		mdString += `\n\n<img src="./${this.pencilFileDirectories[0]}/${this.pencilFileDirectories[0]}-brand-grouped.png" />\n\n`
+		mdString += `\n\n<img src="./${this.pencilFileDirectories[0]}/${this.pencilFileDirectories[0]}-brand-grouped.svg" />\n\n`
 
 		for(const [ index, pencil ] of this.pencils.entries()) {
 			mdString += `## ${pencil.brand} ${pencil.modelName} // Model #: ${pencil.modelNumber} - (${formatToOnePlace(pencil.leadSize)}mm) \n\n`
@@ -73,7 +73,7 @@ export class MDBrandGroupRenderer {
 			mdString += "\n\n";
 
 
-			mdString += `\n\n<img src="./${this.pencilFileDirectories[index]}/${this.pencilFileNames[index]}-grouped.png" />\n\n`
+			mdString += `\n\n<img src="./${this.pencilFileDirectories[index]}/${this.pencilFileNames[index]}-grouped.svg" />\n\n`
 
 			mdString += `\n\n### Colours\n\n`;
 			mdString += "\n\n| Colour | SKU | Manufacture dates |\n";

@@ -2,7 +2,7 @@
 
 ## Model #: unknown
 
-<img src="./unbranded-metal-black-unknown-2.0-grouped.png">
+<img src="./unbranded-metal-black-unknown-2.0-grouped.svg">
 
 ## Pencil Information
 
