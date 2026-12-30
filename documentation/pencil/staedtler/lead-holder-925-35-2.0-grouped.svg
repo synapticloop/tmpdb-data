@@ -282,8 +282,11 @@
 <path d="M356.825 278.125 L390.675 278.125 M390.675 321.875 L356.825 321.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !right !both --><path d="M390.675 278.125 L390.675 321.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <!-- !left !both --><path d="M356.825 278.125 L356.825 321.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<rect x="366.875" y="289.0625" width="13.75" height="21.875" rx="3" ry="3" stroke-width="1" stroke="black" fill="white"/>
-<text x="373.75" y="300" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(356.875, 300)">
+<rect x="10" y="-10.9375" width="13.75" height="21.875" rx="3" ry="3" fill="white" stroke="black" stroke-width="1"/>
+<text x="16.875" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: body -->
 
@@ -689,8 +692,11 @@
 <path d="M356.825 618.125 L390.675 618.125 M390.675 661.875 L356.825 661.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !right !both --><path d="M390.675 618.125 L390.675 661.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
 <!-- !left !both --><path d="M356.825 618.125 L356.825 661.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#000000" fill-opacity="1"/>
-<rect x="366.875" y="629.0625" width="13.75" height="21.875" rx="3" ry="3" stroke-width="1" stroke="black" fill="#000000"/>
-<text x="373.75" y="640" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(356.875, 640)">
+<rect x="10" y="-10.9375" width="13.75" height="21.875" rx="3" ry="3" fill="#000000" stroke="black" stroke-width="1"/>
+<text x="16.875" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: body -->
 
@@ -1042,8 +1048,11 @@
 <path d="M356.825 738.125 L390.675 738.125 M390.675 781.875 L356.825 781.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
 <!-- !right !both --><path d="M390.675 738.125 L390.675 781.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
 <!-- !left !both --><path d="M356.825 738.125 L356.825 781.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
-<rect x="366.875" y="749.0625" width="13.75" height="21.875" rx="3" ry="3" stroke-width="1" stroke="black" fill="#c0c0c0"/>
-<text x="373.75" y="760" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(356.875, 760)">
+<rect x="10" y="-10.9375" width="13.75" height="21.875" rx="3" ry="3" fill="#c0c0c0" stroke="black" stroke-width="1"/>
+<text x="16.875" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: body -->
 
@@ -1395,8 +1404,11 @@
 <path d="M356.825 858.125 L390.675 858.125 M390.675 901.875 L356.825 901.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
 <!-- !right !both --><path d="M390.675 858.125 L390.675 901.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
 <!-- !left !both --><path d="M356.825 858.125 L356.825 901.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="#c0c0c0" fill-opacity="1"/>
-<rect x="366.875" y="869.0625" width="13.75" height="21.875" rx="3" ry="3" stroke-width="1" stroke="black" fill="#c0c0c0"/>
-<text x="373.75" y="880" text-anchor="middle" dominant-baseline="central"><tspan stroke="dimgray" stroke-width="0.5" font-family="sans-serif" fill="black" textLength="{this.width * 5 - 24}" > HB</tspan></text>
+<!-- DECORATION: indicator --><g transform="translate(356.875, 880)">
+<rect x="10" y="-10.9375" width="13.75" height="21.875" rx="3" ry="3" fill="#c0c0c0" stroke="black" stroke-width="1"/>
+<text x="16.875" y="0" fill="black" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" stroke="dimgray" stroke-width="0.5">HB</text>
+</g>
+
 
 <!-- renderSideComponent: body -->
 

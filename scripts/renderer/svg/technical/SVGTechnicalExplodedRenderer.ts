@@ -8,33 +8,62 @@ import {Part} from "../../../model/Part.ts";
 import {Component} from "../../../model/Component.ts";
 
 class ComponentMarker {
-	xLeft: number;
-	yLeft: number;
-	lengthLeft: number;
+	xLeft: number = null;
+	yLeft: number = null;
+	lengthLeft: number = 0;
 
-	xRight: number;
-	yRight: number;
-	lengthRight: number;
+	xRight: number = null;
+	yRight: number = null;
+	lengthRight: number = 0;
 
-	public addMarker(x: number, y: number, length: number): void {
-		if(length <= 0) {
-			this.xLeft = x;
-			this.yLeft = y;
-			if(length === -Infinity) {
-				this.lengthLeft = 0;
-			} else {
-				this.lengthLeft = length;
-			}
+	/**
+	 * <p>The left hand side of a connection - the point where a connection
+	 * arrives at a component.</p>
+	 *
+	 * @param x the x co-ordinate of the connection point
+	 * @param y the y co-ordinate (row) of the connection point
+	 * @param length the length of the internal parts which the connection runs
+	 * 					past - this is negative when the connection arrives at a
+	 * 					component which has internal parts at the start
+	 */
+	public addLeftMarker(x: number, y: number, length: number): void {
+		this.xLeft = x;
+		this.yLeft = y;
+
+		if(length === -Infinity) {
+			this.lengthLeft = 0;
 		} else {
-			this.xRight = x;
-			this.yRight = y;
-
-			if(length === Infinity) {
-				this.lengthRight = 0;
-			} else {
-				this.lengthRight = length;
-			}
+			this.lengthLeft = length;
 		}
+	}
+
+	/**
+	 * <p>The right hand side of a connection - the point where a connection
+	 * departs from a component.</p>
+	 *
+	 * @param x the x co-ordinate of the connection point
+	 * @param y the y co-ordinate (row) of the connection point
+	 * @param length the length of the internal parts which the connection runs
+	 * 					past - this is the length of the internal parts of the
+	 * 					component which were drawn out to the right
+	 */
+	public addRightMarker(x: number, y: number, length: number): void {
+		this.xRight = x;
+		this.yRight = y;
+
+		if(length === Infinity) {
+			this.lengthRight = 0;
+		} else {
+			this.lengthRight = length;
+		}
+	}
+
+	/**
+	 * <p>A connection is only drawable when it has both a left and a right
+	 * hand side to it.</p>
+	 */
+	public isComplete(): boolean {
+		return(this.xLeft !== null && this.xRight !== null);
 	}
 
 	toString(): string {
@@ -64,30 +93,14 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 	 * @returns {string} The SVG data as a String
 	 */
 	render(colourIndex: number):string {
-		// determine the this.SVG_HEIGHT
+		// each render starts with a clean set of markers
+		this.markerMap.clear();
 
-		let previousComponent: Component = null;
-		for(const [index, component] of this.pencil.components.entries()) {
-			if(index !== 0) {
-				if ((component.hasInternalStart || component.isHidden) && !previousComponent.isHidden) {
-					this.SVG_HEIGHT += 120;
-				}
-			}
+		// the row that each of the components is drawn on - this also determines
+		// the height of the drawing
+		const componentRows: number[] = this.calculateComponentRows();
 
-			if(component.hasInternalEnd && !component.isHidden) {
-				this.SVG_HEIGHT += 120;
-			}
-
-			if(component.isHidden) {
-				this.SVG_HEIGHT += 120;
-			}
-
-			previousComponent = component;
-		}
-
-		// TODO - fix the above...
-
-		this.SVG_HEIGHT += 120
+		this.SVG_HEIGHT = this.calculateHeight(componentRows);
 
 		super.resize(1200, this.SVG_HEIGHT);
 
@@ -98,7 +111,7 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 
 		// now it is time to render the details of the pencil
 
-		svgString += this.renderExplodedSideComponents(colourIndex);
+		svgString += this.renderExplodedSideComponents(colourIndex, componentRows);
 
 		// end the end of the SVG
 		svgString += this.getSvgEnd();
@@ -106,34 +119,123 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 		return(svgString);
 	}
 
-	private renderExplodedSideComponents(colourIndex:number): string {
+	/**
+	 * <p>Determine the row that each of the components is drawn on.</p>
+	 *
+	 * <p>A component is either drawn on the same row as the component before
+	 * it, or on a row of its own.  A component needs a row of its own when:</p>
+	 *
+	 * <ul>
+	 * <li>it is hidden - it has no visible outer body, only internal parts,
+	 * 		which have to be drawn clear of everything else</li>
+	 * <li>it has internal parts at the start - these extend backwards over the
+	 * 		component before it</li>
+	 * <li>the component before it has internal parts at the end - these are
+	 * 		drawn out to the right, so the next component has to start on a new
+	 * 		row</li>
+	 * </ul>
+	 *
+	 * <p>Importantly a single boundary only ever consumes a single row.  If the
+	 * component before it has already moved the drawing on to a new row, then
+	 * that new row is the row that this component is drawn on - there is no
+	 * second row (and therefore no empty gap in the drawing).</p>
+	 */
+	private calculateComponentRows(): number[] {
+		const rows: number[] = [];
+
+		let y: number = 120;
+		let previousComponent: Component = null;
+
+		for(const [index, component] of this.pencil.components.entries()) {
+			if(index !== 0) {
+				if(this.boundaryMovesRow(previousComponent, component)) {
+					y += 120;
+				}
+			}
+
+			rows.push(y);
+			previousComponent = component;
+		}
+
+		return(rows);
+	}
+
+	/**
+	 * <p>Does the boundary between the two components move the drawing on to a
+	 * new row?</p>
+	 */
+	private boundaryMovesRow(previousComponent: Component, component: Component): boolean {
+		// the component before has already moved the drawing on to a new row
+		// (either because it drew internal parts out to the right, or because it
+		// is a hidden component) - so this boundary has already used up its row
+		if(this.componentEndsRow(previousComponent)) {
+			return(true);
+		}
+
+		// otherwise this component needs a row of its own
+		return((component.hasInternalStart || component.isHidden) && !previousComponent.isHidden);
+	}
+
+	/**
+	 * <p>Does the component move the drawing on to a new row once it has been
+	 * drawn?  This is the case when the component has internal parts which are
+	 * drawn out to the right, or when the component is hidden.</p>
+	 */
+	private componentEndsRow(component: Component): boolean {
+		return((component.hasInternalEnd && !component.isHidden) || component.isHidden);
+	}
+
+	private calculateHeight(rows: number[]): number {
+		const lastRow: number = (rows.length > 0 ? rows[rows.length - 1] : 120);
+
+		// the last row of components, plus the space for the footer
+		return(lastRow + 120);
+	}
+
+	private renderExplodedSideComponents(colourIndex:number, componentRows: number[]): string {
 		let svgString: string = `\n\n<!-- renderExplodedSideComponents -->\n`;
 		let x: number = this.SVG_WIDTH/2 - (this.pencil.totalLength*5/2);
-		let y: number = 120;
 
 		// draw the components
 		let previousComponent: Component = null;
 
 		let startNonInternal: boolean = false;
 
+		// the internal offset of the internal start parts of the component which
+		// was drawn last - for a hidden component this has to be taken into
+		// account when the drawing moves on to the next component
+		let previousInternalStartOffset: number = 0;
+
 		for (let [index, component] of this.pencil.components.entries()) {
-			let incremented: boolean = false;
+			const y: number = componentRows[index];
+
+			// the boundary between the previous component and this one is where
+			// the connection between the two rows is made - but only when the
+			// boundary actually moves the drawing on to a new row
+			const boundaryMovedRow: boolean = (index !== 0 && this.boundaryMovesRow(previousComponent, component));
+
+			if(boundaryMovedRow) {
+				// the connection departs from the point where the previous
+				// component finished - when the previous component has drawn
+				// internal parts out to the right, the connection has to run
+				// past them
+				const departureX: number = x + previousInternalStartOffset;
+				const departureLength: number = (this.componentEndsRow(previousComponent) ? previousComponent.internalEndLength : 0);
+
+				this.markComponent(y - 60, departureX, componentRows[index - 1], departureLength, "right");
+
+				if(this.debug) {
+					if(this.componentEndsRow(previousComponent)) {
+						svgString += lineHorizontal(departureX, componentRows[index - 1], departureLength * 5 + 40, "2", "blue");
+						svgString += lineVertical(departureX + departureLength * 5 + 40, componentRows[index - 1], 60, "2", "blue");
+					} else {
+						svgString += lineHorizontal(departureX, componentRows[index - 1], 40, "5", "orange");
+						svgString += lineVertical(departureX + 40, componentRows[index - 1], 60, "5", "orange");
+					}
+				}
+			}
 
 			if(index !== 0) {
-				if((component.hasInternalStart || component.isHidden) && !previousComponent.isHidden) {
-
-					if(!previousComponent.hasInternal || component.hasInternalStart) {
-						this.markComponent(y + 60, x, y, Infinity)
-						if(this.debug) {
-							svgString += lineHorizontal(x, y, 40, "5", "orange");
-							svgString += lineVertical(x + 40, y, 60, "5", "orange");
-						}
-					}
-
-					incremented = true;
-					y += 120;
-				}
-
 				if(!component.hasInternal && !startNonInternal) {
 					startNonInternal = true;
 				}
@@ -156,14 +258,25 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 				x += internalStart.internalOffset * 5;
 			}
 
-			if(component.hasInternalStart) {
-				this.markComponent(y - 60, x, y, -component.internalStartLength);
+			if(boundaryMovedRow) {
+				// the connection arrives at this component - when the component has
+				// internal parts at the start, then the connection arrives at the
+				// start of those internal parts
+				const arrivalX: number = x;
+				const arrivalLength: number = (component.hasInternalStart ? -component.internalStartLength : 0);
+
+				this.markComponent(y - 60, arrivalX, y, arrivalLength, "left");
+
 				if(this.debug) {
-					svgString += lineHorizontal(x, y, component.internalStartLength * -5 - 40, "2", "green");
-					svgString += lineVertical(x - component.internalStartLength * 5 - 40 , y, -60, "2", "green");
+					if(component.hasInternalStart) {
+						svgString += lineHorizontal(arrivalX, y, arrivalLength * 5 - 40, "2", "green");
+						svgString += lineVertical(arrivalX + arrivalLength * 5 - 40, y, -60, "2", "green");
+					} else {
+						svgString += lineHorizontal(arrivalX - 40, y, 40, "2", "red");
+						svgString += lineVertical(arrivalX - 40, y, -60, "2", "red");
+					}
 				}
 			}
-
 
 			svgString += this.renderSideComponent(x, y, component, colourIndex);
 			for(let part of component.parts) {
@@ -203,49 +316,22 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 				previousPart = internalEnd;
 			}
 
-			if(component.hasInternalEnd) {
-				this.markComponent(y + 60, x - component.internalEndLength * 5, y, component.internalEndLength);
-				if(this.debug) {
-					svgString += lineHorizontal(x - component.internalEndLength * 5, y, component.internalEndLength * 5 + 40, "2", "blue");
-					svgString += lineVertical(x + 40, y, 60, "2", "blue");
-				}
-			}
-
-			if(component.hasInternalEnd  && !component.isHidden) {
+			// the component has moved the drawing on to a new row - so the next
+			// component starts back at the point where the internal parts of
+			// this component started
+			if(this.componentEndsRow(component)) {
 				x -= component.internalEndLength * 5;
-				incremented = true;
-				y += 120;
+
+				if(component.isHidden) {
+					// the internal parts at the start of a hidden component are
+					// drawn out to the right, so the drawing has to be moved back
+					// to where the component started
+					x -= internalStartOffset;
+				}
 			}
 
 			previousComponent = component;
-
-			if(component.isHidden) {
-				x -= component.internalEndLength * 5;
-				x -= internalStartOffset;
-
-				incremented = true;
-				y += 120;
-			}
-
-			if(!component.hasInternalStart && incremented) {
-				this.markComponent(y - 60, x, y, -Infinity)
-				if(this.debug) {
-					svgString += lineHorizontal(x - 40, y, 40, "2", "red");
-					svgString += lineVertical(x - 40, y, -60, "2", "red");
-				}
-			}
-
-			if(incremented && previousComponent.isHidden) {
-				// is the next component hidden?
-				const nextComponent: Component = this.pencil.components[index + 1];
-				if(nextComponent && !nextComponent.isHidden && !nextComponent.hasInternalStart) {
-					this.markComponent(y - 60, x, y, -Infinity);
-					if(this.debug) {
-						svgString += lineHorizontal(x - 40, y, 40, "2", "purple");
-						svgString += lineVertical(x - 40, y, -60, "2", "purple");
-					}
-				}
-			}
+			previousInternalStartOffset = (component.isHidden ? internalStartOffset : 0);
 		}
 
 		for (const key of this.markerMap.keys()) {
@@ -257,6 +343,11 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 	}
 
 	private drawExplodedConnectionDetails(componentMarker: ComponentMarker): string {
+		// a connection which is missing either end cannot be drawn
+		if(!componentMarker.isComplete()) {
+			return("");
+		}
+
 		let svgString: string = "\n\n<!-- DASHED JOIN -->\n";
 		svgString += `<path d="M ${componentMarker.xRight} ${componentMarker.yRight} ` +
 				`L ${componentMarker.xRight + 40 + componentMarker.lengthRight * 5} ${componentMarker.yRight} ` + // top horizontal
@@ -295,14 +386,17 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 		return(svgString);
 	}
 
-	private markComponent(yMarker: number, x: number, y: number, length: number) {
-		if(this.markerMap.has(yMarker)) {
-			const componentMarker: ComponentMarker = this.markerMap.get(yMarker);
-			componentMarker.addMarker(x, y, length);
+	private markComponent(yMarker: number, x: number, y: number, length: number, side: string) {
+		if(!this.markerMap.has(yMarker)) {
+			this.markerMap.set(yMarker, new ComponentMarker());
+		}
+
+		const componentMarker: ComponentMarker = this.markerMap.get(yMarker);
+
+		if(side === "left") {
+			componentMarker.addLeftMarker(x, y, length);
 		} else {
-			const componentMarker: ComponentMarker = new ComponentMarker();
-			componentMarker.addMarker(x, y, length);
-			this.markerMap.set(yMarker, componentMarker);
+			componentMarker.addRightMarker(x, y, length);
 		}
 	}
 
@@ -311,8 +405,6 @@ export class SVGTechnicalExplodedRenderer extends SVGRenderer {
 		svgString += lineVertical(componentMarker.xLeft, componentMarker.yLeft - 40, 80, "1", "white");
 		svgString += lineVertical(componentMarker.xLeft, componentMarker.yLeft - 40, 80, "1", "dimgray", "3,3");
 
-		// svgString += lineVertical(componentMarker.xRight, componentMarker.yRight - 40, 80, "1", "white");
-		// svgString += lineVertical(componentMarker.xRight, componentMarker.yRight - 40, 80, "1", "dimgray", "3,3");
 		return(svgString);
 	}
 }

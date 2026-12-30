@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840">
  <pattern id="knurled-large" patternUnits="userSpaceOnUse" width="12" height="12">
 <path stroke="dimgray" stroke-linecap="round" stroke-width="1" d="M 6,6 L 12,12"/>
 <path stroke="dimgray" stroke-linecap="round" stroke-width="1" d="M 6,6 L 0,12"/>
@@ -21,8 +21,8 @@
 </pattern><pattern id="spring" patternUnits="userSpaceOnUse" width="8" height="60">
 <path stroke="dimgray" stroke-linecap="round" stroke-width="2" d="M 1,1 L 8,60"/>
 <path stroke="white" stroke-linecap="round" stroke-width="1" d="M 1,1 L 8,60"/>
-</pattern><rect x="0" y="0" width="1200" height="960" fill="white" stroke="black" stroke-width="4" />
-<rect x="2" y="2" width="1196" height="956" fill="white" stroke="dimgray" stroke-width="1" />
+</pattern><rect x="0" y="0" width="1200" height="840" fill="white" stroke="black" stroke-width="4" />
+<rect x="2" y="2" width="1196" height="836" fill="white" stroke="dimgray" stroke-width="1" />
 <g transform="rotate(0 0 0)">
 <text x="30" y="50" font-size="2.0em" font-weight="bold"> Staedtler // 925 (Model #: 35/25-20)</text>
 
@@ -159,8 +159,8 @@
 <!-- !left !both --><path d="M370.325 230 L370.325 250" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <line x1="329.375" y1="240" x2="961.625" y2="240" stroke-linecap="round" stroke="blue"  stroke-width="2" />
 <line x1="961.625" y1="240" x2="961.625" y2="300" stroke="blue" stroke-linecap="round"  stroke-width="2" />
-<line x1="289.375" y1="360" x2="329.375" y2="360" stroke-linecap="round" stroke="purple"  stroke-width="2" />
-<line x1="289.375" y1="360" x2="289.375" y2="300" stroke="purple" stroke-linecap="round"  stroke-width="2" />
+<line x1="289.375" y1="360" x2="329.375" y2="360" stroke-linecap="round" stroke="red"  stroke-width="2" />
+<line x1="289.375" y1="360" x2="289.375" y2="300" stroke="red" stroke-linecap="round"  stroke-width="2" />
 
 
 <!-- renderSideComponent: grip -->
@@ -403,144 +403,140 @@
 <!-- !left !both --><path d="M490.575 480 L490.575 480" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 <line x1="490.625" y1="480" x2="530.625" y2="480" stroke-linecap="round" stroke="blue"  stroke-width="2" />
 <line x1="530.625" y1="480" x2="530.625" y2="540" stroke="blue" stroke-linecap="round"  stroke-width="2" />
-<line x1="450.625" y1="600" x2="490.625" y2="600" stroke-linecap="round" stroke="red"  stroke-width="2" />
-<line x1="450.625" y1="600" x2="450.625" y2="540" stroke="red" stroke-linecap="round"  stroke-width="2" />
-<line x1="490.625" y1="600" x2="530.625" y2="600" stroke-linecap="round" stroke="orange"  stroke-width="5" />
-<line x1="530.625" y1="600" x2="530.625" y2="660" stroke="orange" stroke-linecap="round"  stroke-width="5" />
 
 
 <!-- renderPart: cylinder -->
-<path d="M456.825 700 L490.675 700 L490.675 740 L456.825 740 L456.825 700" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M456.825 700 L490.675 700 M490.675 740 L456.825 740" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M490.675 700 L490.675 740" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M456.825 700 L456.825 740" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<line x1="490.625" y1="720" x2="416.875" y2="720" stroke-linecap="round" stroke="green"  stroke-width="2" />
-<line x1="416.875" y1="720" x2="416.875" y2="660" stroke="green" stroke-linecap="round"  stroke-width="2" />
+<path d="M456.825 580 L490.675 580 L490.675 620 L456.825 620 L456.825 580" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M456.825 580 L490.675 580 M490.675 620 L456.825 620" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M490.675 580 L490.675 620" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M456.825 580 L456.825 620" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<line x1="490.625" y1="600" x2="416.875" y2="600" stroke-linecap="round" stroke="green"  stroke-width="2" />
+<line x1="416.875" y1="600" x2="416.875" y2="540" stroke="green" stroke-linecap="round"  stroke-width="2" />
 
 
 <!-- renderSideComponent: body -->
 
 
 <!-- renderPart: cylinder -->
-<path d="M490.575 698.125 L854.425 698.125 L854.425 741.875 L490.575 741.875 L490.575 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M490.575 698.125 L854.425 698.125 M854.425 741.875 L490.575 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M854.425 698.125 L854.425 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M490.575 698.125 L490.575 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M490.575 578.125 L854.425 578.125 L854.425 621.875 L490.575 621.875 L490.575 578.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M490.575 578.125 L854.425 578.125 M854.425 621.875 L490.575 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M854.425 578.125 L854.425 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M490.575 578.125 L490.575 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderSideComponent: clip -->
-<path d="M724.125 685.625 Q736.875 706.125 751.875 685.625" stroke-width="4" stroke="black" fill="none" stroke-linecap="round" />
-<line x1="724.125" y1="685.625" x2="873.125" y2="685.625" stroke-width="4" stroke="black" fill="dimgray" stroke-linecap="round" />
-<path d="M873.125 685.625 Q889.375 693.125 873.125 698.125" stroke-width="4" stroke="black" fill="none" stroke-linecap="round" />
+<path d="M724.125 565.625 Q736.875 586.125 751.875 565.625" stroke-width="4" stroke="black" fill="none" stroke-linecap="round" />
+<line x1="724.125" y1="565.625" x2="873.125" y2="565.625" stroke-width="4" stroke="black" fill="dimgray" stroke-linecap="round" />
+<path d="M873.125 565.625 Q889.375 573.125 873.125 578.125" stroke-width="4" stroke="black" fill="none" stroke-linecap="round" />
 
 
 <!-- renderPart: cylinder -->
-<path d="M854.325 695 L879.425 695 L879.425 745 L854.325 745 L854.325 695" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M854.325 695 L879.425 695 M879.425 745 L854.325 745" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M879.425 695 L879.425 745" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M854.325 695 L854.325 745" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M724.125 685.625 Q736.875 706.125 751.875 685.625" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
-<line x1="724.125" y1="685.625" x2="873.125" y2="685.625" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
-<path d="M873.125 685.625 Q889.375 693.125 873.125 698.125" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
+<path d="M854.325 575 L879.425 575 L879.425 625 L854.325 625 L854.325 575" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M854.325 575 L879.425 575 M879.425 625 L854.325 625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M879.425 575 L879.425 625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M854.325 575 L854.325 625" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M724.125 565.625 Q736.875 586.125 751.875 565.625" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
+<line x1="724.125" y1="565.625" x2="873.125" y2="565.625" stroke-width="3" stroke="white" fill="white" stroke-linecap="round" />
+<path d="M873.125 565.625 Q889.375 573.125 873.125 578.125" stroke-width="3" stroke="white" fill="none" stroke-linecap="round" />
 
 
 <!-- renderSideComponent: tail -->
 
 
 <!-- renderPart: cylinder -->
-<path d="M879.325 698.125 L889.425 698.125 L889.425 741.875 L879.325 741.875 L879.325 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M879.325 698.125 L889.425 698.125 M889.425 741.875 L879.325 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M889.425 698.125 L889.425 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M879.325 698.125 L879.325 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<line x1="889.375" y1="720" x2="929.375" y2="720" stroke-linecap="round" stroke="orange"  stroke-width="5" />
-<line x1="929.375" y1="720" x2="929.375" y2="780" stroke="orange" stroke-linecap="round"  stroke-width="5" />
+<path d="M879.325 578.125 L889.425 578.125 L889.425 621.875 L879.325 621.875 L879.325 578.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M879.325 578.125 L889.425 578.125 M889.425 621.875 L879.325 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M889.425 578.125 L889.425 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M879.325 578.125 L879.325 621.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<line x1="889.375" y1="600" x2="929.375" y2="600" stroke-linecap="round" stroke="orange"  stroke-width="5" />
+<line x1="929.375" y1="600" x2="929.375" y2="660" stroke="orange" stroke-linecap="round"  stroke-width="5" />
 
 
 <!-- renderPart: cylinder -->
-<path d="M860.575 828.125 L883.175 828.125 L883.175 851.875 L860.575 851.875 L860.575 828.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M860.575 828.125 L883.175 828.125 M883.175 851.875 L860.575 851.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M883.175 828.125 L883.175 851.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M860.575 828.125 L860.575 851.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M860.575 708.125 L883.175 708.125 L883.175 731.875 L860.575 731.875 L860.575 708.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M860.575 708.125 L883.175 708.125 M883.175 731.875 L860.575 731.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M883.175 708.125 L883.175 731.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M860.575 708.125 L860.575 731.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M883.075 825.625 L889.425 825.625 L889.425 854.375 L883.075 854.375 L883.075 825.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M883.075 825.625 L889.425 825.625 M889.425 854.375 L883.075 854.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M883.075 825.625 L883.075 854.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<line x1="889.375" y1="840" x2="820.625" y2="840" stroke-linecap="round" stroke="green"  stroke-width="2" />
-<line x1="820.625" y1="840" x2="820.625" y2="780" stroke="green" stroke-linecap="round"  stroke-width="2" />
+<path d="M883.075 705.625 L889.425 705.625 L889.425 734.375 L883.075 734.375 L883.075 705.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M883.075 705.625 L889.425 705.625 M889.425 734.375 L883.075 734.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M883.075 705.625 L883.075 734.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<line x1="889.375" y1="720" x2="820.625" y2="720" stroke-linecap="round" stroke="green"  stroke-width="2" />
+<line x1="820.625" y1="720" x2="820.625" y2="660" stroke="green" stroke-linecap="round"  stroke-width="2" />
 
 
 <!-- renderSideComponent: cap -->
 
 
 <!-- renderPart: cylinder -->
-<path d="M889.325 825.625 L916.925 825.625 L916.925 854.375 L889.325 854.375 L889.325 825.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M889.325 825.625 L916.925 825.625 M916.925 854.375 L889.325 854.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M916.925 825.625 L916.925 854.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M889.325 705.625 L916.925 705.625 L916.925 734.375 L889.325 734.375 L889.325 705.625" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M889.325 705.625 L916.925 705.625 M916.925 734.375 L889.325 734.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M916.925 705.625 L916.925 734.375" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M916.825 818.125 L924.425 818.125 L924.425 861.875 L916.825 861.875 L916.825 818.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M916.825 818.125 L924.425 818.125 M924.425 861.875 L916.825 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M924.425 818.125 L924.425 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M916.825 818.125 L916.825 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M916.825 698.125 L924.425 698.125 L924.425 741.875 L916.825 741.875 L916.825 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M916.825 698.125 L924.425 698.125 M924.425 741.875 L916.825 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M924.425 698.125 L924.425 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M916.825 698.125 L916.825 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M924.325 818.75 L926.925 818.75 L926.925 861.25 L924.325 861.25 L924.325 818.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M924.325 818.75 L926.925 818.75 M926.925 861.25 L924.325 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M926.925 818.75 L926.925 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M924.325 818.75 L924.325 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M924.325 698.75 L926.925 698.75 L926.925 741.25 L924.325 741.25 L924.325 698.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M924.325 698.75 L926.925 698.75 M926.925 741.25 L924.325 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M926.925 698.75 L926.925 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M924.325 698.75 L924.325 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M926.825 818.125 L933.175 818.125 L933.175 861.875 L926.825 861.875 L926.825 818.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M926.825 818.125 L933.175 818.125 M933.175 861.875 L926.825 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M933.175 818.125 L933.175 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M926.825 818.125 L926.825 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M926.825 698.125 L933.175 698.125 L933.175 741.875 L926.825 741.875 L926.825 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M926.825 698.125 L933.175 698.125 M933.175 741.875 L926.825 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M933.175 698.125 L933.175 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M926.825 698.125 L926.825 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M933.075 818.75 L935.675 818.75 L935.675 861.25 L933.075 861.25 L933.075 818.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M933.075 818.75 L935.675 818.75 M935.675 861.25 L933.075 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M935.675 818.75 L935.675 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M933.075 818.75 L933.075 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M933.075 698.75 L935.675 698.75 L935.675 741.25 L933.075 741.25 L933.075 698.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M933.075 698.75 L935.675 698.75 M935.675 741.25 L933.075 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M935.675 698.75 L935.675 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M933.075 698.75 L933.075 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M935.575 818.125 L941.925 818.125 L941.925 861.875 L935.575 861.875 L935.575 818.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M935.575 818.125 L941.925 818.125 M941.925 861.875 L935.575 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M941.925 818.125 L941.925 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M935.575 818.125 L935.575 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M935.575 698.125 L941.925 698.125 L941.925 741.875 L935.575 741.875 L935.575 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M935.575 698.125 L941.925 698.125 M941.925 741.875 L935.575 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M941.925 698.125 L941.925 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M935.575 698.125 L935.575 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M941.825 818.75 L944.425 818.75 L944.425 861.25 L941.825 861.25 L941.825 818.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M941.825 818.75 L944.425 818.75 M944.425 861.25 L941.825 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M944.425 818.75 L944.425 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M941.825 818.75 L941.825 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M941.825 698.75 L944.425 698.75 L944.425 741.25 L941.825 741.25 L941.825 698.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M941.825 698.75 L944.425 698.75 M944.425 741.25 L941.825 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M944.425 698.75 L944.425 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M941.825 698.75 L941.825 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M944.325 818.125 L950.675 818.125 L950.675 861.875 L944.325 861.875 L944.325 818.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M944.325 818.125 L950.675 818.125 M950.675 861.875 L944.325 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M950.675 818.125 L950.675 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M944.325 818.125 L944.325 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M944.325 698.125 L950.675 698.125 L950.675 741.875 L944.325 741.875 L944.325 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M944.325 698.125 L950.675 698.125 M950.675 741.875 L944.325 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M950.675 698.125 L950.675 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M944.325 698.125 L944.325 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M950.575 818.75 L953.175 818.75 L953.175 861.25 L950.575 861.25 L950.575 818.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M950.575 818.75 L953.175 818.75 M953.175 861.25 L950.575 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M953.175 818.75 L953.175 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M950.575 818.75 L950.575 861.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M950.575 698.75 L953.175 698.75 L953.175 741.25 L950.575 741.25 L950.575 698.75" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M950.575 698.75 L953.175 698.75 M953.175 741.25 L950.575 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M953.175 698.75 L953.175 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M950.575 698.75 L950.575 741.25" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- renderPart: cylinder -->
-<path d="M953.075 818.125 L960.675 818.125 L960.675 861.875 L953.075 861.875 L953.075 818.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<path d="M953.075 818.125 L960.675 818.125 M960.675 861.875 L953.075 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !right !both --><path d="M960.675 818.125 L960.675 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
-<!-- !left !both --><path d="M953.075 818.125 L953.075 861.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M953.075 698.125 L960.675 698.125 L960.675 741.875 L953.075 741.875 L953.075 698.125" stroke-width="0" stroke="none" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<path d="M953.075 698.125 L960.675 698.125 M960.675 741.875 L953.075 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !right !both --><path d="M960.675 698.125 L960.675 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
+<!-- !left !both --><path d="M953.075 698.125 L953.075 741.875" stroke-width="0.5" stroke="black" stroke-linejoin="round" fill="white" fill-opacity="1"/>
 
 
 <!-- DASHED JOIN -->
@@ -633,95 +629,66 @@
 
 
 <!-- DASHED JOIN -->
-<path d="M undefined undefined L NaN undefined L NaN NaN L 450.625 NaN L 450.625 600 L 490.625 600 " fill="none" stroke="white" stroke-width="1" stroke-linecap="round"  />
-<path d="M undefined undefined L NaN undefined L NaN NaN L 450.625 NaN L 450.625 600 L 490.625 600 " fill="none" stroke="black" stroke-width="1" stroke-dasharray="8,4" stroke-linecap="round"  />
+<path d="M 490.625 480 L 530.625 480 L 530.625 540 L 416.875 540 L 416.875 600 L 490.625 600 " fill="none" stroke="white" stroke-width="1" stroke-linecap="round"  />
+<path d="M 490.625 480 L 530.625 480 L 530.625 540 L 416.875 540 L 416.875 600 L 490.625 600 " fill="none" stroke="black" stroke-width="1" stroke-dasharray="8,4" stroke-linecap="round"  />
 
 
 <!-- ARROW START -->
-<line x1="NaN" y1="undefined" x2="NaN" y2="undefined" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="NaN" y1="undefined" x2="NaN" y2="NaN" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="NaN" y1="NaN" x2="NaN" y2="undefined" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="NaN" y1="undefined" x2="NaN" y2="NaN" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="NaN" y1="NaN" x2="NaN" y2="undefined" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="NaN" y1="undefined" x2="NaN" y2="NaN" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="NaN" y1="NaN" x2="NaN" y2="undefined" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="NaN" y1="undefined" x2="NaN" y2="NaN" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="NaN" y1="NaN" x2="NaN" y2="undefined" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="495.625" y1="480" x2="502.625" y2="480" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="495.625" y1="480" x2="509.625" y2="472" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="509.625" y1="472" x2="502.625" y2="480" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="495.625" y1="480" x2="509.625" y2="488" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="509.625" y1="488" x2="502.625" y2="480" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="495.625" y1="480" x2="509.625" y2="472" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="509.625" y1="472" x2="502.625" y2="480" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="495.625" y1="480" x2="509.625" y2="488" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="509.625" y1="488" x2="502.625" y2="480" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
 
 
 <!-- ARROW START -->
-<line x1="470.625" y1="600" x2="477.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="470.625" y1="600" x2="484.625" y2="592" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="484.625" y1="592" x2="477.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="470.625" y1="600" x2="484.625" y2="608" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="484.625" y1="608" x2="477.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="470.625" y1="600" x2="484.625" y2="592" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="484.625" y1="592" x2="477.625" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="470.625" y1="600" x2="484.625" y2="608" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="484.625" y1="608" x2="477.625" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="436.875" y1="600" x2="443.875" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="436.875" y1="600" x2="450.875" y2="592" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="450.875" y1="592" x2="443.875" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="436.875" y1="600" x2="450.875" y2="608" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="450.875" y1="608" x2="443.875" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="436.875" y1="600" x2="450.875" y2="592" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="450.875" y1="592" x2="443.875" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="436.875" y1="600" x2="450.875" y2="608" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="450.875" y1="608" x2="443.875" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="490.625" y1="560" x2="490.625" y2="640" stroke="white" stroke-linecap="round"  stroke-width="1" />
+<line x1="490.625" y1="560" x2="490.625" y2="640" stroke="dimgray" stroke-linecap="round" stroke-dasharray="3,3" stroke-width="1" />
 
 
 <!-- DASHED JOIN -->
-<path d="M 490.625 600 L 530.625 600 L 530.625 660 L 416.875 660 L 416.875 720 L 490.625 720 " fill="none" stroke="white" stroke-width="1" stroke-linecap="round"  />
-<path d="M 490.625 600 L 530.625 600 L 530.625 660 L 416.875 660 L 416.875 720 L 490.625 720 " fill="none" stroke="black" stroke-width="1" stroke-dasharray="8,4" stroke-linecap="round"  />
+<path d="M 889.375 600 L 929.375 600 L 929.375 660 L 820.625 660 L 820.625 720 L 889.375 720 " fill="none" stroke="white" stroke-width="1" stroke-linecap="round"  />
+<path d="M 889.375 600 L 929.375 600 L 929.375 660 L 820.625 660 L 820.625 720 L 889.375 720 " fill="none" stroke="black" stroke-width="1" stroke-dasharray="8,4" stroke-linecap="round"  />
 
 
 <!-- ARROW START -->
-<line x1="495.625" y1="600" x2="502.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="495.625" y1="600" x2="509.625" y2="592" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="509.625" y1="592" x2="502.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="495.625" y1="600" x2="509.625" y2="608" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="509.625" y1="608" x2="502.625" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="495.625" y1="600" x2="509.625" y2="592" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="509.625" y1="592" x2="502.625" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="495.625" y1="600" x2="509.625" y2="608" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="509.625" y1="608" x2="502.625" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="894.375" y1="600" x2="901.375" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="894.375" y1="600" x2="908.375" y2="592" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="908.375" y1="592" x2="901.375" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="894.375" y1="600" x2="908.375" y2="608" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="908.375" y1="608" x2="901.375" y2="600" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="894.375" y1="600" x2="908.375" y2="592" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="908.375" y1="592" x2="901.375" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="894.375" y1="600" x2="908.375" y2="608" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="908.375" y1="608" x2="901.375" y2="600" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
 
 
 <!-- ARROW START -->
-<line x1="436.875" y1="720" x2="443.875" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="436.875" y1="720" x2="450.875" y2="712" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="450.875" y1="712" x2="443.875" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="436.875" y1="720" x2="450.875" y2="728" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="450.875" y1="728" x2="443.875" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="436.875" y1="720" x2="450.875" y2="712" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="450.875" y1="712" x2="443.875" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="436.875" y1="720" x2="450.875" y2="728" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="450.875" y1="728" x2="443.875" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="490.625" y1="680" x2="490.625" y2="760" stroke="white" stroke-linecap="round"  stroke-width="1" />
-<line x1="490.625" y1="680" x2="490.625" y2="760" stroke="dimgray" stroke-linecap="round" stroke-dasharray="3,3" stroke-width="1" />
-
-
-<!-- DASHED JOIN -->
-<path d="M 889.375 720 L 929.375 720 L 929.375 780 L 820.625 780 L 820.625 840 L 889.375 840 " fill="none" stroke="white" stroke-width="1" stroke-linecap="round"  />
-<path d="M 889.375 720 L 929.375 720 L 929.375 780 L 820.625 780 L 820.625 840 L 889.375 840 " fill="none" stroke="black" stroke-width="1" stroke-dasharray="8,4" stroke-linecap="round"  />
-
-
-<!-- ARROW START -->
-<line x1="894.375" y1="720" x2="901.375" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="894.375" y1="720" x2="908.375" y2="712" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="908.375" y1="712" x2="901.375" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="894.375" y1="720" x2="908.375" y2="728" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="908.375" y1="728" x2="901.375" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="894.375" y1="720" x2="908.375" y2="712" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="908.375" y1="712" x2="901.375" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="894.375" y1="720" x2="908.375" y2="728" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="908.375" y1="728" x2="901.375" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-
-
-<!-- ARROW START -->
-<line x1="840.625" y1="840" x2="847.625" y2="840" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="840.625" y1="840" x2="854.625" y2="832" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="854.625" y1="832" x2="847.625" y2="840" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="840.625" y1="840" x2="854.625" y2="848" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="854.625" y1="848" x2="847.625" y2="840" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
-<line x1="840.625" y1="840" x2="854.625" y2="832" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="854.625" y1="832" x2="847.625" y2="840" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="840.625" y1="840" x2="854.625" y2="848" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="854.625" y1="848" x2="847.625" y2="840" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
-<line x1="889.375" y1="800" x2="889.375" y2="880" stroke="white" stroke-linecap="round"  stroke-width="1" />
-<line x1="889.375" y1="800" x2="889.375" y2="880" stroke="dimgray" stroke-linecap="round" stroke-dasharray="3,3" stroke-width="1" />
-</g><text x="50%" y="920" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Copyright (c) // Synapticloop // The Mechanical Pencil Database (tmpdb)</text>
-<text x="50%" y="940" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</text>
-<text x="1190" y="950" font-size="0.5em" font-weight="bold" text-anchor="end" dominant-baseline="middle">SVGTechnicalExplodedRenderer</text>
+<line x1="840.625" y1="720" x2="847.625" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="840.625" y1="720" x2="854.625" y2="712" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="854.625" y1="712" x2="847.625" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="840.625" y1="720" x2="854.625" y2="728" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="854.625" y1="728" x2="847.625" y2="720" stroke-linecap="round" stroke="#ffffff" stroke-width="2.0" />
+<line x1="840.625" y1="720" x2="854.625" y2="712" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="854.625" y1="712" x2="847.625" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="840.625" y1="720" x2="854.625" y2="728" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="854.625" y1="728" x2="847.625" y2="720" stroke-linecap="round" stroke="#0f0f0f" stroke-width="1.0" />
+<line x1="889.375" y1="680" x2="889.375" y2="760" stroke="white" stroke-linecap="round"  stroke-width="1" />
+<line x1="889.375" y1="680" x2="889.375" y2="760" stroke="dimgray" stroke-linecap="round" stroke-dasharray="3,3" stroke-width="1" />
+</g><text x="50%" y="800" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Copyright (c) // Synapticloop // The Mechanical Pencil Database (tmpdb)</text>
+<text x="50%" y="820" font-size="1.1em" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</text>
+<text x="1190" y="830" font-size="0.5em" font-weight="bold" text-anchor="end" dominant-baseline="middle">SVGTechnicalExplodedRenderer</text>
 </svg>
