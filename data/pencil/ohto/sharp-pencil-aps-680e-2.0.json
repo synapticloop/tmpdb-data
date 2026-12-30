@@ -116,7 +116,7 @@
 		{
 			"type": "eraser",
 			"parts": [
-				{ "shape": "cylinder", "dimensions": [ 5.0, 9.25 ] }
+				{ "shape": "cylinder", "dimensions": [ 5.0, 9.25 ], "solidity" : "solid" }
 			],
 			"internal_start": [
 				{ "shape": "cylinder", "dimensions": [ 6.0, 9.25 ] }
