@@ -191,7 +191,7 @@ The assembly renderer (`/scripts/renderer/assembly/`) is a renderer of its own
 that builds on the 3D renderer without changing it.  It takes the outside view 
 that the 3D renderer makes and adds to it everything that cannot be seen from 
 the outside - the parts inside each component, the components that have nothing 
-on the outside at all, the lead and the plug - and describes the pencil as a 
+on the outside at all, and the lead - and describes the pencil as a 
 list of pieces that can be pulled apart along its axis and put back together 
 one at a time.
 
@@ -224,23 +224,37 @@ already together pulls it apart first, and the other way around.
 
 **horizontal** lays the pencil along the page with the pieces staggered above 
 and below it, so that each one slides in to the centre line and then comes 
-along the pencil to its place; the lead and the plug stay in line with the 
-pencil and go into the two ends.  **upright** is the same thing with the 
+along the pencil to its place; the lead stays in line with the pencil and 
+goes into the front of it.  **upright** is the same thing with the 
 pencil standing on its tail and the pieces to either side of it.  **in line** 
 lays the pieces out in a line along the pencil, as the 3D renderer shows it.
 
 The pieces come from the data: each visible component with the parts inside it 
 is one piece, a run of components that have nothing on the outside is one 
-piece, and then the plug and the lead.  The parts inside a component are laid 
+piece, and then the lead.  The parts inside a component are laid 
 out the way the exploded SVG renderer draws them.  When the pencil is put 
-together the inner parts are not drawn, so what is left is exactly the outside 
-view of the 3D renderer.
+together the inner parts are not drawn, so what is left is the outside view of 
+the 3D renderer with the end of the lead showing at the front.
 
-**NOTE:** the lead and the plug are drawn as rods of the width that the data 
-gives them, pushed into the holes at the two ends, but the length that the data 
-gives them is a placeholder, so the length of the rod is not a measurement.  A 
-pencil whose data has no parts in it - the Flair Tri-o is one - has nothing to 
-pull apart, and the page turns the assembly controls off for it.
+The parts that are cylinders or hexagonal bars are drawn as tubes with a wall 
+rather than as solid bars, on the outside of the pencil as well as inside it, 
+so that the pieces look hollow when the pencil is pulled apart.  The wall is a 
+quarter of the radius of the part, so that even the thinnest parts have a bore 
+that can be seen into.  The lead and the cap are left solid, and so are the 
+cones and the octagonal parts.  The two ends of the pencil keep the holes that 
+the lead and the plug come through: where the 3D renderer cuts a hole into the 
+end of the pencil, the tube has a wall as deep as that hole with the hole 
+through it, so that the pencil looks the same from its ends once it is put 
+together.  The hole in the cap is left empty: the `back` piece of the data is 
+the opening that the plug of the pencil comes through, and nothing is drawn 
+for it.
+
+**NOTE:** the lead is drawn with the width that the data gives it.  The 
+length that the data gives it is a placeholder, so it is not a measurement: 
+the lead is drawn half as long as the pencil and is pushed into the front of 
+it, so that 3 mm of it sticks out.  A pencil whose 
+data has no parts in it - the Flair Tri-o is one - has nothing to pull apart, 
+and the page turns the assembly controls off for it.
 
 
 ## Examples

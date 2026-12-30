@@ -6,7 +6,7 @@
 <title>Mechanical Pencil Database - Assembly</title>
 <style>
 	:root {
-		--bg: #12141a;
+		--bg: #f4f1e8;
 		--panel: rgba(20, 23, 31, 0.86);
 		--border: rgba(255, 255, 255, 0.12);
 		--text: #e8eaed;
@@ -95,7 +95,7 @@
 	<div class="checks">
 		<label><input type="checkbox" id="follow" checked> camera follows the assembly</label>
 		<label><input type="checkbox" id="edges"> part edges</label>
-		<label><input type="checkbox" id="grid" checked> reference grid</label>
+		<label><input type="checkbox" id="outline" checked> reference outline</label>
 	</div>
 
 	<div id="stats"></div>
@@ -111,7 +111,8 @@ const manifest = await (await fetch("./manifest.json")).json();
 const canvas = document.getElementById("canvas");
 // the picture is centred on the part of the canvas that the panel leaves free
 const insetLeft = Math.round(document.getElementById("panel").getBoundingClientRect().right) + 16;
-const viewer = new AssemblyViewer(canvas, {finishes: manifest.finishes, insetLeft});
+// the background is the one that the images have - rgb(244, 241, 232)
+const viewer = new AssemblyViewer(canvas, {finishes: manifest.finishes, background: "#f4f1e8", insetLeft});
 
 const pencilSelect = document.getElementById("pencil");
 const colourSelect = document.getElementById("colour");
@@ -188,7 +189,7 @@ viewer.onAssembly = progress => {
 
 document.getElementById("follow").addEventListener("change", event => viewer.setFollow(event.target.checked));
 document.getElementById("edges").addEventListener("change", event => viewer.setEdges(event.target.checked));
-document.getElementById("grid").addEventListener("change", event => viewer.setGrid(event.target.checked));
+document.getElementById("outline").addEventListener("change", event => viewer.setOutline(event.target.checked));
 
 for(const button of document.querySelectorAll("button[data-view]")) {
 	button.addEventListener("click", () => viewer.setView(button.dataset.view));

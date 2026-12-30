@@ -12,8 +12,8 @@
  * to the centre line and then come along the pencil to their places.
  *
  * It builds on the viewer of the outside renderer (`three-viewer.js`), which
- * sets up the camera, the lights, the grid and the finishes, and which is
- * not changed by any of this.
+ * sets up the camera, the lights and the finishes, and which is not changed
+ * by any of this.
  */
 
 import * as THREE from "three";
@@ -76,6 +76,24 @@ const STAGGER = 30;
  */
 const ACROSS_SHARE = 0.55;
 const ALONG_START = 0.45;
+
+/**
+ * How much room the outline leaves beyond the pencil at each end of it, in
+ * millimetres.
+ */
+const OUTLINE_END = 5;
+
+/**
+ * How much room the outline leaves beyond the pieces to either side of the
+ * axis of the pencil, in millimetres.
+ */
+const OUTLINE_SIDE = 5;
+
+/**
+ * The colour of the outline - a good deal darker than the background of the
+ * picture, so that it reads as a line and not as a shadow.
+ */
+const OUTLINE_COLOUR = 0x6e695b;
 
 /**
  * The ways that the pencil can be laid out.
@@ -188,6 +206,29 @@ export class AssemblyViewer extends ThreeViewer {
 		// the picture is fitted to the canvas by the constructor of the viewer
 		// that this builds on, before there is an inset to fit it to
 		this.resize();
+	}
+
+	/**
+	 * The reference that the assembly viewer draws.
+	 *
+	 * The outside viewer draws a grid. This one draws the outline of a
+	 * rectangle on the x and z axes and of one on the x and y axes, both of
+	 * them through the axis of the pencil - which is a quieter background
+	 * than a grid and still gives the eye something to measure the pieces
+	 * against. The outline is drawn in `setUpOutline`, which is called
+	 * whenever the pencil moves, so that it grows and shrinks with it.
+	 */
+	addGrid() {
+		// two rectangles of four edges each, each edge drawn from one corner
+		// to the next; the corners are written afresh every time that the
+		// outline is drawn
+		const positions = new THREE.Float32BufferAttribute(new Float32Array(2 * 4 * 2 * 3), 3);
+		this.outline = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({color: OUTLINE_COLOUR}));
+		this.outline.geometry.setAttribute("position", positions);
+		// the corners move all the time, so the outline is never left out of
+		// the picture on the strength of where it was before
+		this.outline.frustumCulled = false;
+		this.scene.add(this.outline);
 	}
 
 	/**
@@ -310,7 +351,6 @@ export class AssemblyViewer extends ThreeViewer {
 		}
 
 		this.setUpPieces();
-		this.setUpGrid();
 		this.setAssembly(this.progress, false);
 		this.setView(this.view);
 	}
@@ -355,6 +395,10 @@ export class AssemblyViewer extends ThreeViewer {
 
 			this.currentBox = this.wholeBox();
 		}
+
+		// the outline follows the pencil, so that it is only ever a little
+		// larger than the pencil is at the moment
+		this.setUpOutline();
 
 		if(follow) {
 			this.follow = true;
@@ -462,19 +506,10 @@ export class AssemblyViewer extends ThreeViewer {
 	}
 
 	/**
-	 * Centre the grid on the pencil.
-	 *
-	 * The grid is centred on the pencil pulled apart, so that it is under all
-	 * of the pieces the whole way through and does not have to move.
+	 * The outline is drawn around the pencil as it stands, in
+	 * `setUpOutline`, so there is nothing to centre when a pencil is loaded.
 	 */
 	centreGrid() {
-		if(!this.pencilGroup) {
-			return;
-		}
-
-		const box = this.pieces.length > 0 ? this.explodedBox() : new THREE.Box3().setFromObject(this.pencilGroup);
-		const centre = box.getCenter(new THREE.Vector3());
-		this.grid.position.set(centre.x, 0, centre.z);
 	}
 
 	/**
@@ -526,13 +561,12 @@ export class AssemblyViewer extends ThreeViewer {
 	 * Which side of the pencil a piece is pulled out to when the pieces are
 	 * staggered.
 	 *
-	 * The first piece stays where it is, and the lead and the plug stay in
-	 * line with the pencil, so that they go into the ends of it rather than
-	 * through the walls. The rest take it in turns to go to one side and to
-	 * the other.
+	 * The first piece stays where it is, and the lead stays in line with the
+	 * pencil, so that it goes into the front of it rather than through the
+	 * walls. The rest take it in turns to go to one side and to the other.
 	 */
 	sideOf(piece) {
-		if(piece.order === 0 || piece.kind === "lead" || piece.kind === "plug") {
+		if(piece.order === 0 || piece.kind === "lead") {
 			return(0);
 		}
 		return(piece.order % 2 === 1 ? 1 : -1);
@@ -632,29 +666,62 @@ export class AssemblyViewer extends ThreeViewer {
 	}
 
 	/**
-	 * Make the grid big enough to be behind the whole pencil when it is
-	 * pulled apart.
+	 * Show the outline that the pencil is drawn against.
 	 */
-	setUpGrid() {
+	setOutline(on) {
+		this.outline.visible = on;
+	}
+
+	/**
+	 * Draw the outline around the pencil as it stands right now, so that it
+	 * is only a little larger than the pencil and grows as the pencil is
+	 * pulled apart and shrinks as it is put together.
+	 *
+	 * The rectangle on the x and z axes and the one on the x and y axes are
+	 * as long as the pencil is at the moment, with a little room at each end,
+	 * and as wide as the pieces reach to either side of the axis, with a
+	 * little room to spare.
+	 */
+	setUpOutline() {
+		let box = this.currentBox;
 		if(this.pieces.length === 0) {
-			this.centreGrid();
-			return;
+			box = this.pencilGroup ? new THREE.Box3().setFromObject(this.pencilGroup) : new THREE.Box3();
 		}
 
-		const box = this.explodedBox();
-		const size = Math.max(400, Math.ceil((box.max.x - box.min.x + 80) / 100) * 100);
+		const attribute = this.outline.geometry.getAttribute("position");
+		const positions = attribute.array;
+		positions.fill(0);
 
-		this.scene.remove(this.grid);
-		this.grid.geometry.dispose();
-		this.grid.material.dispose();
+		if(!box.isEmpty()) {
+			const from = box.min.x - OUTLINE_END;
+			const to = box.max.x + OUTLINE_END;
+			const below = box.min.y - OUTLINE_SIDE;
+			const above = box.max.y + OUTLINE_SIDE;
+			const near = box.min.z - OUTLINE_SIDE;
+			const far = box.max.z + OUTLINE_SIDE;
 
-		const visible = this.grid.visible;
-		this.grid = new THREE.GridHelper(size, size / 10, 0x39404f, 0x232833);
-		this.grid.rotation.x = -Math.PI / 2;
-		this.grid.visible = visible;
-		this.scene.add(this.grid);
+			// every corner is named once and each edge is drawn from one
+			// corner to the next
+			const rectangles = [
+				// the rectangle on the x and z axes
+				[[from, 0, near], [to, 0, near], [to, 0, far], [from, 0, far]],
+				// the rectangle on the x and y axes
+				[[from, below, 0], [to, below, 0], [to, above, 0], [from, above, 0]]
+			];
 
-		this.centreGrid();
+			let at = 0;
+			for(const rectangle of rectangles) {
+				for(let corner = 0; corner < rectangle.length; corner++) {
+					for(const point of [rectangle[corner], rectangle[(corner + 1) % rectangle.length]]) {
+						positions[at++] = point[0];
+						positions[at++] = point[1];
+						positions[at++] = point[2];
+					}
+				}
+			}
+		}
+
+		attribute.needsUpdate = true;
 	}
 
 	/**
@@ -681,21 +748,9 @@ export class AssemblyViewer extends ThreeViewer {
 	}
 
 	/**
-	 * The box around the whole pencil when it is pulled apart.
-	 */
-	explodedBox() {
-		const box = new THREE.Box3();
-		for(const piece of this.pieces) {
-			box.union(this.shifted(piece, 1, 1));
-		}
-		return(box);
-	}
-
-	/**
 	 * The box around the part of the pencil that is being put together - the
 	 * pieces that have started to move, wherever they are, and any piece that
-	 * is waiting within reach of where it goes, which is what the lead does
-	 * in front of the tip.
+	 * is waiting within reach of where it goes.
 	 *
 	 * In a line along the pencil, a piece that is on its way in is only
 	 * framed as far as the room that is kept ahead of it. It arrives from
