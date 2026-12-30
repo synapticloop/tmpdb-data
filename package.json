@@ -24,7 +24,7 @@
     "doc": "documentation"
   },
   "scripts": {
-    "generate-readme": "tsx ./scripts/readme-generator.js",
+    "generate-readme": "tsx ./scripts/readme-generator.ts",
     "generate-output": "tsx ./scripts/output-generator.ts",
     "generate-all": "tsx ./scripts/all-generator.ts",
     "generate-documentation": "tsx ./scripts/documentation-generator.ts",

@@ -66,7 +66,7 @@ async function generatePencilInformation(): Promise<void> {
 				const mdIndividualDirectory: string = path.join("./documentation/pencil/", pencilDirectory);
 				fs.mkdirSync(mdIndividualDirectory, {"recursive": true});
 				fs.writeFileSync(mdIndividualDirectory + "/" + pencilFileName + ".md", new MDIndividualRenderer(pencil, pencilFileName).render());
-				console.log(`        MD: [${fileNumber}] (individual) ${mdIndividualDirectory + pencilFileName + ".md"}`);
+				console.log(`        MD: [${fileNumber}] (individual) ${mdIndividualDirectory + "/" + pencilFileName + ".md"}`);
 				fileNumber++;
 
 				fileNumber = await renderSVGAndPNG(new SVGTechnicalGroupedRenderer(pencil, pencilDirectory), -1, "", pencilDirectory, pencilFileName + "-grouped", fileNumber);
@@ -77,12 +77,13 @@ async function generatePencilInformation(): Promise<void> {
 			for (const pencilKey of brandPencilMap.keys()) {
 				const mdIndividualDirectory: string = path.join("./documentation/pencil/");
 				fs.mkdirSync(mdIndividualDirectory, {"recursive": true});
-				fs.writeFileSync(mdIndividualDirectory + "/" + pencilKey + ".md",
+				fs.writeFileSync(path.join(mdIndividualDirectory, pencilKey + ".md"),
 					new MDBrandGroupRenderer(
 						brandPencilMap.get(pencilKey),
 						brandPencilFileMap.get(pencilKey),
 						brandPencilDirectoryMap.get(pencilKey)
 					).render());
+				console.log(`        MD: (brand) ${path.join(mdIndividualDirectory, pencilKey + ".md")}`);
 
 				const mdBrandGroupedDirectory: string = path.join("./documentation/pencil/", pencilKey);
 				fs.mkdirSync(mdBrandGroupedDirectory, {"recursive": true});
