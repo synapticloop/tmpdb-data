@@ -2,7 +2,7 @@
 
 ## Model #: unknown
 
-<img src="./aliexpress-unbranded-plastic-2.0-grouped.png">
+<img src="./aliexpress-unbranded-plastic-2.0-grouped.svg">
 
 ## Pencil Information
 
