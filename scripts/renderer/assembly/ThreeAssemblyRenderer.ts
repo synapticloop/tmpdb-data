@@ -422,6 +422,7 @@ export class ThreeAssemblyRenderer extends ThreePencilRenderer {
 				}
 				outsideIndex += count;
 
+				this.markJoins(component, outside);
 				this.hollowOutside(component, outside, firstPart, lastPart, frontHole, backHole);
 			}
 
@@ -822,6 +823,7 @@ export class ThreeAssemblyRenderer extends ThreePencilRenderer {
 			shape: part.shape,
 			material: component.materials[0],
 			finish: part.finish ?? "",
+			joined: part.joined,
 			internal: true
 		};
 
@@ -993,6 +995,35 @@ export class ThreeAssemblyRenderer extends ThreePencilRenderer {
 			// worked out once the pieces have been pulled apart
 			offset: 0
 		});
+	}
+
+	/**
+	 * Tell the outside objects of a component which side of them is joined.
+	 *
+	 * The data can say that a part is joined to the one before it or to the
+	 * one after it, and the 2D drawing leaves the line at that join out.  The
+	 * outside view is built by the outside renderer, so the join is marked on
+	 * the objects that it built, in the same order as they were built.
+	 */
+	private markJoins(component: Component, outside: THREE.Object3D[]): void {
+		let index = 0;
+
+		for(const part of component.parts) {
+			if(!OUTSIDE_SHAPES.has(part.shape)) {
+				// nothing is drawn for a shape that is not known
+				continue;
+			}
+
+			const object = outside[index++];
+			if(part.joined) {
+				object.userData.joined = part.joined;
+			}
+
+			if(this.finishNames(part).length > 0) {
+				// the shell that carries the finish is a second object
+				index++;
+			}
+		}
 	}
 
 	/**

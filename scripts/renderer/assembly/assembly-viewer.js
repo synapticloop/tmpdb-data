@@ -151,6 +151,56 @@ function smoothstep(from, to, value) {
 	return(t * t * (3 - 2 * t));
 }
 
+/**
+ * The edges of a mesh, without the line at a join.
+ *
+ * The data can say that a part is joined to the one before it or to the one
+ * after it, and the 2D drawing leaves the line at that join out.  The edges
+ * of the mesh are built as they usually are, and the segments that lie in
+ * the plane of the join are dropped from them.
+ *
+ * The plane of a join is the start or the end of the part, which is where
+ * the box of the geometry is at its smallest or at its largest.  A segment
+ * is only dropped when both of its ends are in that plane, so the line that
+ * runs along the part stays.
+ *
+ * @param {THREE.BufferGeometry} geometry the geometry of the part
+ * @param {string} joined "left", "right" or "both" - the side of the part that is joined
+ */
+function joinedEdges(geometry, joined) {
+	const edges = new THREE.EdgesGeometry(geometry, 25);
+	if(!joined) {
+		return(edges);
+	}
+
+	const joinsStart = joined === "left" || joined === "both";
+	const joinsEnd = joined === "right" || joined === "both";
+	if(!joinsStart && !joinsEnd) {
+		return(edges);
+	}
+
+	geometry.computeBoundingBox();
+	const box = geometry.boundingBox;
+
+	const positions = edges.getAttribute("position").array;
+	const kept = [];
+	for(let at = 0; at < positions.length; at += 6) {
+		const x1 = positions[at];
+		const x2 = positions[at + 3];
+
+		const inStart = joinsStart && Math.abs(x1 - box.min.x) < 1e-6 && Math.abs(x2 - box.min.x) < 1e-6;
+		const inEnd = joinsEnd && Math.abs(x1 - box.max.x) < 1e-6 && Math.abs(x2 - box.max.x) < 1e-6;
+
+		if(!inStart && !inEnd) {
+			kept.push(positions[at], positions[at + 1], positions[at + 2], positions[at + 3], positions[at + 4], positions[at + 5]);
+		}
+	}
+
+	const filtered = new THREE.BufferGeometry();
+	filtered.setAttribute("position", new THREE.Float32BufferAttribute(kept, 3));
+	return(filtered);
+}
+
 export class AssemblyViewer extends ThreeViewer {
 	/**
 	 * @param {HTMLCanvasElement} canvas the canvas to draw on
@@ -644,6 +694,9 @@ export class AssemblyViewer extends ThreeViewer {
 	 * The viewer of the outside renderer puts the outlines into the scene at
 	 * the place that the mesh is, which is right for a pencil that does not
 	 * move. A piece that moves takes its outline with it.
+	 *
+	 * The line at a join is left out, the same way that the 2D drawing
+	 * leaves it out.
 	 */
 	setUpEdges() {
 		for(const line of this.edgeGroup.children.slice()) {
@@ -657,7 +710,7 @@ export class AssemblyViewer extends ThreeViewer {
 				return;
 			}
 
-			const edges = new THREE.LineSegments(new THREE.EdgesGeometry(object.geometry, 25), this.edgeMaterial);
+			const edges = new THREE.LineSegments(joinedEdges(object.geometry, object.userData.joined), this.edgeMaterial);
 			edges.renderOrder = 20;
 			edges.visible = this.edgeGroup.visible;
 			object.add(edges);
