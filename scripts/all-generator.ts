@@ -18,6 +18,7 @@ import {Component} from "./model/Component.ts";
 import {SVGTechnicalGroupedRenderer} from "./renderer/svg/technical/SVGTechnicalGroupedRenderer.ts";
 import {MDIndividualRenderer} from "./renderer/md/MDIndividualRenderer.ts";
 import {generateThreeOutput} from "./renderer/three/ThreeOutputGenerator.ts";
+import {generateAssemblyOutput} from "./renderer/assembly/ThreeAssemblyOutputGenerator.ts";
 
 let baseDir:string = './data/pencil';
 
@@ -92,6 +93,11 @@ console.log(`\nGenerated ${numPencils} pencils with ${numColours} variants.`);
 // directory this was given, because the manifest that goes with the scenes
 // lists every pencil
 await generateThreeOutput();
+
+// and the assembly output, which is a scene for every pencil that can be
+// pulled apart and put back together, and a page that can look at all of
+// them.  This is always the whole corpus as well, for the same reason
+await generateAssemblyOutput();
 
 async function renderSVGAndPNG(svgRenderer: SVGRenderer,
 												 offsetIndex: number,
